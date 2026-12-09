@@ -1,7 +1,7 @@
 {
   "case_id": "case_tgfb_smad",
   "title": "TGF-β/SMAD 通路：受体→R-SMAD→SMAD4→靶基因（人源 HSA）",
-  "generated_at": "2026-12-09T07:56:33.107270+00:00",
+  "generated_at": "2026-12-09T10:17:47.102914+00:00",
   "spec_sha256": "8d9c65ed59357412f447a498126b9c239c2d676d55dcd935f1519af9205e1726",
   "entities": [
     {

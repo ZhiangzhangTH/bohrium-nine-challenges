@@ -16,9 +16,10 @@ PyMuPDF 读出的字体为 `MicrosoftYaHei` / `MicrosoftYaHei-Bold` 子集 —�
 
 ## 2. 字体
 
-- 渲染端配置：`config/matplotlibrc`
+- 渲染端配置：由 `skill/tools/write_matplotlibrc.py` 生成
   `font.family : Microsoft YaHei, SimHei, Noto Sans CJK SC, Noto Sans SC, DejaVu Sans`
-- 运行时通过 `MPLCONFIGDIR` 指向一个**临时目录**（内含上述 matplotlibrc），避免字体缓存写进提交包。
+- 运行时通过 `MPLCONFIGDIR` 指向一个**临时目录**（脚本把上述 rc 写在其中），避免字体缓存写进提交包。
+- 该 rc 不随 Skill 上传：平台预检拒绝无扩展名资源（`unsupported Skill resource: matplotlibrc`），故改为运行时生成。
 - 本机实测可用 CJK 字体（`matplotlib.font_manager`）：`Microsoft YaHei`、`SimHei`、`Noto Sans SC`、`Noto Serif SC`。
 - matplotlib 3.x **不做逐字形回退**：字体列表里第一个可用字体负责全部字形，所以 CJK 字体必须排在 DejaVu 之前。
 - 交付前自查：渲染 stderr 不应出现 `findfont: Font family ... not found`；PDF 预览中中文不得为方框。
@@ -33,20 +34,21 @@ PyMuPDF 读出的字体为 `MicrosoftYaHei` / `MicrosoftYaHei-Bold` 子集 —�
 
 | 工具 | 本地是否存在 | 实测方式 | 本 Skill 的替代做法 |
 |---|---|---|---|
-| `font-discovery` | **否** | `Get-Command font-discovery` 无结果 | `matplotlib.font_manager` 枚举字体 + `config/matplotlibrc` 固定回退链 |
+| `font-discovery` | **否** | `Get-Command font-discovery` 无结果 | `matplotlib.font_manager` 枚举字体 + `skill/tools/write_matplotlibrc.py` 固定回退链 |
 | `office-renderer` | **否** | `Get-Command soffice` / `libreoffice` 无结果，`C:\Program Files\LibreOffice` 不存在 | 本题输出 SVG/PNG/PDF，不需要 Office 渲染；如需 PPTX 预览，平台侧调用 `office-renderer` |
 | `pdf-render-tool` | 否 | 同上（平台工具） | 本地用 PyMuPDF 渲染 PDF→PNG 做目视核对 |
 | `pdf-text-tool` | 否 | 同上 | 本地用 pypdf 读页数/页面尺寸/结构 |
 
 如果平台运行时提供这些工具，推荐顺序：
-1. `font-discovery` 找到目标字体文件 → 把字体名写进 `config/matplotlibrc`（或 `MPLCONFIGDIR` 指向的副本）。
+1. `font-discovery` 找到目标字体文件 → 把字体名写进 `skill/tools/write_matplotlibrc.py` 的 `RC_TEXT`（或 `MPLCONFIGDIR` 指向的副本）。
 2. `office-renderer` 仅在需要 PPTX/Office 预览时使用；本题图为矢量图，不依赖它。
 3. `pdf-render-tool` 渲染 `figure.pdf` 做最终目视核对。
 
 ## 4. 复现命令（Windows / PowerShell）
 
 ```powershell
-$env:MPLCONFIGDIR = "<临时目录，内含 matplotlibrc>"
+python skill/tools/write_matplotlibrc.py --out "<临时目录>"
+$env:MPLCONFIGDIR = "<临时目录>"
 python skill/scripts/verify_sources.py   spec.json source_material.txt out\
 python skill/scripts/render_schematic.py spec.json out\
 python skill/scripts/validate_outputs.py spec.json out\ --kind figure --preflight out\preflight.json

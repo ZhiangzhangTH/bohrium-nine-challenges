@@ -1,5 +1,5 @@
-﻿---
-name: ppt-710fbc72
+---
+name: academic-ppt-template-adapter
 description: 学术 PPT 模板与格式适配（V3）。把论文内容写进**真实** PowerPoint 模板的母版/版式/占位符：apply_template.py 按版式名选择 layout，用 add_slide(layout) 克隆占位符，把标题/正文/页脚/页码写入 p:ph（TITLE idx0 / BODY idx1-2 / FOOTER idx11 / SLIDE_NUMBER idx12），保存后重新打开 .pptx 逐页断言 slide_layout.name、shape.is_placeholder、placeholder_format.idx、页脚来源与「无手写文本框」，并输出 template_inheritance.json。附 inspect_template 结构清单、verify_sources 来源锚定、validate_outputs 预检与 assemble_result 汇总。本地无 soffice 时如实标 renderer_available=false，不伪造渲染一致性。
 ---
 

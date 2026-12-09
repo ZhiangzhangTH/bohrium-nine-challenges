@@ -1,4 +1,4 @@
-﻿# 关系语法与判定顺序（Relationship grammar）
+# 关系语法与判定顺序（Relationship grammar）
 
 本文件是 `SKILL.md` 的「关系抽取与类型映射」/「视觉语法」的展开版，供人工/Agent 在写 `spec.json` 前逐条对照。
 它只规定「文字 → 边类型」的映射与判定顺序，不提供生物学事实本身。

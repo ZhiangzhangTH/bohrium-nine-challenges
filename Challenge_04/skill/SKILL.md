@@ -33,35 +33,60 @@ verify_sources.py  →  render_schematic.py  →  validate_outputs.py  →  asse
    (来源锚定)            (渲染四件套)            (机械 preflight)        (result.json)
 ```
 
-### 0. 准备渲染环境（中文字体）
+### 0. 路径约定与渲染环境（Linux 沙箱）
 
-把 `config/matplotlibrc` 复制到一个独立临时目录，并让子进程用 `MPLCONFIGDIR` 指向它
-（字体缓存写在临时目录，不污染提交包）：
+平台把本 Skill 安装到 `/skills/weekly-skill`，运行期输入 `/input/case.json` + `/input/task.md`，
+中间件写 `/app/work`，交付写 `/app/output`。**本文件所有命令都用 POSIX 绝对路径**，不要改成
+Windows 的 `out\` 形式——沙箱里 `out\` 会被当成文件名里带反斜杠的文件，产物不会落到 `/app/output`。
 
-```powershell
-$mpl = Join-Path $env:TEMP "ch04_mpl"
-New-Item -ItemType Directory -Force $mpl | Out-Null
-Copy-Item skill/config/matplotlibrc $mpl\matplotlibrc
-$env:MPLCONFIGDIR = $mpl
+若 `/skills/weekly-skill` 不存在（本地复跑），把它替换成 `SKILL.md` 所在目录的绝对路径。
+
+中文字体：用 Skill 自带脚本生成 rc 到工作目录，并用 `MPLCONFIGDIR` 指向它：
+
+```bash
+python /skills/weekly-skill/tools/write_matplotlibrc.py --out /app/work/mplrc
+export MPLCONFIGDIR=/app/work/mplrc
 ```
 
+rc 由脚本生成而非随包携带：平台预检拒绝无扩展名资源（`unsupported Skill resource: matplotlibrc`）。
+该步是**可选增强**：脚本不存在或执行失败时不要中断流程，直接跳过（matplotlib 用默认可选字体），
+并在 `result.json.limits` 里如实写「未注入 CJK 回退链」。
+
 字体回退链：`Microsoft YaHei → SimHei → Noto Sans CJK SC → Noto Sans SC → DejaVu Sans`。
-matplotlib 3.x 不做逐字形回退，CJK 字体必须排在 DejaVu 之前。
+matplotlib 3.x 不做逐字形回退，CJK 字体必须排在 DejaVu 之前；沙箱若一个 CJK 字体都没有，
+按「Failure modes」表如实记录，不要声称中文正常。
+
+### 0b. 从 case.json 构建 spec.json（必须自己完成）
+
+先读真实的 `/input/case.json` 与 `/input/task.md`，把案例材料**逐字**落到 `/app/work/source_material.txt`，
+再抽取出 `/app/work/spec.json`：
+
+| spec 字段 | 来源与要求 |
+|---|---|
+| `case_id` | 直接复制 `case.json` 的 `case_id`（没有则用 `case.json` 的文件名主干），不得改写 |
+| `output_contract` | `case.json` 里有什么键就复制什么键，不新增、不改名、不臆造 |
+| `entities[]` | `id`（自定义短 id）、`kind`（`component`/`step`/`milestone`）、`label`（**原文拼写**）、`source`（原文连续子串） |
+| `relationships[]` | `from`/`to` 必须是已定义实体 id；`type` 取 `flows_to`/`leads_to`/`next_step`；`source` 同上 |
+| `legend` | 每种 `type` 一句图例说明 |
+| `export` | `width_in` ≥ 层数 × (最大框宽 + 0.15)，`height_in` 按单元数，`dpi` 300 |
+
+拿不准的关系不要补：宁可少一条箭头并在 `limits` 里说明，也不要写出没有原文依据的连接。
 
 ### 1. verify_sources —— 来源锚定
 
-```powershell
-python skill/scripts/verify_sources.py spec.json source_material.txt out\
+```bash
+python /skills/weekly-skill/scripts/verify_sources.py \
+  /app/work/spec.json /app/work/source_material.txt /app/output
 ```
 
 - 逐条检查每个 entity / relationship 的 `source`：非空、非 `UNSPECIFIED`，且（去空白后）是原文的**连续子串**。
-- 产出 `out\source_check.json`：`all_anchored`、`n_problems`、`problems`。
+- 产出 `/app/output/source_check.json`：`all_anchored`、`n_problems`、`problems`。
 - 退出码：`0` 全部锚定；`1` 存在锚定失败（`source not found in material`）；`2` 输入非法（坏 JSON/缺文件）。
 
 ### 2. render_schematic —— 渲染可编辑图
 
-```powershell
-python skill/scripts/render_schematic.py spec.json out\
+```bash
+python /skills/weekly-skill/scripts/render_schematic.py /app/work/spec.json /app/output
 ```
 
 - 产出 `figure.svg`（文字为可编辑 `<text>`）、`figure.png`（按 `export.dpi`）、`figure.pdf`、`provenance.json`。
@@ -70,8 +95,9 @@ python skill/scripts/render_schematic.py spec.json out\
 
 ### 3. validate_outputs —— 机械 preflight
 
-```powershell
-python skill/scripts/validate_outputs.py spec.json out\ --kind figure --preflight out\preflight.json
+```bash
+python /skills/weekly-skill/scripts/validate_outputs.py \
+  /app/work/spec.json /app/output --kind figure --preflight /app/output/preflight.json
 ```
 
 检查（全部读**实际文件**，不做语义判断）：
@@ -90,20 +116,20 @@ python skill/scripts/validate_outputs.py spec.json out\ --kind figure --prefligh
 
 ### 4. assemble_result —— 集中组装结果
 
-```powershell
-python skill/scripts/assemble_result.py spec.json out\
+```bash
+python /skills/weekly-skill/scripts/assemble_result.py \
+  /app/work/spec.json /app/output --contract /input/case.json
 ```
 
 - 读取真实 `preflight.json` 决定 `status`（`complete`/`partial`），汇总 `files`、`counts`、`verification`，
-  透传 `spec.output_contract`，并附 `source_anchoring` 摘要。
-- 产出 `out\result.json`。**禁止手写**；`partial` 时自动带 `limits` 字段。
+  **透传 `case.json` 的 `output_contract`**（`--contract` 指向原文件，避免手工抄写漏字段），并附 `source_anchoring` 摘要。
+- 产出 `/app/output/result.json`。**禁止手写**；`partial` 时自动带 `limits` 字段。
 
-### 5. 平台运行时落盘（Harbor 约定）
+### 5. 交付自检（提交前逐项确认真实文件）
 
-- 输入在 `/input/case.json` + `/input/task.md`：把 `case.json` 的 `case_id`、`output_contract` **原样**写入
-  `spec.json`（`assemble_result.py` 会透传 `output_contract`）；材料文本逐字落到 `source_material.txt`。
-- 中间工作放 `/app/work/<case>/`；最终把 `figure.svg`、`figure.png`、`figure.pdf`、`provenance.json`、
-  `source_check.json`、`preflight.json`、`result.json` 一并复制到 `/app/output/`。
+- `/app/output/` 下必须有：`figure.svg`、`figure.png`、`figure.pdf`、`provenance.json`、
+  `source_check.json`、`preflight.json`、`result.json`；缺任何一个都不算完成。
+- `result.json` 的 `case_id` 与 `/input/case.json` 一致；`output_contract` 的键完整。
 - 若某步失败：保留已生成的产物与 `failure.json`（rc + stderr），在 `result.json` 里如实写 `partial` + `limits`，
   不要用占位图或手写 JSON 冒充完成。
 
@@ -218,32 +244,41 @@ python skill/scripts/assemble_result.py spec.json out\
 }
 ```
 
-调用（示例（synthetic））：
+调用（示例，synthetic；`$SKILL` 为 `/skills/weekly-skill`）：
 
-```powershell
-python skill/scripts/verify_sources.py   demo_spec.json demo_material.txt out_demo\
-python skill/scripts/render_schematic.py demo_spec.json out_demo\
-python skill/scripts/validate_outputs.py demo_spec.json out_demo\ --kind figure --preflight out_demo\preflight.json
-python skill/scripts/assemble_result.py  demo_spec.json out_demo\
+```bash
+python $SKILL/scripts/verify_sources.py   demo_spec.json demo_material.txt /tmp/demo_out
+python $SKILL/scripts/render_schematic.py demo_spec.json /tmp/demo_out
+python $SKILL/scripts/validate_outputs.py demo_spec.json /tmp/demo_out --kind figure --preflight /tmp/demo_out/preflight.json
+python $SKILL/scripts/assemble_result.py  demo_spec.json /tmp/demo_out
 ```
 
 示意输出（运行后实际得到，此处只列文件名与预期状态）：
 
 ```text
-out_demo\source_check.json   all_anchored=true, n_problems=0
-out_demo\figure.svg          可编辑 <text> × 5（3 实体 + 标题 + 图例）
-out_demo\figure.png          2100×1080 px @300 dpi
-out_demo\figure.pdf          504×259.2 pt，字体已嵌入
-out_demo\preflight.json      all_pass=true（10/10）
-out_demo\result.json         status=complete
+/tmp/demo_out/source_check.json   all_anchored=true, n_problems=0
+/tmp/demo_out/figure.svg          可编辑 <text> × 5（3 实体 + 标题 + 图例）
+/tmp/demo_out/figure.png          2100×1080 px @300 dpi
+/tmp/demo_out/figure.pdf          504×259.2 pt，字体已嵌入
+/tmp/demo_out/preflight.json      all_pass=true（10/10）
+/tmp/demo_out/result.json         status=complete
 ```
 
 （`figure.pdf` 的尺寸按 7.0×3.6 in 计算为 504×259.2 pt。示例仅用于说明接口，不构成对任何真实案例的结论。）
 
 ## 官方工具与本地实测
 
-官方 `resources` 含 `font-discovery` 与 `office-renderer`（平台运行时提供）。**本机（Windows 10，Python 3.11.9）
+官方 `resources` 含 `font-discovery` 与 `office-renderer`（平台运行时提供）。**作者本机（Windows 10，Python 3.11.9）
 实测两者均未安装**：`Get-Command font-discovery`、`Get-Command soffice` 无结果，`C:\Program Files\LibreOffice` 不存在。
+
+在沙箱里用 POSIX 方式探测，不要把上面的 Windows 命令照抄进去：
+
+```bash
+command -v font-discovery || echo "font-discovery: absent"
+command -v office-renderer || echo "office-renderer: absent"
+command -v soffice || echo "soffice: absent"
+```
+
 因此：
 
 - 字体发现用 `matplotlib.font_manager` 枚举（实测 `Microsoft YaHei` / `SimHei` / `Noto Sans SC` 可用）；
@@ -259,7 +294,7 @@ out_demo\result.json         status=complete
 | 指标 | 实测 | 限制 | 结论 |
 |---|---|---|---|
 | 文本文件数 | 14 | ≤ 50 | 通过（28%） |
-| 合计 | 约 84 KB（约占上限 4%） | ≤ 2,097,152 B | 通过（约 4.0%） |
+| 合计 | 约 86 KB（约占上限 4.2%） | ≤ 2,097,152 B | 通过（约 4.2%） |
 | 最大单文件 | 约 18 KB（`SKILL.md`） | ≤ 512,000 B | 通过（约 3.5%） |
 | symlink | 0 | 0 | 通过 |
 | 非 UTF-8 | 0 | 0 | 通过 |
@@ -288,7 +323,7 @@ out_demo\result.json         status=complete
 
 ```text
 SKILL.md                          本入口（用途/调用/异常/预算）
-config/matplotlibrc               中文字体回退链（经 MPLCONFIGDIR 注入）
+tools/write_matplotlibrc.py        生成中文字体回退 rc（经 MPLCONFIGDIR 注入）
 references/relationship_grammar.md 实体/关系/方向/分流合流回流规则
 references/export_and_fonts.md     导出参数、字体、官方工具本地实测
 scripts/                          10 个共享脚本（逐字节复制，不修改）

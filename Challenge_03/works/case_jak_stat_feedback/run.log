@@ -1,5 +1,5 @@
 case_id: case_jak_stat_feedback
-run_at: 2026-12-09T07:56:37.770424+00:00
+run_at: 2026-12-09T10:17:51.728604+00:00
 python: 3.11.9  matplotlib: 3.8.2
 
 1) verify_sources.py case_jak_stat_feedback.json case_jak_stat_feedback_material.txt .  -> rc=0

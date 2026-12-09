@@ -79,8 +79,9 @@ python skill/scripts/build_pptx.py work\slidespec.json work\
 - 退出码 `0` 成功；`2` 规格错误（`slides` 为空、坏 JSON、缺文件）。
 - **渲染预览（平台侧，office-renderer）**：构建后用平台 `office-renderer` 把 `presentation.pptx`
   转成 `presentation.pdf` + 逐页 PNG，写 `render_check.json`（`renderer_available`、`pdf`、`previews`、`n_slides`）。
-  本地无 `office-renderer` 时用 `skill/tools/render_preview.ps1`（PowerPoint COM，真实导出）；
-  两者都没有时 **不渲染、不声称已渲染**，`renderer_available=false` 并写入 `result.json.limits`。
+  本地无 `office-renderer` 时，可用仓库 `local_tools/render_preview.ps1`（PowerPoint COM，真实导出）。
+  该脚本**不随 Skill 包上传**（平台预检拒绝 `.ps1` 资源），沙箱内不会执行；
+  两者都不可用时 **不渲染、不声称已渲染**，`renderer_available=false` 并写入 `result.json.limits`。
   详见 `references/platform_tools.md`。
 
 ### 4. validate_outputs —— 机械 preflight
@@ -253,7 +254,8 @@ python skill/scripts/verify_sources.py  demo_spec.json demo_material.txt out_dem
 python skill/scripts/build_pptx.py       demo_spec.json out_demo\
 python skill/scripts/validate_outputs.py demo_spec.json out_demo\ --kind pptx --preflight out_demo\preflight.json
 python skill/scripts/assemble_result.py  demo_spec.json out_demo\
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File skill/tools/render_preview.ps1 -Pptx out_demo\presentation.pptx -OutDir out_demo
+# 本机可选（脚本在仓库 local_tools/，沙箱内跳过）：
+# powershell.exe -NoProfile -ExecutionPolicy Bypass -File local_tools\render_preview.ps1 -Pptx out_demo\presentation.pptx -OutDir out_demo
 ```
 
 示意输出（示例（synthetic），实际运行后应得到）：
@@ -272,7 +274,7 @@ out_demo\presentation.pdf    3 页（渲染成功时）；render_check.json.rend
 
 | 工具 | 平台运行时 | 本机实测（2026-12-09） | 本 Skill 处置 |
 |---|---|---|---|
-| `office-renderer` | 用它导出真实 PDF/PNG | 命令不存在；PowerPoint COM 16.0 可用 | 平台优先调用；本地用 `tools/render_preview.ps1` 真实导出；都没有 → `renderer_available=false`，不声称已渲染 |
+| `office-renderer` | 用它导出真实 PDF/PNG | 命令不存在；PowerPoint COM 16.0 可用 | 平台优先调用；本机用仓库 `local_tools/render_preview.ps1` 真实导出（不上传）；都没有 → `renderer_available=false`，不声称已渲染 |
 | `font-discovery` | 列出可用字体 | 命令不存在；`Microsoft YaHei`/`SimHei`/`Noto Sans SC` 可用 | 不硬编码字体；渲染后记录实际字体名 |
 | `pdf-render-tool` | PDF→图像复核 | 命令不存在；用 PyMuPDF/pypdf | 本地用 PyMuPDF 核对页数与字体 |
 
@@ -301,7 +303,7 @@ out_demo\presentation.pdf    3 页（渲染成功时）；render_check.json.rend
 SKILL.md                        本入口（用途/Workflow/Validation/Failure modes/Hard constraints/Budget/示例）
 references/slide_grammar.md     页序、标题、要点、备注、来源、版本编辑规则
 references/platform_tools.md    office-renderer / font-discovery / pdf-render-tool 的平台与本地实测
-tools/render_preview.ps1        本地真实渲染备用（PowerPoint COM；无则 rc=3）
+（本地渲染脚本不随包上传；见仓库 local_tools/render_preview.ps1）
 scripts/                        10 个共享 .py（逐字节复制，不修改）
   verify_sources.py             页级来源锚定
   build_pptx.py                 原生 pptx + evidence.json + slides_text.txt

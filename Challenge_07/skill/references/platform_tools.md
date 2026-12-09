@@ -14,11 +14,12 @@
   不自行假设其 CLI 形态；以平台注入的调用说明为准。
 - **本机实测（2026-12-09）**：`office-renderer` 命令不存在（`Get-Command office-renderer` 无结果），
   `soffice` / `libreoffice` 也不存在；但本机安装了 **Microsoft PowerPoint 16.0**，
-  其 COM 接口可完成同样的真实导出。本 Skill 提供本地备用脚本：
+  其 COM 接口可完成同样的真实导出。该备用脚本放在仓库 `local_tools/` 下，
+  **不随 Skill 包上传**（平台预检拒绝 `.ps1` 资源），仅在 Windows 本机手工执行：
 
   ```powershell
   powershell.exe -NoProfile -ExecutionPolicy Bypass -File `
-    skill/tools/render_preview.ps1 -Pptx out\presentation.pptx -OutDir out
+    ..\local_tools\render_preview.ps1 -Pptx out\presentation.pptx -OutDir out
   ```
 
   产出 `out\presentation.pdf`、`out\preview\slide-01.png …`、`out\render_check.json`；

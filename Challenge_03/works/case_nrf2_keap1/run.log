@@ -1,5 +1,5 @@
 case_id: case_nrf2_keap1
-run_at: 2026-12-09T07:56:40.604316+00:00
+run_at: 2026-12-09T10:17:54.512412+00:00
 python: 3.11.9  matplotlib: 3.8.2
 
 1) verify_sources.py case_nrf2_keap1.json case_nrf2_keap1_material.txt .  -> rc=0
