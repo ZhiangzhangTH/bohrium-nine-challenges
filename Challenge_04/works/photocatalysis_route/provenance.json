@@ -1,0 +1,93 @@
+{
+  "case_id": "photocatalysis_route",
+  "title": "光催化薄膜技术路线：六步流程与两个里程碑",
+  "generated_at": "2026-12-09T07:27:25.667659+00:00",
+  "spec_sha256": "d29408a3a49c77e9c1c3f4dd4cadd5694008bbac75de4da522532ec12ce60dc6",
+  "entities": [
+    {
+      "id": "step_1",
+      "label": "①配制前驱体溶胶",
+      "source": "①配制前驱体溶胶"
+    },
+    {
+      "id": "step_2",
+      "label": "②旋涂成膜并干燥",
+      "source": "②旋涂成膜并干燥"
+    },
+    {
+      "id": "step_3",
+      "label": "③500℃煅烧",
+      "source": "③500℃煅烧"
+    },
+    {
+      "id": "step_4",
+      "label": "④光催化降解测试",
+      "source": "④光催化降解测试"
+    },
+    {
+      "id": "step_5",
+      "label": "⑤循环稳定性测试",
+      "source": "⑤循环稳定性测试"
+    },
+    {
+      "id": "step_6",
+      "label": "⑥表征与归档",
+      "source": "⑥表征与归档"
+    },
+    {
+      "id": "ms_1",
+      "label": "M1薄膜样品完成",
+      "source": "M1薄膜样品完成（步骤③后）"
+    },
+    {
+      "id": "ms_2",
+      "label": "M2催化性能确认",
+      "source": "M2催化性能确认（步骤④后）"
+    }
+  ],
+  "relationships": [
+    {
+      "from": "step_1",
+      "to": "step_2",
+      "type": "leads_to",
+      "source": "①配制前驱体溶胶；②旋涂成膜并干燥"
+    },
+    {
+      "from": "step_2",
+      "to": "step_3",
+      "type": "leads_to",
+      "source": "②旋涂成膜并干燥；③500℃煅烧"
+    },
+    {
+      "from": "step_3",
+      "to": "step_4",
+      "type": "leads_to",
+      "source": "③500℃煅烧；④光催化降解测试"
+    },
+    {
+      "from": "step_4",
+      "to": "step_5",
+      "type": "leads_to",
+      "source": "④光催化降解测试；⑤循环稳定性测试"
+    },
+    {
+      "from": "step_5",
+      "to": "step_6",
+      "type": "leads_to",
+      "source": "⑤循环稳定性测试；⑥表征与归档"
+    },
+    {
+      "from": "step_3",
+      "to": "ms_1",
+      "type": "leads_to",
+      "source": "M1薄膜样品完成（步骤③后）"
+    },
+    {
+      "from": "step_4",
+      "to": "ms_2",
+      "type": "leads_to",
+      "source": "M2催化性能确认（步骤④后）"
+    }
+  ],
+  "renderer": "render_schematic.py"
+}

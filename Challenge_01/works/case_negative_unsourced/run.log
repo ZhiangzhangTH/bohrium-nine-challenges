@@ -1,0 +1,228 @@
+# V3 works run: case_negative_unsourced
+# spec_sha256=93bcf22f5a4f7e689ed477767963749a3f939c1ac43d1682da5738e7457cfa3a
+# python=3.11.9
+==============================================================================
+[case_negative_unsourced] $ python.exe verify_sources.py C:\Users\86198\.bohrium\desktop\prod\sessions\41eaea3f-c726-45f2-971e-cd604f2d5922\bohrium\Bohrium_Final_Submission\Challenge_01\works\case_negative_unsourced\input\spec.json C:\Users\86198\.bohrium\desktop\prod\sessions\41eaea3f-c726-45f2-971e-cd604f2d5922\bohrium\Bohrium_Final_Submission\Challenge_01\works\case_negative_unsourced\input\material.txt C:\Users\86198\.bohrium\desktop\prod\sessions\41eaea3f-c726-45f2-971e-cd604f2d5922\bohrium\Bohrium_Final_Submission\Challenge_01\works\case_negative_unsourced\output
+exit=1
+--- stdout ---
+{
+  "case_id": "case_negative_unsourced_v3",
+  "n_checked": 5,
+  "n_problems": 1,
+  "all_anchored": false,
+  "problems": [
+    {
+      "group": "entities",
+      "id": "enzyme_y",
+      "problem": "missing/UNSPECIFIED source"
+    }
+  ],
+  "n_numbers": 0,
+  "numbers_all_anchored": true,
+  "numbers_unanchored": [],
+  "strict_numbers": false,
+  "note": "mechanical anchoring check only; not scientific certification. all_anchored covers source strings; numbers_all_anchored covers numeric tokens in panel points."
+}
+==============================================================================
+[case_negative_unsourced] $ python.exe render_schematic.py C:\Users\86198\.bohrium\desktop\prod\sessions\41eaea3f-c726-45f2-971e-cd604f2d5922\bohrium\Bohrium_Final_Submission\Challenge_01\works\case_negative_unsourced\input\spec.json C:\Users\86198\.bohrium\desktop\prod\sessions\41eaea3f-c726-45f2-971e-cd604f2d5922\bohrium\Bohrium_Final_Submission\Challenge_01\works\case_negative_unsourced\output
+exit=0
+--- stdout ---
+{
+  "svg": "C:\\Users\\86198\\.bohrium\\desktop\\prod\\sessions\\41eaea3f-c726-45f2-971e-cd604f2d5922\\bohrium\\Bohrium_Final_Submission\\Challenge_01\\works\\case_negative_unsourced\\output\\figure.svg",
+  "png": "C:\\Users\\86198\\.bohrium\\desktop\\prod\\sessions\\41eaea3f-c726-45f2-971e-cd604f2d5922\\bohrium\\Bohrium_Final_Submission\\Challenge_01\\works\\case_negative_unsourced\\output\\figure.png",
+  "pdf": "C:\\Users\\86198\\.bohrium\\desktop\\prod\\sessions\\41eaea3f-c726-45f2-971e-cd604f2d5922\\bohrium\\Bohrium_Final_Submission\\Challenge_01\\works\\case_negative_unsourced\\output\\figure.pdf",
+  "n_entities": 3,
+  "n_relationships": 2
+}
+==============================================================================
+[case_negative_unsourced] $ python.exe validate_outputs.py C:\Users\86198\.bohrium\desktop\prod\sessions\41eaea3f-c726-45f2-971e-cd604f2d5922\bohrium\Bohrium_Final_Submission\Challenge_01\works\case_negative_unsourced\input\spec.json C:\Users\86198\.bohrium\desktop\prod\sessions\41eaea3f-c726-45f2-971e-cd604f2d5922\bohrium\Bohrium_Final_Submission\Challenge_01\works\case_negative_unsourced\output --kind figure --preflight C:\Users\86198\.bohrium\desktop\prod\sessions\41eaea3f-c726-45f2-971e-cd604f2d5922\bohrium\Bohrium_Final_Submission\Challenge_01\works\case_negative_unsourced\output\preflight.json
+exit=1
+--- stdout ---
+{
+  "case_id": "case_negative_unsourced_v3",
+  "kind": "figure",
+  "all_pass": false,
+  "checks": [
+    {
+      "name": "figure.svg exists",
+      "pass": true,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "figure.png exists",
+      "pass": true,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "figure.pdf exists",
+      "pass": true,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "provenance.json exists",
+      "pass": true,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "SVG has editable <text> for every label",
+      "pass": true,
+      "required": ">= 6",
+      "measured": 6
+    },
+    {
+      "name": "PNG DPI >= requested",
+      "pass": true,
+      "required": 300,
+      "measured": 300
+    },
+    {
+      "name": "PNG structurally complete (IEND)",
+      "pass": true,
+      "required": true,
+      "measured": "complete"
+    },
+    {
+      "name": "PDF structurally complete (%%EOF)",
+      "pass": true,
+      "required": true,
+      "measured": "complete"
+    },
+    {
+      "name": "provenance covers all entities & relationships",
+      "pass": true,
+      "required": "3/2",
+      "measured": "3/2"
+    },
+    {
+      "name": "no UNSPECIFIED entity source",
+      "pass": false,
+      "required": 0,
+      "measured": 1
+    }
+  ]
+}
+==============================================================================
+[case_negative_unsourced] $ python.exe assemble_result.py C:\Users\86198\.bohrium\desktop\prod\sessions\41eaea3f-c726-45f2-971e-cd604f2d5922\bohrium\Bohrium_Final_Submission\Challenge_01\works\case_negative_unsourced\input\spec.json C:\Users\86198\.bohrium\desktop\prod\sessions\41eaea3f-c726-45f2-971e-cd604f2d5922\bohrium\Bohrium_Final_Submission\Challenge_01\works\case_negative_unsourced\output
+exit=0
+--- stdout ---
+{
+  "case_id": "case_negative_unsourced_v3",
+  "status": "partial",
+  "all_pass": false,
+  "all_anchored": false,
+  "files": {
+    "figure.svg": "figure.svg",
+    "figure.png": "figure.png",
+    "figure.pdf": "figure.pdf",
+    "provenance.json": "provenance.json",
+    "preflight.json": "preflight.json",
+    "source_check.json": "source_check.json"
+  },
+  "counts": {
+    "n_entities": 3,
+    "n_relationships": 2
+  },
+  "roles": [],
+  "layout": {},
+  "truncated_panels": [],
+  "verification": [
+    {
+      "name": "figure.svg exists",
+      "pass": true,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "figure.png exists",
+      "pass": true,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "figure.pdf exists",
+      "pass": true,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "provenance.json exists",
+      "pass": true,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "SVG has editable <text> for every label",
+      "pass": true,
+      "required": ">= 6",
+      "measured": 6
+    },
+    {
+      "name": "PNG DPI >= requested",
+      "pass": true,
+      "required": 300,
+      "measured": 300
+    },
+    {
+      "name": "PNG structurally complete (IEND)",
+      "pass": true,
+      "required": true,
+      "measured": "complete"
+    },
+    {
+      "name": "PDF structurally complete (%%EOF)",
+      "pass": true,
+      "required": true,
+      "measured": "complete"
+    },
+    {
+      "name": "provenance covers all entities & relationships",
+      "pass": true,
+      "required": "3/2",
+      "measured": "3/2"
+    },
+    {
+      "name": "no UNSPECIFIED entity source",
+      "pass": false,
+      "required": 0,
+      "measured": 1
+    }
+  ],
+  "source_anchoring": {
+    "case_id": "case_negative_unsourced_v3",
+    "n_checked": 5,
+    "n_problems": 1,
+    "all_anchored": false,
+    "problems": [
+      {
+        "group": "entities",
+        "id": "enzyme_y",
+        "problem": "missing/UNSPECIFIED source"
+      }
+    ],
+    "n_numbers": 0,
+    "numbers_all_anchored": true,
+    "numbers_unanchored": [],
+    "strict_numbers": false,
+    "note": "mechanical anchoring check only; not scientific certification. all_anchored covers source strings; numbers_all_anchored covers numeric tokens in panel points."
+  },
+  "output_contract": {
+    "kind": "figure",
+    "files": [
+      "figure.svg",
+      "figure.png",
+      "figure.pdf",
+      "provenance.json",
+      "preflight.json",
+      "source_check.json",
+      "result.json"
+    ],
+    "editable_svg": true
+  },
+  "limits": "status is partial: all_pass=False, all_anchored=False"
+}
+
+SUMMARY {"case_id": "case_negative_unsourced_v3", "spec_sha256": "93bcf22f5a4f7e689ed477767963749a3f939c1ac43d1682da5738e7457cfa3a", "exits": {"verify_sources": 1, "render_schematic": 0, "validate_outputs": 1, "assemble_result": 0}, "status": "partial", "all_pass": false, "all_anchored": false, "pass": true}

@@ -1,0 +1,45 @@
+{
+  "case_id": "case_materials_exp",
+  "title": "GNoME 稳定晶体库：实验合作者能直接用什么、还缺什么（材料实验组版）",
+  "generated_at": "2026-12-09T07:44:39.773906+00:00",
+  "builder": "build_pptx.py",
+  "n_slides": 6,
+  "slides": [
+    {
+      "slide_index": 2,
+      "title": "这不是合成论文：交付物是 421,000 个计算稳定晶体和可筛选清单",
+      "source": "Stable discoveries that are on the final convex hull will be made available to screen for technological applications, as we demonstrate for layered materials and solid-electrolyte candidates.",
+      "n_bullets": 4,
+      "has_notes": true
+    },
+    {
+      "slide_index": 3,
+      "title": "「计算稳定」不等于「已合成」：独立实验匹配只有 736 个结构",
+      "source": "Of the experimental structures aggregated in the ICSD, 736 match structures that were independently obtained through GNoME.",
+      "n_bullets": 4,
+      "has_notes": true
+    },
+    {
+      "slide_index": 4,
+      "title": "按应用筛出的清单已可用：层状约 52,000、Li 离子导体 528",
+      "source": "Methods from previous studies suggest that approximately 1,000 layered materials are stable compared with the Materials Project, whereas this number increases to about 52,000 with GNoME-based discoveries.",
+      "n_bullets": 4,
+      "has_notes": true
+    },
+    {
+      "slide_index": 5,
+      "title": "两个必须提前告知实验端的风险：凸包会被推翻，动力学与可合成性未验证",
+      "source": "Some open problems remain for the transition of findings in applications, including a greater understanding of phase transitions through competing polymorphs, dynamic stability arising from vibrational profiles and configurational entropies and, ultimately, synthesizability.",
+      "n_bullets": 4,
+      "has_notes": true
+    },
+    {
+      "slide_index": 6,
+      "title": "合作建议：先做小批可合成性筛查，再谈器件级验证",
+      "source": "Clustering by means of prototype analysis supports the diversity of discovered crystals with GNoME, leading to more than 45,500 novel prototypes in Fig. 2c (a 5.6 times increase from 8,000 of the Materials Project)",
+      "n_bullets": 4,
+      "has_notes": true
+    }
+  ],
+  "renderer_available": false
+}

@@ -1,0 +1,13 @@
+case_id: case_tgfb_smad
+run_at: 2026-12-09T07:56:34.343611+00:00
+python: 3.11.9  matplotlib: 3.8.2
+
+1) verify_sources.py case_tgfb_smad.json case_tgfb_smad_material.txt .  -> rc=0
+2) render_mechanism.py case_tgfb_smad.json .  -> rc=0
+3) validate_outputs.py case_tgfb_smad.json . --kind figure  -> rc=0 (all_pass=True)
+4) assemble_result.py case_tgfb_smad.json .  -> rc=0 (status=complete)
+
+semantic_issues: 0
+spec_sha256: b7101370b81128d5905b81ec6b4771783baf8472839a48e762e1d2eecbc30b8c
+source_check: all_anchored=True n_checked=13
+layout: has_cycle=False edges_through_nodes=0

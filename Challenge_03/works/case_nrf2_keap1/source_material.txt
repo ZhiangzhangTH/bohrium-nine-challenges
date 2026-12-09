@@ -1,0 +1,23 @@
+案例材料：KEAP1–NFE2L2(NRF2) 抗氧化反应（人源 HSA；V3 新夹具，非官方案例）
+来源核对：UniProt 条目经 rest.uniprot.org 核对（2026-12-09）；Reactome R-HSA-9755511 经 reactome.org ContentService 核对（2026-12-09）；GO 术语为公共本体编号。
+
+【胞质滞留层】
+F1. KEAP1 是 NFE2L2 的胞质抑制因子（INRF2）。[UniProt Q14145 (KEAP1)]
+F2. KEAP1 与 NFE2L2 结合，将其滞留于胞质。[Reactome R-HSA-9755511 KEAP1-NFE2L2 pathway]
+F3. CUL3 是 KEAP1 泛素连接酶复合物的组分。[UniProt Q13618 (CUL3)]
+F4. CUL3 参与 KEAP1 复合物介导的 NFE2L2 泛素化。[Reactome R-HSA-9755511 KEAP1-NFE2L2 pathway; UniProt Q13618 (CUL3)]
+
+【应激与核转位层】
+F5. 活性氧（ROS）参与细胞氧化应激反应。[Gene Ontology GO:0034599 (cellular response to oxidative stress)]
+F6. ROS 氧化 KEAP1 半胱氨酸残基，解除 KEAP1 对 NFE2L2 的抑制。[Gene Ontology GO:0034599 (cellular response to oxidative stress); Reactome R-HSA-9755511 KEAP1-NFE2L2 pathway]
+F7. NFE2L2 是核因子 erythroid 2 相关因子 2（NRF2）。[UniProt Q16236 (NFE2L2)]
+F8. 氧化应激下 NFE2L2 转位进入细胞核。[Reactome R-HSA-9755511 KEAP1-NFE2L2 pathway]
+F9. 细胞核是 NFE2L2 发挥转录调控的区室。[Gene Ontology GO:0005634 (nucleus)]
+
+【ARE 靶基因层】
+F10. 核内 NFE2L2 结合 ARE 并激活 HMOX1、NQO1 等靶基因。[Reactome R-HSA-9755511 KEAP1-NFE2L2 pathway; UniProt P09601 (HMOX1); UniProt P15559 (NQO1)]
+F11. HMOX1 编码血红素加氧酶 1。[UniProt P09601 (HMOX1)]
+F12. NQO1 编码 NAD(P)H 醌脱氢酶 1。[UniProt P15559 (NQO1)]
+
+【边界说明】
+本夹具以“扁平图 + 区室节点 + 转运边”表达跨区室事件：细胞核是独立节点，NFE2L2→细胞核 为 transports 边，并未绘制包含关系或膜结构；胞质、线粒体等其他区室未画入。

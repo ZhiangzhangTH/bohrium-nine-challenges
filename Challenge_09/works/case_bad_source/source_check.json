@@ -1,0 +1,18 @@
+{
+  "case_id": "case_bad_source",
+  "n_checked": 3,
+  "n_problems": 1,
+  "all_anchored": false,
+  "problems": [
+    {
+      "group": "slides",
+      "id": "来源缺失的一页（应被拦截）",
+      "problem": "missing/UNSPECIFIED source"
+    }
+  ],
+  "n_numbers": 0,
+  "numbers_all_anchored": true,
+  "numbers_unanchored": [],
+  "strict_numbers": false,
+  "note": "mechanical anchoring check only; not scientific certification. all_anchored covers source strings; numbers_all_anchored covers numeric tokens in panel points."
+}

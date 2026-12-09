@@ -1,0 +1,67 @@
+{
+  "case_id": "membrane_bad_ref",
+  "kind": "figure",
+  "all_pass": false,
+  "checks": [
+    {
+      "name": "figure.svg exists",
+      "pass": false,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "figure.png exists",
+      "pass": false,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "figure.pdf exists",
+      "pass": false,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "provenance.json exists",
+      "pass": false,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "SVG has editable <text> for every label",
+      "pass": false,
+      "required": ">= 5",
+      "measured": -1
+    },
+    {
+      "name": "PNG DPI >= requested",
+      "pass": false,
+      "required": 300,
+      "measured": "unreadable"
+    },
+    {
+      "name": "PNG structurally complete (IEND)",
+      "pass": false,
+      "required": true,
+      "measured": "missing"
+    },
+    {
+      "name": "PDF structurally complete (%%EOF)",
+      "pass": false,
+      "required": true,
+      "measured": "missing"
+    },
+    {
+      "name": "provenance covers all entities & relationships",
+      "pass": false,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "no UNSPECIFIED entity source",
+      "pass": false,
+      "required": null,
+      "measured": null
+    }
+  ]
+}

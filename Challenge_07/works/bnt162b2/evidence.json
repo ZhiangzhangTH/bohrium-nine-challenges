@@ -1,0 +1,59 @@
+{
+  "case_id": "bnt162b2",
+  "title": "BNT162b2 mRNA 疫苗：6 个月效力与安全性（NEJM 2021）",
+  "generated_at": "2026-12-09T07:40:16.167331+00:00",
+  "builder": "build_pptx.py",
+  "n_slides": 8,
+  "slides": [
+    {
+      "slide_index": 2,
+      "title": "问题｜疫苗效力能维持多久？",
+      "source": "Thomas et al. 2021, NEJM, Abstract — Background",
+      "n_bullets": 4,
+      "has_notes": true
+    },
+    {
+      "slide_index": 3,
+      "title": "方法｜44,165 人的对照试验",
+      "source": "Thomas et al. 2021, NEJM, Abstract — Methods",
+      "n_bullets": 4,
+      "has_notes": true
+    },
+    {
+      "slide_index": 4,
+      "title": "方法｜6 个月随访的口径",
+      "source": "Thomas et al. 2021, NEJM, Abstract — Methods / Results",
+      "n_bullets": 4,
+      "has_notes": true
+    },
+    {
+      "slide_index": 5,
+      "title": "结果｜6 个月效力 91.3%",
+      "source": "Thomas et al. 2021, NEJM, Abstract — Results",
+      "n_bullets": 4,
+      "has_notes": true
+    },
+    {
+      "slide_index": 6,
+      "title": "结果｜重症保护 96.7%",
+      "source": "Thomas et al. 2021, NEJM, Abstract — Results",
+      "n_bullets": 4,
+      "has_notes": true
+    },
+    {
+      "slide_index": 7,
+      "title": "限制｜6 个月与亚组精度",
+      "source": "Thomas et al. 2021, NEJM, Abstract — Methods / Results",
+      "n_bullets": 4,
+      "has_notes": true
+    },
+    {
+      "slide_index": 8,
+      "title": "结论｜高效但需持续监测",
+      "source": "Thomas et al. 2021, NEJM, Abstract — Conclusions",
+      "n_bullets": 4,
+      "has_notes": true
+    }
+  ],
+  "renderer_available": false
+}

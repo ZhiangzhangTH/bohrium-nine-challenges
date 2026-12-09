@@ -1,0 +1,49 @@
+{
+  "case_id": "filtration_truncated",
+  "title": "减压过滤装置：漏斗—抽滤瓶—真空泵/滤液瓶（负例：PDF 截断）",
+  "generated_at": "2026-12-09T07:27:30.597437+00:00",
+  "spec_sha256": "872acc908e245f9b56775ffcccba16ef5be650b76cf071e72e5d36d2bb867c7c",
+  "entities": [
+    {
+      "id": "buchner",
+      "label": "布氏漏斗",
+      "source": "布氏漏斗(1)"
+    },
+    {
+      "id": "flask",
+      "label": "抽滤瓶",
+      "source": "抽滤瓶(2)"
+    },
+    {
+      "id": "vacuum_pump",
+      "label": "真空泵",
+      "source": "真空泵(3)"
+    },
+    {
+      "id": "filtrate",
+      "label": "滤液瓶",
+      "source": "滤液瓶(4)"
+    }
+  ],
+  "relationships": [
+    {
+      "from": "buchner",
+      "to": "flask",
+      "type": "flows_to",
+      "source": "布氏漏斗(1)下端接抽滤瓶(2)"
+    },
+    {
+      "from": "flask",
+      "to": "vacuum_pump",
+      "type": "flows_to",
+      "source": "抽滤瓶(2)侧口经真空管接真空泵(3)"
+    },
+    {
+      "from": "flask",
+      "to": "filtrate",
+      "type": "flows_to",
+      "source": "抽滤瓶(2)底部接滤液瓶(4)"
+    }
+  ],
+  "renderer": "render_schematic.py"
+}

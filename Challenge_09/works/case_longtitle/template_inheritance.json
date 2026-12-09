@@ -1,0 +1,1049 @@
+{
+  "case_id": "case_longtitle",
+  "template": "template.pptx",
+  "template_sha256": "d79deb346839ea6554d54ec0c8915e16a8b6f1f1e79f15520c30464c75d8dbb1",
+  "pptx_sha256": "adf191e3b3bca7c27a80f17d6d829d5b09d8b93854a46b05fe71cfb4e9fac95e",
+  "generated_at": "2026-12-09T07:52:03.979727+00:00",
+  "builder": "apply_template.py",
+  "n_slides": 5,
+  "masters_used": [
+    "学术汇报母版"
+  ],
+  "layouts_used": [
+    "封面版式",
+    "内容版式",
+    "章节版式",
+    "双栏版式",
+    "内容版式"
+  ],
+  "all_pass": true,
+  "assertions": {
+    "layouts_match": true,
+    "placeholders_verified": true,
+    "placeholder_idx_match": true,
+    "positions_inherited": true,
+    "footers_from_layout_placeholder": true,
+    "no_handwritten_textboxes": true,
+    "renderer_available": false
+  },
+  "global_checks": [
+    {
+      "check": "target master present in deck",
+      "pass": true,
+      "expected": "学术汇报母版",
+      "found": [
+        "学术汇报母版"
+      ]
+    },
+    {
+      "check": "slide count == cover + spec.slides",
+      "pass": true,
+      "expected": 5,
+      "found": 5
+    },
+    {
+      "check": "master bodyStyle defines buChar (bullet source)",
+      "pass": true,
+      "found": true
+    },
+    {
+      "check": "deck-wide non-placeholder textbox count == 0",
+      "pass": true,
+      "found": 0
+    }
+  ],
+  "slides": [
+    {
+      "slide_index": 1,
+      "kind": "cover",
+      "layout": {
+        "requested": "封面版式",
+        "actual": "封面版式",
+        "index": 0,
+        "master": "学术汇报母版",
+        "master_index": 0
+      },
+      "placeholder_map": [
+        {
+          "idx": 0,
+          "role": "title",
+          "type": "CENTER_TITLE (3)",
+          "is_placeholder": true,
+          "shape_id": 2,
+          "text": "AlphaFold 3：在统一框架下处理蛋白–配体、蛋白–核酸与抗体–抗原复合物的结构预测及其边界",
+          "text_matches_spec": true,
+          "spPr_has_xfrm": false,
+          "position_inherited_from_layout": true,
+          "effective_left_in": 1.1,
+          "layout_left_in": 1.1,
+          "effective_top_in": 1.95,
+          "layout_top_in": 1.95,
+          "explicit_size_pt": 36.0
+        },
+        {
+          "idx": 1,
+          "role": "subtitle",
+          "type": "SUBTITLE (4)",
+          "is_placeholder": true,
+          "shape_id": 3,
+          "text": "长标题/双栏/章节页的版式约束压力用例 · Nature 630, 493–500 (2024)",
+          "text_matches_spec": true,
+          "spPr_has_xfrm": false,
+          "position_inherited_from_layout": true,
+          "effective_left_in": 1.15,
+          "layout_left_in": 1.15,
+          "effective_top_in": 4.2,
+          "layout_top_in": 4.2,
+          "explicit_size_pt": 18.0
+        }
+      ],
+      "footer": {
+        "idx": 11,
+        "is_placeholder": true,
+        "type": "FOOTER (15)",
+        "text": "AlphaFold 3 · 版式压力用例 · Nature 630:493–500 (2024)",
+        "from_layout_placeholder": true
+      },
+      "slide_number": null,
+      "non_placeholder_textboxes": 0,
+      "bullets": {
+        "inherited_from_layout": null,
+        "layout_defines_bullet": false
+      },
+      "source": null,
+      "fit": {
+        "title": {
+          "estimated_lines": 2.0,
+          "capacity_lines": 4.1,
+          "overflow": false,
+          "pt": 36.0,
+          "base_pt": 36.0,
+          "actions": [],
+          "needs_split": false,
+          "box_w_in": 11.0,
+          "box_h_in": 2.15
+        }
+      },
+      "checks": [
+        {
+          "check": "slide_layout.name matches target",
+          "pass": true,
+          "expected": "封面版式",
+          "found": "封面版式",
+          "layout_index": 0
+        },
+        {
+          "check": "slide inherits from target master",
+          "pass": true,
+          "expected": "学术汇报母版",
+          "found": "学术汇报母版"
+        },
+        {
+          "check": "cover uses real template layout (not Blank)",
+          "pass": true,
+          "found": "封面版式"
+        },
+        {
+          "check": "placeholder idx=0 (title) present",
+          "pass": true,
+          "idx": 0,
+          "is_placeholder": true,
+          "found_idx": 0,
+          "type": "CENTER_TITLE (3)",
+          "shape_id": 2
+        },
+        {
+          "check": "placeholder idx=0 text == spec",
+          "pass": true,
+          "idx": 0,
+          "expected": "AlphaFold 3：在统一框架下处理蛋白–配体、蛋白–核酸与抗体–抗原复合物的结构预测及其边界",
+          "found": "AlphaFold 3：在统一框架下处理蛋白–配体、蛋白–核酸与抗体–抗原复合物的结构预测及其边界"
+        },
+        {
+          "check": "placeholder idx=0 position inherited from layout",
+          "pass": true,
+          "idx": 0,
+          "explicit_xfrm": false,
+          "slide_left": 1.1,
+          "layout_left": 1.1
+        },
+        {
+          "check": "placeholder idx=1 (subtitle) present",
+          "pass": true,
+          "idx": 1,
+          "is_placeholder": true,
+          "found_idx": 1,
+          "type": "SUBTITLE (4)",
+          "shape_id": 3
+        },
+        {
+          "check": "placeholder idx=1 text == spec",
+          "pass": true,
+          "idx": 1,
+          "expected": "长标题/双栏/章节页的版式约束压力用例 · Nature 630, 493–500 (2024)",
+          "found": "长标题/双栏/章节页的版式约束压力用例 · Nature 630, 493–500 (2024)"
+        },
+        {
+          "check": "placeholder idx=1 position inherited from layout",
+          "pass": true,
+          "idx": 1,
+          "explicit_xfrm": false,
+          "slide_left": 1.15,
+          "layout_left": 1.15
+        },
+        {
+          "check": "footer is a real FOOTER placeholder (idx=11)",
+          "pass": true,
+          "idx": 11,
+          "type": "FOOTER (15)",
+          "is_placeholder": true,
+          "text": "AlphaFold 3 · 版式压力用例 · Nature 630:493–500 (2024)"
+        },
+        {
+          "check": "footer text matches template/slide footer_text",
+          "pass": true,
+          "expected": "AlphaFold 3 · 版式压力用例 · Nature 630:493–500 (2024)",
+          "found": "AlphaFold 3 · 版式压力用例 · Nature 630:493–500 (2024)"
+        },
+        {
+          "check": "layout also declares FOOTER placeholder (inheritance source)",
+          "pass": true,
+          "layout_has_footer": true
+        },
+        {
+          "check": "no slide-number placeholder on cover (as configured)",
+          "pass": true
+        },
+        {
+          "check": "no hand-written textboxes carrying content",
+          "pass": true,
+          "stray": []
+        },
+        {
+          "check": "master decoration not copied onto slide (inherited)",
+          "pass": true,
+          "copies": []
+        }
+      ],
+      "all_pass": true
+    },
+    {
+      "slide_index": 2,
+      "kind": "content",
+      "layout": {
+        "requested": "内容版式",
+        "actual": "内容版式",
+        "index": 1,
+        "master": "学术汇报母版",
+        "master_index": 0
+      },
+      "placeholder_map": [
+        {
+          "idx": 0,
+          "role": "title",
+          "type": "TITLE (1)",
+          "is_placeholder": true,
+          "shape_id": 2,
+          "text": "研究问题：当复合物同时包含蛋白、核酸、小分子与离子时，单一专用预测器为何无法给出可比较的结构假设，这一缺口在真实科研流程中会造成什么后果，我们又该如何在模板限定的版心内把这条主线讲清楚而不丢失任何证据定位",
+          "text_matches_spec": true,
+          "spPr_has_xfrm": false,
+          "position_inherited_from_layout": true,
+          "effective_left_in": 0.72,
+          "layout_left_in": 0.72,
+          "effective_top_in": 0.5,
+          "layout_top_in": 0.5,
+          "explicit_size_pt": 24.0
+        },
+        {
+          "idx": 1,
+          "role": "body",
+          "type": "OBJECT (7)",
+          "is_placeholder": true,
+          "shape_id": 3,
+          "text": "专用方法只覆盖单一相互作用类型，跨类型比较缺少共同基准（Introduction）\n经典对接依赖口袋等特权信息，真实盲对接不可用（PoseBusters）\n结构假设不可比较，会直接影响下游实验设计（Fig. 1c）",
+          "text_matches_spec": true,
+          "spPr_has_xfrm": false,
+          "position_inherited_from_layout": true,
+          "effective_left_in": 0.78,
+          "layout_left_in": 0.78,
+          "effective_top_in": 2.02,
+          "layout_top_in": 2.02,
+          "explicit_size_pt": 18.0
+        }
+      ],
+      "footer": {
+        "idx": 11,
+        "is_placeholder": true,
+        "type": "FOOTER (15)",
+        "text": "AlphaFold 3 · 超长标题 · Nature 630:493–500 (2024)",
+        "from_layout_placeholder": true
+      },
+      "slide_number": {
+        "idx": 12,
+        "is_placeholder": true,
+        "field": "slidenum",
+        "value": 2
+      },
+      "non_placeholder_textboxes": 0,
+      "bullets": {
+        "inherited_from_layout": true,
+        "layout_defines_bullet": true
+      },
+      "source": "Abramson et al. 2024, Nature 630:493–500, Introduction (p.1)",
+      "fit": {
+        "title": {
+          "estimated_lines": 3.0,
+          "capacity_lines": 3.9,
+          "overflow": false,
+          "pt": 24.0,
+          "base_pt": 30.0,
+          "actions": [
+            "downsize 30.0->28.0pt (estimated overflow)",
+            "downsize 30.0->26.0pt (estimated overflow)",
+            "downsize 30.0->24.0pt (estimated overflow)"
+          ],
+          "needs_split": false,
+          "box_w_in": 11.9,
+          "box_h_in": 1.35
+        },
+        "body": {
+          "estimated_lines": 3.5,
+          "capacity_lines": 14.8,
+          "overflow": false,
+          "pt": 18.0,
+          "base_pt": 18.0,
+          "actions": [],
+          "needs_split": false
+        }
+      },
+      "checks": [
+        {
+          "check": "slide_layout.name matches target",
+          "pass": true,
+          "expected": "内容版式",
+          "found": "内容版式",
+          "layout_index": 1
+        },
+        {
+          "check": "slide inherits from target master",
+          "pass": true,
+          "expected": "学术汇报母版",
+          "found": "学术汇报母版"
+        },
+        {
+          "check": "placeholder idx=0 (title) present",
+          "pass": true,
+          "idx": 0,
+          "is_placeholder": true,
+          "found_idx": 0,
+          "type": "TITLE (1)",
+          "shape_id": 2
+        },
+        {
+          "check": "placeholder idx=0 text == spec",
+          "pass": true,
+          "idx": 0,
+          "expected": "研究问题：当复合物同时包含蛋白、核酸、小分子与离子时，单一专用预测器为何无法给出可比较的结构假设，这一缺口在真实科研流程中会造成什么后果，我们又该如何在模板限定",
+          "found": "研究问题：当复合物同时包含蛋白、核酸、小分子与离子时，单一专用预测器为何无法给出可比较的结构假设，这一缺口在真实科研流程中会造成什么后果，我们又该如何在模板限定"
+        },
+        {
+          "check": "placeholder idx=0 position inherited from layout",
+          "pass": true,
+          "idx": 0,
+          "explicit_xfrm": false,
+          "slide_left": 0.72,
+          "layout_left": 0.72
+        },
+        {
+          "check": "placeholder idx=1 (body) present",
+          "pass": true,
+          "idx": 1,
+          "is_placeholder": true,
+          "found_idx": 1,
+          "type": "OBJECT (7)",
+          "shape_id": 3
+        },
+        {
+          "check": "placeholder idx=1 text == spec",
+          "pass": true,
+          "idx": 1,
+          "expected": "专用方法只覆盖单一相互作用类型，跨类型比较缺少共同基准（Introduction）\n经典对接依赖口袋等特权信息，真实盲对接不可用（PoseBusters）\n结构",
+          "found": "专用方法只覆盖单一相互作用类型，跨类型比较缺少共同基准（Introduction）\n经典对接依赖口袋等特权信息，真实盲对接不可用（PoseBusters）\n结构"
+        },
+        {
+          "check": "placeholder idx=1 position inherited from layout",
+          "pass": true,
+          "idx": 1,
+          "explicit_xfrm": false,
+          "slide_left": 0.78,
+          "layout_left": 0.78
+        },
+        {
+          "check": "footer is a real FOOTER placeholder (idx=11)",
+          "pass": true,
+          "idx": 11,
+          "type": "FOOTER (15)",
+          "is_placeholder": true,
+          "text": "AlphaFold 3 · 超长标题 · Nature 630:493–500 (2024)"
+        },
+        {
+          "check": "footer text matches template/slide footer_text",
+          "pass": true,
+          "expected": "AlphaFold 3 · 超长标题 · Nature 630:493–500 (2024)",
+          "found": "AlphaFold 3 · 超长标题 · Nature 630:493–500 (2024)"
+        },
+        {
+          "check": "layout also declares FOOTER placeholder (inheritance source)",
+          "pass": true,
+          "layout_has_footer": true
+        },
+        {
+          "check": "slide number placeholder contains slidenum field",
+          "pass": true,
+          "idx": 12,
+          "is_field": true
+        },
+        {
+          "check": "no hand-written textboxes carrying content",
+          "pass": true,
+          "stray": []
+        },
+        {
+          "check": "bullets inherited from layout lstStyle (no buChar on slide)",
+          "pass": true,
+          "explicit_bullet_on_slide": false,
+          "layout_defines_bullet": true
+        },
+        {
+          "check": "master decoration not copied onto slide (inherited)",
+          "pass": true,
+          "copies": []
+        }
+      ],
+      "all_pass": true
+    },
+    {
+      "slide_index": 3,
+      "kind": "section",
+      "layout": {
+        "requested": "章节版式",
+        "actual": "章节版式",
+        "index": 2,
+        "master": "学术汇报母版",
+        "master_index": 0
+      },
+      "placeholder_map": [
+        {
+          "idx": 0,
+          "role": "title",
+          "type": "TITLE (1)",
+          "is_placeholder": true,
+          "shape_id": 2,
+          "text": "证据链：从架构到基准，再到失败模式的逐层核对",
+          "text_matches_spec": true,
+          "spPr_has_xfrm": false,
+          "position_inherited_from_layout": true,
+          "effective_left_in": 1.3,
+          "layout_left_in": 1.3,
+          "effective_top_in": 2.35,
+          "layout_top_in": 2.35,
+          "explicit_size_pt": 30.0
+        },
+        {
+          "idx": 1,
+          "role": "body",
+          "type": "BODY (2)",
+          "is_placeholder": true,
+          "shape_id": 3,
+          "text": "架构 → 基准 → 限制，三段各自可回读",
+          "text_matches_spec": true,
+          "spPr_has_xfrm": false,
+          "position_inherited_from_layout": true,
+          "effective_left_in": 1.35,
+          "layout_left_in": 1.35,
+          "effective_top_in": 4.05,
+          "layout_top_in": 4.05,
+          "explicit_size_pt": 18.0
+        }
+      ],
+      "footer": {
+        "idx": 11,
+        "is_placeholder": true,
+        "type": "FOOTER (15)",
+        "text": "AlphaFold 3 · 证据链 · Nature 630:493–500 (2024)",
+        "from_layout_placeholder": true
+      },
+      "slide_number": {
+        "idx": 12,
+        "is_placeholder": true,
+        "field": "slidenum",
+        "value": 3
+      },
+      "non_placeholder_textboxes": 0,
+      "bullets": {
+        "inherited_from_layout": true,
+        "layout_defines_bullet": true
+      },
+      "source": "Abramson et al. 2024, Nature 630:493–500, Methods (structure overview)",
+      "fit": {
+        "title": {
+          "estimated_lines": 1.0,
+          "capacity_lines": 3.5,
+          "overflow": false,
+          "pt": 30.0,
+          "base_pt": 30.0,
+          "actions": [],
+          "needs_split": false,
+          "box_w_in": 10.6,
+          "box_h_in": 1.55
+        },
+        "body": {
+          "estimated_lines": 1.0,
+          "capacity_lines": 2.9,
+          "overflow": false,
+          "pt": 18.0,
+          "base_pt": 18.0,
+          "actions": [],
+          "needs_split": false
+        }
+      },
+      "checks": [
+        {
+          "check": "slide_layout.name matches target",
+          "pass": true,
+          "expected": "章节版式",
+          "found": "章节版式",
+          "layout_index": 2
+        },
+        {
+          "check": "slide inherits from target master",
+          "pass": true,
+          "expected": "学术汇报母版",
+          "found": "学术汇报母版"
+        },
+        {
+          "check": "placeholder idx=0 (title) present",
+          "pass": true,
+          "idx": 0,
+          "is_placeholder": true,
+          "found_idx": 0,
+          "type": "TITLE (1)",
+          "shape_id": 2
+        },
+        {
+          "check": "placeholder idx=0 text == spec",
+          "pass": true,
+          "idx": 0,
+          "expected": "证据链：从架构到基准，再到失败模式的逐层核对",
+          "found": "证据链：从架构到基准，再到失败模式的逐层核对"
+        },
+        {
+          "check": "placeholder idx=0 position inherited from layout",
+          "pass": true,
+          "idx": 0,
+          "explicit_xfrm": false,
+          "slide_left": 1.3,
+          "layout_left": 1.3
+        },
+        {
+          "check": "placeholder idx=1 (body) present",
+          "pass": true,
+          "idx": 1,
+          "is_placeholder": true,
+          "found_idx": 1,
+          "type": "BODY (2)",
+          "shape_id": 3
+        },
+        {
+          "check": "placeholder idx=1 text == spec",
+          "pass": true,
+          "idx": 1,
+          "expected": "架构 → 基准 → 限制，三段各自可回读",
+          "found": "架构 → 基准 → 限制，三段各自可回读"
+        },
+        {
+          "check": "placeholder idx=1 position inherited from layout",
+          "pass": true,
+          "idx": 1,
+          "explicit_xfrm": false,
+          "slide_left": 1.35,
+          "layout_left": 1.35
+        },
+        {
+          "check": "footer is a real FOOTER placeholder (idx=11)",
+          "pass": true,
+          "idx": 11,
+          "type": "FOOTER (15)",
+          "is_placeholder": true,
+          "text": "AlphaFold 3 · 证据链 · Nature 630:493–500 (2024)"
+        },
+        {
+          "check": "footer text matches template/slide footer_text",
+          "pass": true,
+          "expected": "AlphaFold 3 · 证据链 · Nature 630:493–500 (2024)",
+          "found": "AlphaFold 3 · 证据链 · Nature 630:493–500 (2024)"
+        },
+        {
+          "check": "layout also declares FOOTER placeholder (inheritance source)",
+          "pass": true,
+          "layout_has_footer": true
+        },
+        {
+          "check": "slide number placeholder contains slidenum field",
+          "pass": true,
+          "idx": 12,
+          "is_field": true
+        },
+        {
+          "check": "no hand-written textboxes carrying content",
+          "pass": true,
+          "stray": []
+        },
+        {
+          "check": "bullets inherited from layout lstStyle (no buChar on slide)",
+          "pass": true,
+          "explicit_bullet_on_slide": false,
+          "layout_defines_bullet": true
+        },
+        {
+          "check": "master decoration not copied onto slide (inherited)",
+          "pass": true,
+          "copies": []
+        }
+      ],
+      "all_pass": true
+    },
+    {
+      "slide_index": 4,
+      "kind": "two_column",
+      "layout": {
+        "requested": "双栏版式",
+        "actual": "双栏版式",
+        "index": 3,
+        "master": "学术汇报母版",
+        "master_index": 0
+      },
+      "placeholder_map": [
+        {
+          "idx": 0,
+          "role": "title",
+          "type": "TITLE (1)",
+          "is_placeholder": true,
+          "shape_id": 2,
+          "text": "方法：Pairformer 主干与原子级扩散模块的分工",
+          "text_matches_spec": true,
+          "spPr_has_xfrm": false,
+          "position_inherited_from_layout": true,
+          "effective_left_in": 0.72,
+          "layout_left_in": 0.72,
+          "effective_top_in": 0.5,
+          "layout_top_in": 0.5,
+          "explicit_size_pt": 30.0
+        },
+        {
+          "idx": 1,
+          "role": "body_left",
+          "type": "OBJECT (7)",
+          "is_placeholder": true,
+          "shape_id": 3,
+          "text": "主干 48 个 block；pair 表示 c = 128，single 表示 c = 384（Fig. 2a）\n扩散模块直接作用于原始原子坐标，不用旋转框架或等变处理（Fig. 2b）\n训练目标是对加噪坐标去噪，迫使网络学习多尺度结构（Fig. 2b）",
+          "text_matches_spec": true,
+          "spPr_has_xfrm": false,
+          "position_inherited_from_layout": true,
+          "effective_left_in": 0.75,
+          "layout_left_in": 0.75,
+          "effective_top_in": 2.02,
+          "layout_top_in": 2.02,
+          "explicit_size_pt": 18.0
+        },
+        {
+          "idx": 2,
+          "role": "body_right",
+          "type": "OBJECT (7)",
+          "is_placeholder": true,
+          "shape_id": 4,
+          "text": "输入覆盖蛋白序列、核酸、小分子与离子（Abstract）\n输出是原子坐标分布，可多次采样并排序（Fig. 2b）\npLDDT / PAE / ipTM 等置信度与真实精度校准（Fig. 4）\n左栏较长、右栏较短，用于验证双栏各自独立估溢出",
+          "text_matches_spec": true,
+          "spPr_has_xfrm": false,
+          "position_inherited_from_layout": true,
+          "effective_left_in": 6.85,
+          "layout_left_in": 6.85,
+          "effective_top_in": 2.02,
+          "layout_top_in": 2.02,
+          "explicit_size_pt": 18.0
+        }
+      ],
+      "footer": {
+        "idx": 11,
+        "is_placeholder": true,
+        "type": "FOOTER (15)",
+        "text": "AlphaFold 3 · 双栏方法 · Nature 630:493–500 (2024)",
+        "from_layout_placeholder": true
+      },
+      "slide_number": {
+        "idx": 12,
+        "is_placeholder": true,
+        "field": "slidenum",
+        "value": 4
+      },
+      "non_placeholder_textboxes": 0,
+      "bullets": {
+        "inherited_from_layout": true,
+        "layout_defines_bullet": true
+      },
+      "source": "Abramson et al. 2024, Nature 630:493–500, Methods / Fig. 2a–b",
+      "fit": {
+        "title": {
+          "estimated_lines": 1.0,
+          "capacity_lines": 3.1,
+          "overflow": false,
+          "pt": 30.0,
+          "base_pt": 30.0,
+          "actions": [],
+          "needs_split": false,
+          "box_w_in": 11.9,
+          "box_h_in": 1.35
+        },
+        "body_left": {
+          "estimated_lines": 6.5,
+          "capacity_lines": 14.6,
+          "overflow": false,
+          "pt": 18.0,
+          "base_pt": 18.0,
+          "actions": [],
+          "needs_split": false
+        },
+        "body_right": {
+          "estimated_lines": 7.8,
+          "capacity_lines": 14.6,
+          "overflow": false,
+          "pt": 18.0,
+          "base_pt": 18.0,
+          "actions": [],
+          "needs_split": false
+        }
+      },
+      "checks": [
+        {
+          "check": "slide_layout.name matches target",
+          "pass": true,
+          "expected": "双栏版式",
+          "found": "双栏版式",
+          "layout_index": 3
+        },
+        {
+          "check": "slide inherits from target master",
+          "pass": true,
+          "expected": "学术汇报母版",
+          "found": "学术汇报母版"
+        },
+        {
+          "check": "placeholder idx=0 (title) present",
+          "pass": true,
+          "idx": 0,
+          "is_placeholder": true,
+          "found_idx": 0,
+          "type": "TITLE (1)",
+          "shape_id": 2
+        },
+        {
+          "check": "placeholder idx=0 text == spec",
+          "pass": true,
+          "idx": 0,
+          "expected": "方法：Pairformer 主干与原子级扩散模块的分工",
+          "found": "方法：Pairformer 主干与原子级扩散模块的分工"
+        },
+        {
+          "check": "placeholder idx=0 position inherited from layout",
+          "pass": true,
+          "idx": 0,
+          "explicit_xfrm": false,
+          "slide_left": 0.72,
+          "layout_left": 0.72
+        },
+        {
+          "check": "placeholder idx=1 (body_left) present",
+          "pass": true,
+          "idx": 1,
+          "is_placeholder": true,
+          "found_idx": 1,
+          "type": "OBJECT (7)",
+          "shape_id": 3
+        },
+        {
+          "check": "placeholder idx=1 text == spec",
+          "pass": true,
+          "idx": 1,
+          "expected": "主干 48 个 block；pair 表示 c = 128，single 表示 c = 384（Fig. 2a）\n扩散模块直接作用于原始原子坐标，不用旋转框架或",
+          "found": "主干 48 个 block；pair 表示 c = 128，single 表示 c = 384（Fig. 2a）\n扩散模块直接作用于原始原子坐标，不用旋转框架或"
+        },
+        {
+          "check": "placeholder idx=1 position inherited from layout",
+          "pass": true,
+          "idx": 1,
+          "explicit_xfrm": false,
+          "slide_left": 0.75,
+          "layout_left": 0.75
+        },
+        {
+          "check": "placeholder idx=2 (body_right) present",
+          "pass": true,
+          "idx": 2,
+          "is_placeholder": true,
+          "found_idx": 2,
+          "type": "OBJECT (7)",
+          "shape_id": 4
+        },
+        {
+          "check": "placeholder idx=2 text == spec",
+          "pass": true,
+          "idx": 2,
+          "expected": "输入覆盖蛋白序列、核酸、小分子与离子（Abstract）\n输出是原子坐标分布，可多次采样并排序（Fig. 2b）\npLDDT / PAE / ipTM 等置信度",
+          "found": "输入覆盖蛋白序列、核酸、小分子与离子（Abstract）\n输出是原子坐标分布，可多次采样并排序（Fig. 2b）\npLDDT / PAE / ipTM 等置信度"
+        },
+        {
+          "check": "placeholder idx=2 position inherited from layout",
+          "pass": true,
+          "idx": 2,
+          "explicit_xfrm": false,
+          "slide_left": 6.85,
+          "layout_left": 6.85
+        },
+        {
+          "check": "footer is a real FOOTER placeholder (idx=11)",
+          "pass": true,
+          "idx": 11,
+          "type": "FOOTER (15)",
+          "is_placeholder": true,
+          "text": "AlphaFold 3 · 双栏方法 · Nature 630:493–500 (2024)"
+        },
+        {
+          "check": "footer text matches template/slide footer_text",
+          "pass": true,
+          "expected": "AlphaFold 3 · 双栏方法 · Nature 630:493–500 (2024)",
+          "found": "AlphaFold 3 · 双栏方法 · Nature 630:493–500 (2024)"
+        },
+        {
+          "check": "layout also declares FOOTER placeholder (inheritance source)",
+          "pass": true,
+          "layout_has_footer": true
+        },
+        {
+          "check": "slide number placeholder contains slidenum field",
+          "pass": true,
+          "idx": 12,
+          "is_field": true
+        },
+        {
+          "check": "no hand-written textboxes carrying content",
+          "pass": true,
+          "stray": []
+        },
+        {
+          "check": "bullets inherited from layout lstStyle (no buChar on slide)",
+          "pass": true,
+          "explicit_bullet_on_slide": false,
+          "layout_defines_bullet": true
+        },
+        {
+          "check": "master decoration not copied onto slide (inherited)",
+          "pass": true,
+          "copies": []
+        }
+      ],
+      "all_pass": true
+    },
+    {
+      "slide_index": 5,
+      "kind": "content",
+      "layout": {
+        "requested": "内容版式",
+        "actual": "内容版式",
+        "index": 1,
+        "master": "学术汇报母版",
+        "master_index": 0
+      },
+      "placeholder_map": [
+        {
+          "idx": 0,
+          "role": "title",
+          "type": "TITLE (1)",
+          "is_placeholder": true,
+          "shape_id": 2,
+          "text": "限制与结论：把失败模式写成可复核的检查项",
+          "text_matches_spec": true,
+          "spPr_has_xfrm": false,
+          "position_inherited_from_layout": true,
+          "effective_left_in": 0.72,
+          "layout_left_in": 0.72,
+          "effective_top_in": 0.5,
+          "layout_top_in": 0.5,
+          "explicit_size_pt": 30.0
+        },
+        {
+          "idx": 1,
+          "role": "body",
+          "type": "OBJECT (7)",
+          "is_placeholder": true,
+          "shape_id": 3,
+          "text": "手性违规率 4.4%，排名已加入手性惩罚仍未消除\n原子重叠主要出现在 > 100 个核苷酸且 > 2,000 个残基的蛋白–核酸复合物\n单残基聚糖成功率 46.1%（n = 167），多残基 42.1%（n = 131）\nRNA 单体未超过 CASP15 人机协作最佳提交 AIchemy_RNA2\n核孔复合物仍有 1,854 个未解析残基（PDB 7F60）\n示例：7PZB 全复合物 LDDT 82.8、GDT 90.1；7PNM 4,665 残基 LDDT 83.0",
+          "text_matches_spec": true,
+          "spPr_has_xfrm": false,
+          "position_inherited_from_layout": true,
+          "effective_left_in": 0.78,
+          "layout_left_in": 0.78,
+          "effective_top_in": 2.02,
+          "layout_top_in": 2.02,
+          "explicit_size_pt": 18.0
+        }
+      ],
+      "footer": {
+        "idx": 11,
+        "is_placeholder": true,
+        "type": "FOOTER (15)",
+        "text": "AlphaFold 3 · 限制与结论 · Nature 630:493–500 (2024)",
+        "from_layout_placeholder": true
+      },
+      "slide_number": {
+        "idx": 12,
+        "is_placeholder": true,
+        "field": "slidenum",
+        "value": 5
+      },
+      "non_placeholder_textboxes": 0,
+      "bullets": {
+        "inherited_from_layout": true,
+        "layout_defines_bullet": true
+      },
+      "source": "Abramson et al. 2024, Nature 630:493–500, Results / Fig. 5c–e",
+      "fit": {
+        "title": {
+          "estimated_lines": 1.0,
+          "capacity_lines": 3.1,
+          "overflow": false,
+          "pt": 30.0,
+          "base_pt": 30.0,
+          "actions": [],
+          "needs_split": false,
+          "box_w_in": 11.9,
+          "box_h_in": 1.35
+        },
+        "body": {
+          "estimated_lines": 7.2,
+          "capacity_lines": 14.8,
+          "overflow": false,
+          "pt": 18.0,
+          "base_pt": 18.0,
+          "actions": [],
+          "needs_split": false
+        }
+      },
+      "checks": [
+        {
+          "check": "slide_layout.name matches target",
+          "pass": true,
+          "expected": "内容版式",
+          "found": "内容版式",
+          "layout_index": 1
+        },
+        {
+          "check": "slide inherits from target master",
+          "pass": true,
+          "expected": "学术汇报母版",
+          "found": "学术汇报母版"
+        },
+        {
+          "check": "placeholder idx=0 (title) present",
+          "pass": true,
+          "idx": 0,
+          "is_placeholder": true,
+          "found_idx": 0,
+          "type": "TITLE (1)",
+          "shape_id": 2
+        },
+        {
+          "check": "placeholder idx=0 text == spec",
+          "pass": true,
+          "idx": 0,
+          "expected": "限制与结论：把失败模式写成可复核的检查项",
+          "found": "限制与结论：把失败模式写成可复核的检查项"
+        },
+        {
+          "check": "placeholder idx=0 position inherited from layout",
+          "pass": true,
+          "idx": 0,
+          "explicit_xfrm": false,
+          "slide_left": 0.72,
+          "layout_left": 0.72
+        },
+        {
+          "check": "placeholder idx=1 (body) present",
+          "pass": true,
+          "idx": 1,
+          "is_placeholder": true,
+          "found_idx": 1,
+          "type": "OBJECT (7)",
+          "shape_id": 3
+        },
+        {
+          "check": "placeholder idx=1 text == spec",
+          "pass": true,
+          "idx": 1,
+          "expected": "手性违规率 4.4%，排名已加入手性惩罚仍未消除\n原子重叠主要出现在 > 100 个核苷酸且 > 2,000 个残基的蛋白–核酸复合物\n单残基聚糖成功率 46.",
+          "found": "手性违规率 4.4%，排名已加入手性惩罚仍未消除\n原子重叠主要出现在 > 100 个核苷酸且 > 2,000 个残基的蛋白–核酸复合物\n单残基聚糖成功率 46."
+        },
+        {
+          "check": "placeholder idx=1 position inherited from layout",
+          "pass": true,
+          "idx": 1,
+          "explicit_xfrm": false,
+          "slide_left": 0.78,
+          "layout_left": 0.78
+        },
+        {
+          "check": "footer is a real FOOTER placeholder (idx=11)",
+          "pass": true,
+          "idx": 11,
+          "type": "FOOTER (15)",
+          "is_placeholder": true,
+          "text": "AlphaFold 3 · 限制与结论 · Nature 630:493–500 (2024)"
+        },
+        {
+          "check": "footer text matches template/slide footer_text",
+          "pass": true,
+          "expected": "AlphaFold 3 · 限制与结论 · Nature 630:493–500 (2024)",
+          "found": "AlphaFold 3 · 限制与结论 · Nature 630:493–500 (2024)"
+        },
+        {
+          "check": "layout also declares FOOTER placeholder (inheritance source)",
+          "pass": true,
+          "layout_has_footer": true
+        },
+        {
+          "check": "slide number placeholder contains slidenum field",
+          "pass": true,
+          "idx": 12,
+          "is_field": true
+        },
+        {
+          "check": "no hand-written textboxes carrying content",
+          "pass": true,
+          "stray": []
+        },
+        {
+          "check": "bullets inherited from layout lstStyle (no buChar on slide)",
+          "pass": true,
+          "explicit_bullet_on_slide": false,
+          "layout_defines_bullet": true
+        },
+        {
+          "check": "master decoration not copied onto slide (inherited)",
+          "pass": true,
+          "copies": []
+        }
+      ],
+      "all_pass": true
+    }
+  ],
+  "limitation": "No soffice/LibreOffice renderer in this environment: structural inheritance is verified by re-reading the .pptx, but pptx->PDF/PNG render consistency is NOT verified."
+}

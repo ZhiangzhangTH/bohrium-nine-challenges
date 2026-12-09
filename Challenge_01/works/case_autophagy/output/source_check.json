@@ -1,0 +1,12 @@
+{
+  "case_id": "case_autophagy_v3",
+  "n_checked": 13,
+  "n_problems": 0,
+  "all_anchored": true,
+  "problems": [],
+  "n_numbers": 0,
+  "numbers_all_anchored": true,
+  "numbers_unanchored": [],
+  "strict_numbers": false,
+  "note": "mechanical anchoring check only; not scientific certification. all_anchored covers source strings; numbers_all_anchored covers numeric tokens in panel points."
+}

@@ -1,0 +1,15 @@
+### case_photocat
+  synthetic PDF      : C:\Users\86198\.bohrium\desktop\prod\sessions\41eaea3f-c726-45f2-971e-cd604f2d5922\bohrium\Bohrium_Final_Submission\Challenge_06\works\case_photocat\input\paper.pdf (5 pages, 6563 B)
+  spec               : 5 content slides, case_id=ch06_case_photocat_v3
+  extract_pdf rc     : 0 (expect 0)  stderr=C:\Users\86198\AppData\Local\Programs\Python\Python311\Lib\site-packages\fitz\__init__.py:17: Future
+  paper.json         : n_pages=5, source_material lines=22
+  locator            : slide 2->p2OK, slide 3->p3OK, slide 4->p4OK, slide 5->p5OK, slide 6->p5OK
+  verify_sources rc  : 0 (expect 0)
+  build_pptx rc      : 0 (expect 0)
+  validate rc        : 0 (expect 0)
+  assemble rc        : 0 (expect 0)  status=complete
+  preflight failing  : []
+  source problems    : []
+  evidence slides    : [2, 3, 4, 5, 6]
+  => case_photocat: PASS
+

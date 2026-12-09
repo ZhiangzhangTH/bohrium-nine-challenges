@@ -1,0 +1,8 @@
+{
+  "renderer_available": false,
+  "renderer_tool": null,
+  "reason": "no office-renderer / pdf-render-tool / soffice in this local environment; preview was NOT generated",
+  "preview_source": "none; only validate_outputs --kind pptx structural preflight",
+  "template_adapted": false,
+  "checked_at": "2026-12-09T07:44:54.183261+00:00"
+}

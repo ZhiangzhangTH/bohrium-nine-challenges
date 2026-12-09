@@ -1,0 +1,38 @@
+{
+  "case_id": "case_er_stress_v3",
+  "title": "内质网应激的未折叠蛋白反应",
+  "n_entities": 9,
+  "n_relationships": 9,
+  "entities": [
+    {"id": "er_stress", "label": "内质网应激", "kind": "component", "source": "未折叠蛋白在内质网腔积累形成内质网应激"},
+    {"id": "perk", "label": "PERK", "kind": "protein", "source": "内质网应激激活 PERK、ATF6 与 IRE1 三个感受器"},
+    {"id": "atf6", "label": "ATF6", "kind": "protein", "source": "内质网应激激活 PERK、ATF6 与 IRE1 三个感受器"},
+    {"id": "ire1", "label": "IRE1", "kind": "protein", "source": "内质网应激激活 PERK、ATF6 与 IRE1 三个感受器"},
+    {"id": "atf4", "label": "ATF4", "kind": "protein", "source": "PERK 磷酸化 eIF2α 并促进 ATF4 的翻译"},
+    {"id": "xbp1s", "label": "XBP1s", "kind": "protein", "source": "IRE1 剪接 XBP1 mRNA 生成 XBP1s"},
+    {"id": "chaperone", "label": "分子伴侣", "kind": "protein", "source": "ATF6 促进分子伴侣的转录"},
+    {"id": "chop", "label": "CHOP", "kind": "protein", "source": "ATF4 激活 CHOP 的转录"},
+    {"id": "apoptosis", "label": "细胞凋亡", "kind": "cell", "source": "CHOP 促进细胞凋亡"}
+  ],
+  "relationships": [
+    {"from": "er_stress", "to": "perk", "type": "activates", "source": "内质网应激激活 PERK、ATF6 与 IRE1 三个感受器"},
+    {"from": "er_stress", "to": "atf6", "type": "activates", "source": "内质网应激激活 PERK、ATF6 与 IRE1 三个感受器"},
+    {"from": "er_stress", "to": "ire1", "type": "activates", "source": "内质网应激激活 PERK、ATF6 与 IRE1 三个感受器"},
+    {"from": "perk", "to": "atf4", "type": "activates", "source": "PERK 磷酸化 eIF2α 并促进 ATF4 的翻译"},
+    {"from": "atf4", "to": "chop", "type": "activates", "source": "ATF4 激活 CHOP 的转录"},
+    {"from": "chop", "to": "apoptosis", "type": "promotes", "source": "CHOP 促进细胞凋亡"},
+    {"from": "atf6", "to": "chaperone", "type": "promotes", "source": "ATF6 促进分子伴侣的转录"},
+    {"from": "ire1", "to": "xbp1s", "type": "activates", "source": "IRE1 剪接 XBP1 mRNA 生成 XBP1s"},
+    {"from": "xbp1s", "to": "chaperone", "type": "promotes", "source": "XBP1s 促进分子伴侣的转录"}
+  ],
+  "export": {"width_in": 9.0, "height_in": 5.0, "dpi": 300},
+  "legend": {
+    "activates": "激活",
+    "promotes": "促进"
+  },
+  "output_contract": {
+    "kind": "figure",
+    "files": ["figure.svg", "figure.png", "figure.pdf", "provenance.json", "preflight.json", "source_check.json", "result.json"],
+    "editable_svg": true
+  }
+}

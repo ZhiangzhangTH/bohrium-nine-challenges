@@ -1,0 +1,102 @@
+{
+  "case_id": "case_alphafold3",
+  "status": "complete",
+  "all_pass": true,
+  "all_anchored": true,
+  "files": {
+    "evidence.json": "evidence.json",
+    "preflight.json": "preflight.json",
+    "presentation.pptx": "presentation.pptx",
+    "slides_text.txt": "slides_text.txt",
+    "source_check.json": "source_check.json",
+    "template_info.json": "template_info.json",
+    "template_inheritance.json": "template_inheritance.json"
+  },
+  "counts": {
+    "n_slides": 7
+  },
+  "roles": [],
+  "layout": {},
+  "truncated_panels": [],
+  "verification": [
+    {
+      "name": "presentation.pptx exists",
+      "pass": true,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "evidence.json exists",
+      "pass": true,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "pptx opens and contains slide text",
+      "pass": true,
+      "required": null,
+      "measured": "29 text blocks"
+    },
+    {
+      "name": "evidence slide count matches spec",
+      "pass": true,
+      "required": 7,
+      "measured": 7
+    },
+    {
+      "name": "no UNSPECIFIED slide source",
+      "pass": true,
+      "required": 0,
+      "measured": 0
+    }
+  ],
+  "source_anchoring": {
+    "case_id": "case_alphafold3",
+    "n_checked": 6,
+    "n_problems": 0,
+    "all_anchored": true,
+    "problems": [],
+    "n_numbers": 0,
+    "numbers_all_anchored": true,
+    "numbers_unanchored": [],
+    "strict_numbers": false,
+    "note": "mechanical anchoring check only; not scientific certification. all_anchored covers source strings; numbers_all_anchored covers numeric tokens in panel points."
+  },
+  "output_contract": {
+    "presentation.pptx": "可编辑演示件：内容写入真实版式占位符（TITLE idx0 / BODY idx1-2 / FOOTER idx11 / SLIDE_NUMBER idx12）",
+    "template_inheritance.json": "逐页回读证据：版式名 → 占位符 idx → 内容映射，is_placeholder/继承位置/页脚来源",
+    "evidence.json": "逐页 source 映射（页内内容可回溯到论文图/表）",
+    "slides_text.txt": "逐页文本快照（回读自 pptx）",
+    "template_info.json": "inspect_template.py 解析出的母版/版式/占位符结构",
+    "source_check.json": "verify_sources.py 来源锚定检查",
+    "preflight.json": "validate_outputs.py 结构一致性预检",
+    "result.json": "assemble_result.py 汇总结果（status 由校验决定）",
+    "limits": "本机无 soffice/LibreOffice：pptx→PDF/PNG 渲染一致性未验证（renderer_available=false）"
+  },
+  "template_inheritance": {
+    "all_pass": true,
+    "n_slides": 7,
+    "layouts_used": [
+      "封面版式",
+      "内容版式",
+      "章节版式",
+      "双栏版式",
+      "内容版式",
+      "双栏版式",
+      "内容版式"
+    ],
+    "masters_used": [
+      "学术汇报母版"
+    ],
+    "assertions": {
+      "layouts_match": true,
+      "placeholders_verified": true,
+      "placeholder_idx_match": true,
+      "positions_inherited": true,
+      "footers_from_layout_placeholder": true,
+      "no_handwritten_textboxes": true,
+      "renderer_available": false
+    },
+    "report": "template_inheritance.json"
+  }
+}

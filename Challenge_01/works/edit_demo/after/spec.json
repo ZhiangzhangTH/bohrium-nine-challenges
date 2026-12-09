@@ -1,0 +1,28 @@
+{
+  "case_id": "case_circadian_edit_v2",
+  "title": "昼夜节律负反馈（编辑后）",
+  "n_entities": 5,
+  "n_relationships": 6,
+  "entities": [
+    {"id": "clock", "label": "CLOCK/BMAL1", "kind": "complex", "source": "在视交叉上核中，CLOCK/BMAL1 异二聚体结合 E-box 并激活 PER2 与 CRY1 的转录"},
+    {"id": "per2", "label": "PER2", "kind": "protein", "source": "在视交叉上核中，CLOCK/BMAL1 异二聚体结合 E-box 并激活 PER2 与 CRY1 的转录"},
+    {"id": "cry1", "label": "CRY1", "kind": "protein", "source": "在视交叉上核中，CLOCK/BMAL1 异二聚体结合 E-box 并激活 PER2 与 CRY1 的转录"},
+    {"id": "per_cry", "label": "PER2–CRY1", "kind": "complex", "source": "新合成的 PER2 与 CRY1 形成 PER2–CRY1 复合物"},
+    {"id": "nucleus", "label": "细胞核", "kind": "compartment", "source": "PER2–CRY1 复合物进入细胞核并抑制 CLOCK/BMAL1 的转录活性，构成负反馈环"}
+  ],
+  "relationships": [
+    {"from": "clock", "to": "per2", "type": "activates", "source": "在视交叉上核中，CLOCK/BMAL1 异二聚体结合 E-box 并激活 PER2 与 CRY1 的转录"},
+    {"from": "clock", "to": "cry1", "type": "activates", "source": "在视交叉上核中，CLOCK/BMAL1 异二聚体结合 E-box 并激活 PER2 与 CRY1 的转录"},
+    {"from": "per2", "to": "per_cry", "type": "binds", "source": "新合成的 PER2 与 CRY1 形成 PER2–CRY1 复合物"},
+    {"from": "cry1", "to": "per_cry", "type": "binds", "source": "新合成的 PER2 与 CRY1 形成 PER2–CRY1 复合物"},
+    {"from": "per_cry", "to": "nucleus", "type": "translocates", "source": "PER2–CRY1 复合物进入细胞核并抑制 CLOCK/BMAL1 的转录活性，构成负反馈环"},
+    {"from": "per_cry", "to": "clock", "type": "inhibits", "source": "PER2–CRY1 复合物进入细胞核并抑制 CLOCK/BMAL1 的转录活性，构成负反馈环"}
+  ],
+  "export": {"width_in": 8.0, "height_in": 6.0, "dpi": 300},
+  "legend": {"activates": "激活", "binds": "结合", "translocates": "转运", "inhibits": "抑制"},
+  "output_contract": {
+    "kind": "figure",
+    "files": ["figure.svg", "figure.png", "figure.pdf", "provenance.json", "preflight.json", "source_check.json", "result.json"],
+    "editable_svg": true
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "case_id": "v3_bar_wheat_salinity",
+  "chart_type": "bar",
+  "title": "盐胁迫下小麦幼苗抗氧化酶活性",
+  "xlabel": "NaCl 浓度",
+  "ylabel": "酶活性 (U/mg protein)",
+  "data": {
+    "categories": [
+      "0 mM",
+      "50 mM",
+      "100 mM",
+      "150 mM"
+    ],
+    "series": [
+      {
+        "name": "CAT",
+        "values": [
+          12.4,
+          18.7,
+          27.3,
+          31.8
+        ],
+        "errors": [
+          1.1,
+          1.6,
+          2.2,
+          2.9
+        ],
+        "source": "Table S1 | wheat_salinity | CAT_mean | 0,50,100,150 mM"
+      },
+      {
+        "name": "POD",
+        "values": [
+          8.2,
+          11.5,
+          16.9,
+          21.4
+        ],
+        "errors": [
+          0.7,
+          0.9,
+          1.4,
+          1.8
+        ],
+        "source": "Table S1 | wheat_salinity | POD_mean | 0,50,100,150 mM"
+      },
+      {
+        "name": "SOD",
+        "values": [
+          45.6,
+          52.1,
+          61.8,
+          58.4
+        ],
+        "errors": [
+          3.2,
+          3.8,
+          4.5,
+          4.1
+        ],
+        "source": "Table S1 | wheat_salinity | SOD_mean | 0,50,100,150 mM"
+      }
+    ]
+  },
+  "entities": [
+    {
+      "id": "series_CAT",
+      "label": "CAT",
+      "kind": "series",
+      "source": "Table S1 | wheat_salinity | CAT_mean | 0,50,100,150 mM"
+    },
+    {
+      "id": "series_POD",
+      "label": "POD",
+      "kind": "series",
+      "source": "Table S1 | wheat_salinity | POD_mean | 0,50,100,150 mM"
+    },
+    {
+      "id": "series_SOD",
+      "label": "SOD",
+      "kind": "series",
+      "source": "Table S1 | wheat_salinity | SOD_mean | 0,50,100,150 mM"
+    }
+  ],
+  "relationships": [],
+  "data_mapping": [
+    {
+      "glyph": "bar_height",
+      "series": "CAT",
+      "field": "CAT_mean",
+      "categories": [
+        "0 mM",
+        "50 mM",
+        "100 mM",
+        "150 mM"
+      ],
+      "source": "Table S1 | wheat_salinity | CAT_mean | 0,50,100,150 mM"
+    },
+    {
+      "glyph": "bar_height",
+      "series": "POD",
+      "field": "POD_mean",
+      "categories": [
+        "0 mM",
+        "50 mM",
+        "100 mM",
+        "150 mM"
+      ],
+      "source": "Table S1 | wheat_salinity | POD_mean | 0,50,100,150 mM"
+    },
+    {
+      "glyph": "bar_height",
+      "series": "SOD",
+      "field": "SOD_mean",
+      "categories": [
+        "0 mM",
+        "50 mM",
+        "100 mM",
+        "150 mM"
+      ],
+      "source": "Table S1 | wheat_salinity | SOD_mean | 0,50,100,150 mM"
+    },
+    {
+      "glyph": "error_bar",
+      "series": "CAT",
+      "field": "CAT_sd",
+      "categories": [
+        "0 mM",
+        "50 mM",
+        "100 mM",
+        "150 mM"
+      ],
+      "source": "Table S1 | wheat_salinity | CAT_sd | 0,50,100,150 mM"
+    },
+    {
+      "glyph": "error_bar",
+      "series": "POD",
+      "field": "POD_sd",
+      "categories": [
+        "0 mM",
+        "50 mM",
+        "100 mM",
+        "150 mM"
+      ],
+      "source": "Table S1 | wheat_salinity | POD_sd | 0,50,100,150 mM"
+    },
+    {
+      "glyph": "error_bar",
+      "series": "SOD",
+      "field": "SOD_sd",
+      "categories": [
+        "0 mM",
+        "50 mM",
+        "100 mM",
+        "150 mM"
+      ],
+      "source": "Table S1 | wheat_salinity | SOD_sd | 0,50,100,150 mM"
+    }
+  ],
+  "export": {
+    "width_in": 6.4,
+    "height_in": 4.2,
+    "dpi": 300
+  },
+  "n_entities": 3,
+  "n_relationships": 0
+}

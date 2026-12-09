@@ -1,0 +1,25 @@
+{
+  "case_id": "case_negative_unsourced",
+  "n_checked": 4,
+  "n_problems": 2,
+  "all_anchored": false,
+  "problems": [
+    {
+      "group": "slides",
+      "id": "已有 1,200 个候选进入实验合成，产业化路径已验证",
+      "problem": "source not found in material",
+      "source": "§4 实验验证：1,200 个候选已合成"
+    },
+    {
+      "group": "slides",
+      "id": "建议合作方按 1,200 个已合成清单直接做器件",
+      "problem": "source not found in material",
+      "source": "§6 产业化建议"
+    }
+  ],
+  "n_numbers": 0,
+  "numbers_all_anchored": true,
+  "numbers_unanchored": [],
+  "strict_numbers": false,
+  "note": "mechanical anchoring check only; not scientific certification. all_anchored covers source strings; numbers_all_anchored covers numeric tokens in panel points."
+}

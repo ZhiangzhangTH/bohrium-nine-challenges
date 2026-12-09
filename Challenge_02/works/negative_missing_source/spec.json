@@ -1,0 +1,59 @@
+{
+  "case_id": "v3_negative_missing_source",
+  "chart_type": "bar",
+  "title": "负例：实体来源缺失",
+  "xlabel": "NaCl 浓度",
+  "ylabel": "APX 活性 (U/mg protein)",
+  "data": {
+    "categories": [
+      "0 mM",
+      "100 mM",
+      "200 mM"
+    ],
+    "series": [
+      {
+        "name": "APX",
+        "values": [
+          4.5,
+          9.8,
+          13.2
+        ],
+        "errors": [
+          0.4,
+          0.8,
+          1.1
+        ],
+        "source": "UNSPECIFIED"
+      }
+    ]
+  },
+  "entities": [
+    {
+      "id": "series_APX",
+      "label": "APX",
+      "kind": "series",
+      "source": "UNSPECIFIED"
+    }
+  ],
+  "relationships": [],
+  "data_mapping": [
+    {
+      "glyph": "bar_height",
+      "series": "APX",
+      "field": "APX_mean",
+      "categories": [
+        "0 mM",
+        "100 mM",
+        "200 mM"
+      ],
+      "source": "UNSPECIFIED"
+    }
+  ],
+  "export": {
+    "width_in": 5.4,
+    "height_in": 3.8,
+    "dpi": 300
+  },
+  "n_entities": 1,
+  "n_relationships": 0
+}

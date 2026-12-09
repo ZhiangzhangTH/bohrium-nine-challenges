@@ -1,0 +1,52 @@
+{
+  "case_id": "case_ml_group",
+  "title": "GNoME：用主动学习把稳定性预测变成可扩展的发现引擎（计算方法组会版）",
+  "generated_at": "2026-12-09T07:44:34.326832+00:00",
+  "builder": "build_pptx.py",
+  "n_slides": 7,
+  "slides": [
+    {
+      "slide_index": 2,
+      "title": "材料发现长期受限于试错，ML 此前无法可靠预测凸包稳定性",
+      "source": "Although data-driven methods that aid in further materials discovery have been pursued, thus far, machine-learning techniques have been ineffective in estimating stability (decomposition energy) with respect to the convex hull of energies from competing phases.",
+      "n_bullets": 4,
+      "has_notes": true
+    },
+    {
+      "slide_index": 3,
+      "title": "GNoME 用六轮「生成→GNN 过滤→DFT 回算」主动学习飞轮替代单次训练",
+      "source": "The energy of the filtered candidates is computed using DFT, both verifying model predictions and serving as a data flywheel to train more robust models on larger datasets in the next round of active learning.",
+      "n_bullets": 5,
+      "has_notes": true
+    },
+    {
+      "slide_index": 4,
+      "title": "规模收益是 381,000 个新凸包条目，稳定晶体总数达到 421,000",
+      "source": "In particular, GNoME models found 2.2 million crystal structures stable with respect to the Materials Project. Of these, 381,000 entries live on the updated convex hull as newly discovered materials.",
+      "n_bullets": 4,
+      "has_notes": true
+    },
+    {
+      "slide_index": 5,
+      "title": "独立验证支持可信度，但实验覆盖只有 736 个结构，不能当作成功率",
+      "source": "Of the experimental structures aggregated in the ICSD, 736 match structures that were independently obtained through GNoME.",
+      "n_bullets": 4,
+      "has_notes": true
+    },
+    {
+      "slide_index": 6,
+      "title": "外溢产物是可零样本使用的 MLIP：623 个未见组成上的离子导体分类",
+      "source": "We use GNoME potentials pretrained on datasets of increasing size in molecular-dynamics simulations on 623 never-before-seen compositions.",
+      "n_bullets": 4,
+      "has_notes": true
+    },
+    {
+      "slide_index": 7,
+      "title": "组会结论：可复用的是数据飞轮与稳定性判别，不是某个 GNN 结构",
+      "source": "Some open problems remain for the transition of findings in applications, including a greater understanding of phase transitions through competing polymorphs, dynamic stability arising from vibrational profiles and configurational entropies and, ultimately, synthesizability.",
+      "n_bullets": 4,
+      "has_notes": true
+    }
+  ],
+  "renderer_available": false
+}

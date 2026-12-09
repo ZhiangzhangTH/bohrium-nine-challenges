@@ -1,0 +1,67 @@
+{
+  "case_id": "v3_negative_missing_source",
+  "kind": "chart",
+  "all_pass": false,
+  "checks": [
+    {
+      "name": "figure.svg exists",
+      "pass": true,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "figure.png exists",
+      "pass": true,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "figure.pdf exists",
+      "pass": true,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "provenance.json exists",
+      "pass": true,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "SVG has editable <text> for every label",
+      "pass": true,
+      "required": ">= 2",
+      "measured": 14
+    },
+    {
+      "name": "PNG DPI >= requested",
+      "pass": true,
+      "required": 300,
+      "measured": 300
+    },
+    {
+      "name": "PNG structurally complete (IEND)",
+      "pass": true,
+      "required": true,
+      "measured": "complete"
+    },
+    {
+      "name": "PDF structurally complete (%%EOF)",
+      "pass": true,
+      "required": true,
+      "measured": "complete"
+    },
+    {
+      "name": "provenance covers all entities & relationships",
+      "pass": true,
+      "required": "1/0",
+      "measured": "1/0"
+    },
+    {
+      "name": "no UNSPECIFIED entity source",
+      "pass": false,
+      "required": 0,
+      "measured": 1
+    }
+  ]
+}

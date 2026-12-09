@@ -1,0 +1,48 @@
+{
+  "case_id": "ch06_case_negative_v3",
+  "title": "Z-scheme BiVO4/WO3 photoanode enables bias-free solar water oxidation",
+  "n_slides": 4,
+  "output_contract": {
+    "kind": "pptx",
+    "files": ["presentation.pptx", "evidence.json", "slides_text.txt", "preflight.json", "source_check.json"]
+  },
+  "slides": [
+    {
+      "title": "BiVO4 的电荷复合是效率瓶颈",
+      "bullets": [
+        "BiVO4 电子传输差、表面复合快",
+        "WO3 带隙 2.7 eV"
+      ],
+      "notes": "负向夹具：本页来源正常。",
+      "source": "[Page 2] Fig. 1A shows that BiVO4 suffers from poor electron transport and surface recombination."
+    },
+    {
+      "title": "异质结光电流达 3.6 mA/cm2",
+      "bullets": [
+        "1.23 V vs RHE 下 3.6 mA/cm2",
+        "提升 2.1 倍"
+      ],
+      "notes": "负向夹具：本页来源正常。",
+      "source": "[Page 4] Fig. 3A: the heterojunction reached 3.6 mA/cm2 at 1.23 V versus RHE."
+    },
+    {
+      "title": "包覆后光电流进一步提升到 4.8 mA/cm2",
+      "bullets": [
+        "包覆样品达到 4.8 mA/cm2",
+        "该数字在论文中不存在（故意编造）",
+        "本页没有给出可回溯来源"
+      ],
+      "notes": "负向夹具：source=UNSPECIFIED，应被 verify_sources 与 preflight 同时拦截；4.8 mA/cm2 是故意编造的数字。",
+      "source": "UNSPECIFIED"
+    },
+    {
+      "title": "机理是无电子介质的 Z-scheme",
+      "bullets": [
+        "瞬态吸收证实 WO3→BiVO4 电子转移",
+        "机理见 Fig. 9Z"
+      ],
+      "notes": "负向夹具：引用了论文中不存在的 Fig. 9Z，source 无法在材料中找到。",
+      "source": "[Page 5] Fig. 9Z shows a charge-transfer pathway that does not exist in this paper."
+    }
+  ]
+}

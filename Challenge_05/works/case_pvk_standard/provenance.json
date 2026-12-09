@@ -1,0 +1,54 @@
+{
+  "case_id": "case_pvk_standard",
+  "title": "双添加剂与超薄 Al2O3 协同钝化提升钙钛矿电池湿热稳定性",
+  "generated_at": "2026-12-09T07:14:38.580010+00:00",
+  "renderer": "render_abstract.py",
+  "spec_sha256": "1e14b5939a0f43e0d330f1b400bf169d439484782be5487fe4d4ac95892c9506",
+  "layout": {
+    "cols": 4,
+    "rows": 1,
+    "width_in": 8.5,
+    "height_in": 5.0,
+    "dpi": 300
+  },
+  "panels": [
+    {
+      "id": "Q1",
+      "role": "问题",
+      "title": "湿热衰减机制不明",
+      "source": "[S1 问题]",
+      "points_total": 3,
+      "points_rendered": 3,
+      "truncated": false
+    },
+    {
+      "id": "M1",
+      "role": "方法",
+      "title": "双添加剂 + 超薄阻挡层",
+      "source": "[S2 方法]",
+      "points_total": 3,
+      "points_rendered": 3,
+      "truncated": false
+    },
+    {
+      "id": "R1",
+      "role": "结果",
+      "title": "效率与寿命同步提升",
+      "source": "[S4 结果]",
+      "points_total": 3,
+      "points_rendered": 3,
+      "truncated": false
+    },
+    {
+      "id": "C1",
+      "role": "结论",
+      "title": "协同钝化机制成立",
+      "source": "[S6 结论]",
+      "points_total": 3,
+      "points_rendered": 3,
+      "truncated": false
+    }
+  ],
+  "truncation": [],
+  "max_points_per_panel": 4
+}

@@ -1,0 +1,85 @@
+{
+  "case_id": "case_ml_group",
+  "title": "GNoME：用主动学习把稳定性预测变成可扩展的发现引擎（计算方法组会版）",
+  "generated_at": "2026-12-09T07:44:38.827295+00:00",
+  "audience": "机器学习 / 计算方法组会成员，熟悉 GNN 与训练流程，不需要材料学背景铺垫",
+  "goal": "让组内同学理解 GNoME 为什么有效、哪些增益来自数据与主动学习回路、复现门槛与可借鉴点在哪里",
+  "duration_minutes": 20,
+  "pages_content": 6,
+  "pages_total_including_title": 7,
+  "page_budget_rule": "2 <= pages_content <= ceil(duration_minutes / 3)",
+  "evidence_strength_by_slide": [
+    "强",
+    "强",
+    "强",
+    "中",
+    "中",
+    "中"
+  ],
+  "sources": [
+    "Although data-driven methods that aid in further materials discovery have been pursued, thus far, machine-learning techniques have been ineffective in estimating stability (decomposition energy) with respect to the convex hull of energies from competing phases.",
+    "The energy of the filtered candidates is computed using DFT, both verifying model predictions and serving as a data flywheel to train more robust models on larger datasets in the next round of active learning.",
+    "In particular, GNoME models found 2.2 million crystal structures stable with respect to the Materials Project. Of these, 381,000 entries live on the updated convex hull as newly discovered materials.",
+    "Of the experimental structures aggregated in the ICSD, 736 match structures that were independently obtained through GNoME.",
+    "We use GNoME potentials pretrained on datasets of increasing size in molecular-dynamics simulations on 623 never-before-seen compositions.",
+    "Some open problems remain for the transition of findings in applications, including a greater understanding of phase transitions through competing polymorphs, dynamic stability arising from vibrational profiles and configurational entropies and, ultimately, synthesizability."
+  ],
+  "pipeline_rc": {
+    "verify": 0,
+    "build": 0,
+    "validate": 0,
+    "assemble": 0
+  },
+  "renderer": {
+    "name": "office-renderer",
+    "available": false,
+    "pdf": null,
+    "png": null
+  },
+  "files": {
+    "evidence.json": {
+      "bytes": 2789,
+      "sha256": "fbc1508b3ad6d6a64addf9c9d3d0488d0c6591026a6159f383a15b3ef2b33830"
+    },
+    "page_map.json": {
+      "bytes": 3069,
+      "sha256": "b0c36ea9343ac691c5777fd1fc98e6aab0a616f7c50803ec1dee05ea732ba6b7"
+    },
+    "preflight.json": {
+      "bytes": 752,
+      "sha256": "bdcb0e113b2192c619f4ce83d5bb55e06d186a8a47a88f01f0b17aa709f0f1a1"
+    },
+    "presentation.pptx": {
+      "bytes": 49461,
+      "sha256": "0df9db0e0f4cfd4207558a6f351624456ce403f2caa06fa1d2cb8f24c25f124a"
+    },
+    "render.json": {
+      "bytes": 1053,
+      "sha256": "da7e67596c81220fc9a2df82cf8c8824c0cb73154f3ac88208542e32d05404a4"
+    },
+    "result.json": {
+      "bytes": 2250,
+      "sha256": "a78f0ebf701ad2df4b51e1527ab942fac09c9f98aba30983d865026dd467851a"
+    },
+    "slides_text.txt": {
+      "bytes": 2499,
+      "sha256": "8ff4c4666dec4e8dc55cfcbdbabfdd0be3a03cc4766f755295e6d92b2e6e3d4c"
+    },
+    "source_check.json": {
+      "bytes": 399,
+      "sha256": "6aa4305ec0f948dd5d6cbfa82e8c66491eb1c4cdd14d37b09aa535202a35c8be"
+    },
+    "source_material.txt": {
+      "bytes": 7319,
+      "sha256": "2f632f47b76ed9b3f323699c458c157ba86cb5e265dc8f47a99aff468b6d1df0"
+    },
+    "speaker_notes.md": {
+      "bytes": 7735,
+      "sha256": "dd000d8b5fd3f08c16b6b0e1ab40b05b57d87dfea4c4ea82fd18bc5ceffdf062"
+    },
+    "spec.json": {
+      "bytes": 10149,
+      "sha256": "7a82a6d35dc9a7e308a694efcd8d1913da39ede72698871cf3c12a7d51c38be3"
+    }
+  }
+}

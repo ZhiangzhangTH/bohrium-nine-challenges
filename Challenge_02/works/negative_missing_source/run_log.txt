@@ -1,0 +1,209 @@
+case=negative_missing_source
+
+spec=C:\Users\86198\.bohrium\desktop\prod\sessions\41eaea3f-c726-45f2-971e-cd604f2d5922\bohrium\Bohrium_Final_Submission\Challenge_02\works\negative_missing_source\spec.json
+
+material=C:\Users\86198\.bohrium\desktop\prod\sessions\41eaea3f-c726-45f2-971e-cd604f2d5922\bohrium\Bohrium_Final_Submission\Challenge_02\works\negative_missing_source\source_material.txt
+
+pipeline=verify_sources -> render_chart -> validate_outputs --kind chart -> assemble_result
+
+verify_sources exit=1
+{
+  "case_id": "v3_negative_missing_source",
+  "n_checked": 1,
+  "n_problems": 1,
+  "all_anchored": false,
+  "problems": [
+    {
+      "group": "entities",
+      "id": "series_APX",
+      "problem": "missing/UNSPECIFIED source"
+    }
+  ],
+  "n_numbers": 0,
+  "numbers_all_anchored": true,
+  "numbers_unanchored": [],
+  "strict_numbers": false,
+  "note": "mechanical anchoring check only; not scientific certification. all_anchored covers source strings; numbers_all_anchored covers numeric tokens in panel points."
+}
+
+render_chart exit=0
+{
+  "svg": "C:\\Users\\86198\\.bohrium\\desktop\\prod\\sessions\\41eaea3f-c726-45f2-971e-cd604f2d5922\\bohrium\\Bohrium_Final_Submission\\Challenge_02\\works\\negative_missing_source\\figure.svg",
+  "png": "C:\\Users\\86198\\.bohrium\\desktop\\prod\\sessions\\41eaea3f-c726-45f2-971e-cd604f2d5922\\bohrium\\Bohrium_Final_Submission\\Challenge_02\\works\\negative_missing_source\\figure.png",
+  "pdf": "C:\\Users\\86198\\.bohrium\\desktop\\prod\\sessions\\41eaea3f-c726-45f2-971e-cd604f2d5922\\bohrium\\Bohrium_Final_Submission\\Challenge_02\\works\\negative_missing_source\\figure.pdf",
+  "chart_type": "bar"
+}
+
+
+validate_outputs exit=1
+{
+  "case_id": "v3_negative_missing_source",
+  "kind": "chart",
+  "all_pass": false,
+  "checks": [
+    {
+      "name": "figure.svg exists",
+      "pass": true,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "figure.png exists",
+      "pass": true,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "figure.pdf exists",
+      "pass": true,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "provenance.json exists",
+      "pass": true,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "SVG has editable <text> for every label",
+      "pass": true,
+      "required": ">= 2",
+      "measured": 14
+    },
+    {
+      "name": "PNG DPI >= requested",
+      "pass": true,
+      "required": 300,
+      "measured": 300
+    },
+    {
+      "name": "PNG structurally complete (IEND)",
+      "pass": true,
+      "required": true,
+      "measured": "complete"
+    },
+    {
+      "name": "PDF structurally complete (%%EOF)",
+      "pass": true,
+      "required": true,
+      "measured": "complete"
+    },
+    {
+      "name": "provenance covers all entities & relationships",
+      "pass": true,
+      "required": "1/0",
+      "measured": "1/0"
+    },
+    {
+      "name": "no UNSPECIFIED entity source",
+      "pass": false,
+      "required": 0,
+      "measured": 1
+    }
+  ]
+}
+
+assemble_result exit=0
+{
+  "case_id": "v3_negative_missing_source",
+  "status": "partial",
+  "all_pass": false,
+  "all_anchored": false,
+  "files": {
+    "figure.svg": "figure.svg",
+    "figure.png": "figure.png",
+    "figure.pdf": "figure.pdf",
+    "provenance.json": "provenance.json",
+    "preflight.json": "preflight.json",
+    "source_check.json": "source_check.json"
+  },
+  "counts": {
+    "n_entities": 1,
+    "n_relationships": 0
+  },
+  "roles": [],
+  "layout": {},
+  "truncated_panels": [],
+  "verification": [
+    {
+      "name": "figure.svg exists",
+      "pass": true,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "figure.png exists",
+      "pass": true,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "figure.pdf exists",
+      "pass": true,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "provenance.json exists",
+      "pass": true,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "SVG has editable <text> for every label",
+      "pass": true,
+      "required": ">= 2",
+      "measured": 14
+    },
+    {
+      "name": "PNG DPI >= requested",
+      "pass": true,
+      "required": 300,
+      "measured": 300
+    },
+    {
+      "name": "PNG structurally complete (IEND)",
+      "pass": true,
+      "required": true,
+      "measured": "complete"
+    },
+    {
+      "name": "PDF structurally complete (%%EOF)",
+      "pass": true,
+      "required": true,
+      "measured": "complete"
+    },
+    {
+      "name": "provenance covers all entities & relationships",
+      "pass": true,
+      "required": "1/0",
+      "measured": "1/0"
+    },
+    {
+      "name": "no UNSPECIFIED entity source",
+      "pass": false,
+      "required": 0,
+      "measured": 1
+    }
+  ],
+  "source_anchoring": {
+    "case_id": "v3_negative_missing_source",
+    "n_checked": 1,
+    "n_problems": 1,
+    "all_anchored": false,
+    "problems": [
+      {
+        "group": "entities",
+        "id": "series_APX",
+        "problem": "missing/UNSPECIFIED source"
+      }
+    ],
+    "n_numbers": 0,
+    "numbers_all_anchored": true,
+    "numbers_unanchored": [],
+    "strict_numbers": false,
+    "note": "mechanical anchoring check only; not scientific certification. all_anchored covers source strings; numbers_all_anchored covers numeric tokens in panel points."
+  },
+  "limits": "status is partial: all_pass=False, all_anchored=False"
+}

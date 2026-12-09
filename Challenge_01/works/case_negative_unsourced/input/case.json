@@ -1,0 +1,11 @@
+{
+  "case_id": "case_negative_unsourced_v3",
+  "task": "editable_relationship_schematic",
+  "materials": {"type": "text", "path": "material.txt"},
+  "output_contract": {
+    "kind": "figure",
+    "files": ["figure.svg", "figure.png", "figure.pdf", "provenance.json", "preflight.json", "source_check.json", "result.json"],
+    "editable_svg": true
+  },
+  "note": "自编负例；enzyme_y 的 source 故意写成 UNSPECIFIED，用于演示 partial 交付"
+}

@@ -1,0 +1,31 @@
+{
+  "case_id": "membrane_apparatus",
+  "title": "膜分离评价装置：进料与渗透/截留双出口",
+  "source_text": "实验装置：膜分离评价装置由原料液储罐(1)、蠕动泵(2)、超滤膜组件(3)、渗透液收集瓶(4)与浓缩液收集瓶(5)组成。原料液储罐(1)经进料管线进入蠕动泵(2)；蠕动泵(2)出口接超滤膜组件(3)进料口；超滤膜组件(3)渗透侧出口接渗透液收集瓶(4)；超滤膜组件(3)截留侧出口接浓缩液收集瓶(5)。",
+  "n_entities": 5,
+  "n_relationships": 4,
+  "entities": [
+    {"id": "feed_tank", "kind": "component", "label": "原料液储罐", "source": "原料液储罐(1)"},
+    {"id": "pump", "kind": "component", "label": "蠕动泵", "source": "蠕动泵(2)"},
+    {"id": "membrane", "kind": "component", "label": "超滤膜组件", "source": "超滤膜组件(3)"},
+    {"id": "permeate", "kind": "component", "label": "渗透液收集瓶", "source": "渗透液收集瓶(4)"},
+    {"id": "retentate", "kind": "component", "label": "浓缩液收集瓶", "source": "浓缩液收集瓶(5)"}
+  ],
+  "relationships": [
+    {"from": "feed_tank", "to": "pump", "type": "flows_to", "source": "原料液储罐(1)经进料管线进入蠕动泵(2)"},
+    {"from": "pump", "to": "membrane", "type": "flows_to", "source": "蠕动泵(2)出口接超滤膜组件(3)进料口"},
+    {"from": "membrane", "to": "permeate", "type": "flows_to", "source": "超滤膜组件(3)渗透侧出口接渗透液收集瓶(4)"},
+    {"from": "membrane", "to": "retentate", "type": "flows_to", "source": "超滤膜组件(3)截留侧出口接浓缩液收集瓶(5)"}
+  ],
+  "legend": {"flows_to": "物料/接口流向"},
+  "export": {"width_in": 9.0, "height_in": 4.6, "dpi": 300},
+  "output_contract": {
+    "editable_source": "figure.svg",
+    "exports": ["figure.pdf", "figure.png"],
+    "provenance": "provenance.json",
+    "mechanical_validation": "preflight.json",
+    "source_anchoring": "source_check.json",
+    "case_id": "membrane_apparatus",
+    "uncertainty_policy": "source_check.json 仅证明来源可锚定，不证明科学正确性；未在正文出现的管路一律不画"
+  }
+}

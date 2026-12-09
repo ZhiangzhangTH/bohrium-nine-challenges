@@ -1,0 +1,12 @@
+{
+  "case_id": "case_pvk_column",
+  "n_checked": 4,
+  "n_problems": 0,
+  "all_anchored": true,
+  "problems": [],
+  "n_numbers": 10,
+  "numbers_all_anchored": true,
+  "numbers_unanchored": [],
+  "strict_numbers": true,
+  "note": "mechanical anchoring check only; not scientific certification. all_anchored covers source strings; numbers_all_anchored covers numeric tokens in panel points."
+}

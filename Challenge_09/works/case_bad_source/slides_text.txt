@@ -1,0 +1,18 @@
+[slide 1] AlphaFold 3：证据缺口负例（第 3 页来源缺失）
+[slide 1] 负例：一页 source 为 UNSPECIFIED，管线必须如实降级为 partial
+[slide 1] AlphaFold 3 · 负例 · 2024
+[slide 2] 可锚定的一页
+[slide 2] PoseBusters 评估集包含 428 个蛋白–配体结构
+判定标准为口袋对齐后配体 r.m.s.d. < 2 Å
+[slide 2] AlphaFold 3 · 负例 · 2024
+[slide 2] 2
+[slide 3] 也可锚定的一页
+[slide 3] 手性违规率 4.4%
+原子重叠集中在大于 100 个核苷酸的蛋白–核酸复合物
+[slide 3] AlphaFold 3 · 负例 · 2024
+[slide 3] 3
+[slide 4] 来源缺失的一页（应被拦截）
+[slide 4] 这一页故意把 source 写成 UNSPECIFIED
+verify_sources 必须 all_anchored=false，result.status 必须为 partial
+[slide 4] AlphaFold 3 · 负例 · 2024
+[slide 4] 4

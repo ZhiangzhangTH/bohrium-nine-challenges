@@ -1,0 +1,28 @@
+==============================================================================
+Challenge_08 academic-report-organization — build_works
+time   : 2026-12-09T07:44:33.567838+00:00
+root   : C:\Users\86198\.bohrium\desktop\prod\sessions\41eaea3f-c726-45f2-971e-cd604f2d5922\bohrium\Bohrium_Final_Submission\Challenge_08
+python : 3.11.9
+==============================================================================
+
+## case_ml_group
+verify=0 build=0 validate=0 assemble=0 all_pass=True all_anchored=True status=complete
+pptx=49461 B  slides=7  checks=5/5  source_checked=6 problems=0
+renderer_available=False pdf=None png=None
+
+## case_materials_exp
+verify=0 build=0 validate=0 assemble=0 all_pass=True all_anchored=True status=complete
+pptx=46350 B  slides=6  checks=5/5  source_checked=5 problems=0
+renderer_available=False pdf=None png=None
+
+## case_review_board
+verify=0 build=0 validate=0 assemble=0 all_pass=True all_anchored=True status=complete
+pptx=43406 B  slides=5  checks=5/5  source_checked=4 problems=0
+renderer_available=False pdf=None png=None
+
+## case_negative_unsourced
+verify=1 build=0 validate=0 assemble=0 all_pass=True all_anchored=False status=partial
+pptx=42559 B  slides=5  checks=5/5  source_checked=4 problems=2
+renderer_available=False pdf=None png=None
+
+RESULT: PASS

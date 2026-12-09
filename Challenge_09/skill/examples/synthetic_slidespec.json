@@ -1,0 +1,33 @@
+{
+  "_note": "示例（synthetic）——仅用于演示接口与最小流程，不是任何正式案例的结果。运行前请把 template.file 指向你的模板，或用 --template 覆盖。",
+  "case_id": "example_synthetic",
+  "title": "示例（synthetic）：两页最小调用",
+  "subtitle": "skill/examples/synthetic_slidespec.json",
+  "template": {
+    "file": "template.pptx",
+    "master": { "index": 0, "name": "学术汇报母版" },
+    "cover_layout": { "name": "封面版式" },
+    "content_layout": { "name": "内容版式" },
+    "placeholder_targets": {
+      "title": { "idx": 0, "type": "TITLE" },
+      "subtitle": { "idx": 1, "type": "SUBTITLE" },
+      "body": { "idx": 1, "type": "BODY" },
+      "footer": { "idx": 11, "type": "FOOTER" },
+      "slide_number": { "idx": 12, "type": "SLIDE_NUMBER" }
+    },
+    "footer_text": "示例（synthetic）页脚",
+    "slide_number_on_cover": false
+  },
+  "type_scale": { "title_pt": 30, "body_pt": 18, "footer_pt": 10, "min_body_pt": 14 },
+  "slides": [
+    {
+      "kind": "content",
+      "layout": "内容版式",
+      "title": "示例内容页",
+      "bullets": ["第一条要点写入 BODY 占位符 idx=1", "第二条要点同样来自版式克隆"],
+      "notes": "示例讲稿。",
+      "footer": "示例（synthetic）页脚",
+      "source": "示例（synthetic）来源定位"
+    }
+  ]
+}

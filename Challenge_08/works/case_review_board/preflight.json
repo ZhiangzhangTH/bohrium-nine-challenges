@@ -1,0 +1,37 @@
+{
+  "case_id": "case_review_board",
+  "kind": "pptx",
+  "all_pass": true,
+  "checks": [
+    {
+      "name": "presentation.pptx exists",
+      "pass": true,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "evidence.json exists",
+      "pass": true,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "pptx opens and contains slide text",
+      "pass": true,
+      "required": null,
+      "measured": "9 text blocks"
+    },
+    {
+      "name": "evidence slide count matches spec",
+      "pass": true,
+      "required": 5,
+      "measured": 5
+    },
+    {
+      "name": "no UNSPECIFIED slide source",
+      "pass": true,
+      "required": 0,
+      "measured": 0
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "case_id": "case_bad_source",
+  "title": "AlphaFold 3：证据缺口负例（第 3 页来源缺失）",
+  "subtitle": "负例：一页 source 为 UNSPECIFIED，管线必须如实降级为 partial",
+  "source_paper": {
+    "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+    "venue": "Nature 630, 493–500 (2024)",
+    "doi": "10.1038/s41586-024-07487-w",
+    "url": "https://www.nature.com/articles/s41586-024-07487-w"
+  },
+  "template": {
+    "file": "../_fixtures/template.pptx",
+    "master": { "index": 0, "name": "学术汇报母版" },
+    "cover_layout": { "name": "封面版式" },
+    "content_layout": { "name": "内容版式" },
+    "placeholder_targets": {
+      "title": { "idx": 0, "type": "TITLE" },
+      "body": { "idx": 1, "type": "BODY" },
+      "footer": { "idx": 11, "type": "FOOTER" },
+      "slide_number": { "idx": 12, "type": "SLIDE_NUMBER" }
+    },
+    "footer_text": "AlphaFold 3 · 负例 · 2024",
+    "slide_number_on_cover": false
+  },
+  "type_scale": { "title_pt": 30, "body_pt": 18, "footer_pt": 10, "min_body_pt": 14 },
+  "slides": [
+    {
+      "title": "可锚定的一页",
+      "bullets": [
+        "PoseBusters 评估集包含 428 个蛋白–配体结构",
+        "判定标准为口袋对齐后配体 r.m.s.d. < 2 Å"
+      ],
+      "notes": "这一页来源完整。",
+      "source": "Abramson et al. 2024, Nature 630:493–500, Results: PoseBusters (Fig. 1c)"
+    },
+    {
+      "title": "也可锚定的一页",
+      "bullets": [
+        "手性违规率 4.4%",
+        "原子重叠集中在大于 100 个核苷酸的蛋白–核酸复合物"
+      ],
+      "notes": "这一页来源完整。",
+      "source": "Abramson et al. 2024, Nature 630:493–500, Results / Fig. 5c–e"
+    },
+    {
+      "title": "来源缺失的一页（应被拦截）",
+      "bullets": [
+        "这一页故意把 source 写成 UNSPECIFIED",
+        "verify_sources 必须 all_anchored=false，result.status 必须为 partial"
+      ],
+      "notes": "负例：不允许静默通过。",
+      "source": "UNSPECIFIED"
+    }
+  ],
+  "output_contract": {
+    "presentation.pptx": "可编辑演示件（仍会生成，便于对照）",
+    "template_inheritance.json": "逐页继承证据",
+    "evidence.json": "逐页来源映射（含 UNSPECIFIED）",
+    "slides_text.txt": "逐页文本快照",
+    "template_info.json": "模板结构清单",
+    "source_check.json": "来源锚定检查（应失败）",
+    "preflight.json": "结构预检（应失败）",
+    "result.json": "汇总结果（status=partial）",
+    "limits": "故意制造的来源缺口；用于验证失败可见"
+  }
+}

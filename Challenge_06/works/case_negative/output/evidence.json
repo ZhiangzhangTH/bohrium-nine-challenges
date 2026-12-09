@@ -1,0 +1,38 @@
+{
+  "case_id": "ch06_case_negative_v3",
+  "title": "Z-scheme BiVO4/WO3 photoanode enables bias-free solar water oxidation",
+  "generated_at": "2026-12-09T07:45:17.210295+00:00",
+  "builder": "build_pptx.py",
+  "n_slides": 5,
+  "slides": [
+    {
+      "slide_index": 2,
+      "title": "BiVO4 的电荷复合是效率瓶颈",
+      "source": "[Page 2] Fig. 1A shows that BiVO4 suffers from poor electron transport and surface recombination.",
+      "n_bullets": 2,
+      "has_notes": true
+    },
+    {
+      "slide_index": 3,
+      "title": "异质结光电流达 3.6 mA/cm2",
+      "source": "[Page 4] Fig. 3A: the heterojunction reached 3.6 mA/cm2 at 1.23 V versus RHE.",
+      "n_bullets": 2,
+      "has_notes": true
+    },
+    {
+      "slide_index": 4,
+      "title": "包覆后光电流进一步提升到 4.8 mA/cm2",
+      "source": "UNSPECIFIED",
+      "n_bullets": 3,
+      "has_notes": true
+    },
+    {
+      "slide_index": 5,
+      "title": "机理是无电子介质的 Z-scheme",
+      "source": "[Page 5] Fig. 9Z shows a charge-transfer pathway that does not exist in this paper.",
+      "n_bullets": 2,
+      "has_notes": true
+    }
+  ],
+  "renderer_available": false
+}

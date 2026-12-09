@@ -1,0 +1,60 @@
+{
+  "case_id": "membrane_apparatus",
+  "title": "膜分离评价装置：进料与渗透/截留双出口",
+  "generated_at": "2026-12-09T07:27:20.179023+00:00",
+  "spec_sha256": "a352ec67615e66ab9f356dfba20b2c661771d9f035f4780123f9b7f11b27f227",
+  "entities": [
+    {
+      "id": "feed_tank",
+      "label": "原料液储罐",
+      "source": "原料液储罐(1)"
+    },
+    {
+      "id": "pump",
+      "label": "蠕动泵",
+      "source": "蠕动泵(2)"
+    },
+    {
+      "id": "membrane",
+      "label": "超滤膜组件",
+      "source": "超滤膜组件(3)"
+    },
+    {
+      "id": "permeate",
+      "label": "渗透液收集瓶",
+      "source": "渗透液收集瓶(4)"
+    },
+    {
+      "id": "retentate",
+      "label": "浓缩液收集瓶",
+      "source": "浓缩液收集瓶(5)"
+    }
+  ],
+  "relationships": [
+    {
+      "from": "feed_tank",
+      "to": "pump",
+      "type": "flows_to",
+      "source": "原料液储罐(1)经进料管线进入蠕动泵(2)"
+    },
+    {
+      "from": "pump",
+      "to": "membrane",
+      "type": "flows_to",
+      "source": "蠕动泵(2)出口接超滤膜组件(3)进料口"
+    },
+    {
+      "from": "membrane",
+      "to": "permeate",
+      "type": "flows_to",
+      "source": "超滤膜组件(3)渗透侧出口接渗透液收集瓶(4)"
+    },
+    {
+      "from": "membrane",
+      "to": "retentate",
+      "type": "flows_to",
+      "source": "超滤膜组件(3)截留侧出口接浓缩液收集瓶(5)"
+    }
+  ],
+  "renderer": "render_schematic.py"
+}

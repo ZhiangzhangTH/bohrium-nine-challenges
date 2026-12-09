@@ -1,0 +1,53 @@
+{
+  "case_id": "case_materials_exp",
+  "audience": "材料合成与表征方向合作者，熟悉化学与表征、不熟悉 GNN 训练细节",
+  "duration_minutes": 15,
+  "pages": 5,
+  "page_map": [
+    {
+      "slide_index": 2,
+      "claim": "这不是合成论文：交付物是 421,000 个计算稳定晶体和可筛选清单",
+      "evidence_strength": "强",
+      "source": "Stable discoveries that are on the final convex hull will be made available to screen for technological applications, as we demonstrate for layered materials and solid-electrolyte candidates.",
+      "n_bullets": 4,
+      "qa_count": 2,
+      "notes_markers": true
+    },
+    {
+      "slide_index": 3,
+      "claim": "「计算稳定」不等于「已合成」：独立实验匹配只有 736 个结构",
+      "evidence_strength": "中",
+      "source": "Of the experimental structures aggregated in the ICSD, 736 match structures that were independently obtained through GNoME.",
+      "n_bullets": 4,
+      "qa_count": 2,
+      "notes_markers": true
+    },
+    {
+      "slide_index": 4,
+      "claim": "按应用筛出的清单已可用：层状约 52,000、Li 离子导体 528",
+      "evidence_strength": "中",
+      "source": "Methods from previous studies suggest that approximately 1,000 layered materials are stable compared with the Materials Project, whereas this number increases to about 52,000 with GNoME-based discoveries.",
+      "n_bullets": 4,
+      "qa_count": 2,
+      "notes_markers": true
+    },
+    {
+      "slide_index": 5,
+      "claim": "两个必须提前告知实验端的风险：凸包会被推翻，动力学与可合成性未验证",
+      "evidence_strength": "强",
+      "source": "Some open problems remain for the transition of findings in applications, including a greater understanding of phase transitions through competing polymorphs, dynamic stability arising from vibrational profiles and configurational entropies and, ultimately, synthesizability.",
+      "n_bullets": 4,
+      "qa_count": 2,
+      "notes_markers": true
+    },
+    {
+      "slide_index": 6,
+      "claim": "合作建议：先做小批可合成性筛查，再谈器件级验证",
+      "evidence_strength": "弱",
+      "source": "Clustering by means of prototype analysis supports the diversity of discovered crystals with GNoME, leading to more than 45,500 novel prototypes in Fig. 2c (a 5.6 times increase from 8,000 of the Materials Project)",
+      "n_bullets": 4,
+      "qa_count": 2,
+      "notes_markers": true
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "paper_title": "Ectomycorrhizal fungi stabilize soil carbon under nitrogen deposition",
+  "note": "synthetic demo paper (invented values) written for the V3 pipeline; page numbers are physical PDF pages",
+  "pages": [
+    {
+      "page": 1,
+      "title": "Ectomycorrhizal fungi stabilize soil carbon under nitrogen deposition",
+      "lines": [
+        "Abstract: nitrogen deposition alters soil carbon storage in temperate forests.",
+        "Whether ECM fungi amplify or offset carbon losses is unresolved."
+      ]
+    },
+    {
+      "page": 2,
+      "title": "Introduction and hypothesis",
+      "lines": [
+        "Fig. 1A shows the conceptual carbon-flow framework.",
+        "ECM fungi allocate plant carbon into hyphal necromass.",
+        "Nitrogen addition may reduce fungal biomass and carbon stabilization."
+      ]
+    },
+    {
+      "page": 3,
+      "title": "Methods: nitrogen gradient and ingrowth bags",
+      "lines": [
+        "We sampled 24 plots across a nitrogen-addition gradient.",
+        "Hyphal ingrowth bags quantified carbon fluxes over 18 months.",
+        "Fig. 2C maps the plot design and sampling scheme."
+      ]
+    },
+    {
+      "page": 4,
+      "title": "Results: biomass and mineral-associated carbon",
+      "lines": [
+        "Fig. 3B relates hyphal biomass to mineral-associated carbon.",
+        "ECM hyphal biomass declined by 34% under high nitrogen.",
+        "Mineral-associated carbon was 18% lower in high-nitrogen plots.",
+        "Table 3 reports mixed-model coefficients for each predictor."
+      ]
+    },
+    {
+      "page": 5,
+      "title": "Discussion: a carbon-stabilization feedback and its limits",
+      "lines": [
+        "Fungal necromass contributes 41% of mineral-associated carbon.",
+        "Fig. 4D summarizes the proposed carbon-stabilization feedback.",
+        "The correlation is consistent with, but does not prove, a causal pathway.",
+        "Limitations: 18 months may miss decadal responses."
+      ]
+    }
+  ]
+}

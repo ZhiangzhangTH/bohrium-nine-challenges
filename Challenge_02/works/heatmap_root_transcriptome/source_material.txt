@@ -1,0 +1,14 @@
+# Local synthetic fixture (authored 2026-12-09 for pipeline validation; not measured data, not an official hidden case).
+Table S2 | root_transcriptome | TaNAC29 | 0h,6h,12h,24h,48h
+Table S2 | root_transcriptome | TaWRKY33 | 0h,6h,12h,24h,48h
+Table S2 | root_transcriptome | TaDREB2 | 0h,6h,12h,24h,48h
+Table S2 | root_transcriptome | TaHKT1;5 | 0h,6h,12h,24h,48h
+Table S2 | root_transcriptome | TaSOS1 | 0h,6h,12h,24h,48h
+Table S2 | root_transcriptome | TaNHX1 | 0h,6h,12h,24h,48h
+gene,0h,6h,12h,24h,48h
+TaNAC29,0.0,1.8,3.1,2.4,0.9
+TaWRKY33,0.0,2.3,3.8,3.0,1.2
+TaDREB2,0.0,1.5,2.7,2.1,0.6
+TaHKT1;5,0.0,-0.8,-1.6,-2.2,-1.1
+TaSOS1,0.0,1.1,2.0,2.9,1.7
+TaNHX1,0.0,0.7,1.4,2.3,1.9

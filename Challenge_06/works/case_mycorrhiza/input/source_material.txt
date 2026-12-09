@@ -1,0 +1,21 @@
+[Page 1] Ectomycorrhizal fungi stabilize soil carbon under nitrogen deposition
+[Page 1] Abstract: nitrogen deposition alters soil carbon storage in temperate forests.
+[Page 1] Whether ECM fungi amplify or offset carbon losses is unresolved.
+[Page 2] Introduction and hypothesis
+[Page 2] Fig. 1A shows the conceptual carbon-flow framework.
+[Page 2] ECM fungi allocate plant carbon into hyphal necromass.
+[Page 2] Nitrogen addition may reduce fungal biomass and carbon stabilization.
+[Page 3] Methods: nitrogen gradient and ingrowth bags
+[Page 3] We sampled 24 plots across a nitrogen-addition gradient.
+[Page 3] Hyphal ingrowth bags quantified carbon fluxes over 18 months.
+[Page 3] Fig. 2C maps the plot design and sampling scheme.
+[Page 4] Results: biomass and mineral-associated carbon
+[Page 4] Fig. 3B relates hyphal biomass to mineral-associated carbon.
+[Page 4] ECM hyphal biomass declined by 34% under high nitrogen.
+[Page 4] Mineral-associated carbon was 18% lower in high-nitrogen plots.
+[Page 4] Table 3 reports mixed-model coefficients for each predictor.
+[Page 5] Discussion: a carbon-stabilization feedback and its limits
+[Page 5] Fungal necromass contributes 41% of mineral-associated carbon.
+[Page 5] Fig. 4D summarizes the proposed carbon-stabilization feedback.
+[Page 5] The correlation is consistent with, but does not prove, a causal pathway.
+[Page 5] Limitations: 18 months may miss decadal responses.

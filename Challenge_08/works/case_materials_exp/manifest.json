@@ -1,0 +1,83 @@
+{
+  "case_id": "case_materials_exp",
+  "title": "GNoME 稳定晶体库：实验合作者能直接用什么、还缺什么（材料实验组版）",
+  "generated_at": "2026-12-09T07:44:43.362928+00:00",
+  "audience": "材料合成与表征方向合作者，熟悉化学与表征、不熟悉 GNN 训练细节",
+  "goal": "让实验合作者判断哪些计算条目值得跟进、实验验证覆盖到哪一步、如何避免把“计算稳定”误当成“可合成”",
+  "duration_minutes": 15,
+  "pages_content": 5,
+  "pages_total_including_title": 6,
+  "page_budget_rule": "2 <= pages_content <= ceil(duration_minutes / 3)",
+  "evidence_strength_by_slide": [
+    "强",
+    "中",
+    "中",
+    "强",
+    "弱"
+  ],
+  "sources": [
+    "Stable discoveries that are on the final convex hull will be made available to screen for technological applications, as we demonstrate for layered materials and solid-electrolyte candidates.",
+    "Of the experimental structures aggregated in the ICSD, 736 match structures that were independently obtained through GNoME.",
+    "Methods from previous studies suggest that approximately 1,000 layered materials are stable compared with the Materials Project, whereas this number increases to about 52,000 with GNoME-based discoveries.",
+    "Some open problems remain for the transition of findings in applications, including a greater understanding of phase transitions through competing polymorphs, dynamic stability arising from vibrational profiles and configurational entropies and, ultimately, synthesizability.",
+    "Clustering by means of prototype analysis supports the diversity of discovered crystals with GNoME, leading to more than 45,500 novel prototypes in Fig. 2c (a 5.6 times increase from 8,000 of the Materials Project)"
+  ],
+  "pipeline_rc": {
+    "verify": 0,
+    "build": 0,
+    "validate": 0,
+    "assemble": 0
+  },
+  "renderer": {
+    "name": "office-renderer",
+    "available": false,
+    "pdf": null,
+    "png": null
+  },
+  "files": {
+    "evidence.json": {
+      "bytes": 2368,
+      "sha256": "9c16d9ef2a65514f0956424009056a940fb891d99c92ffb4fc9fb16927618e09"
+    },
+    "page_map.json": {
+      "bytes": 2577,
+      "sha256": "829aeb73e8d6b9e90832de664df2aeb52d037aeb99f6c9abad79872496ee7dd5"
+    },
+    "preflight.json": {
+      "bytes": 757,
+      "sha256": "f88d1b172068e7333dd7e1e79cdf21443e5da487b66ca02dd87717a5e25074a8"
+    },
+    "presentation.pptx": {
+      "bytes": 46350,
+      "sha256": "6193444d480234f66fc3f436b16e60c28f65cb849925e5507f102c4decce7846"
+    },
+    "render.json": {
+      "bytes": 1058,
+      "sha256": "aeaf3b5f2fcf5ae64f3a83c19bfe96f374861138a6128c4955fb2e4938f3e8df"
+    },
+    "result.json": {
+      "bytes": 2284,
+      "sha256": "2e3667518bb0270518cee0695fb57ed2f93dd01de86c52d91c3bff1493e169f4"
+    },
+    "slides_text.txt": {
+      "bytes": 1810,
+      "sha256": "77f293d499ff14fe62b3228ba2ec6cb4f7794f4a8544fbe710251ad8fd4c41fc"
+    },
+    "source_check.json": {
+      "bytes": 404,
+      "sha256": "9bbae02f7eaad0481167cf290006b703089400abbe100df5a91988458ced7570"
+    },
+    "source_material.txt": {
+      "bytes": 7319,
+      "sha256": "2f632f47b76ed9b3f323699c458c157ba86cb5e265dc8f47a99aff468b6d1df0"
+    },
+    "speaker_notes.md": {
+      "bytes": 6567,
+      "sha256": "8f9ab16768cde3f482b6b88b1a555b589ed5dee288b143be0f50b407e2120537"
+    },
+    "spec.json": {
+      "bytes": 8502,
+      "sha256": "7f275b61357938ec09b8fab33a3f37ec2a7a6cc20593680e80748184372583e9"
+    }
+  }
+}

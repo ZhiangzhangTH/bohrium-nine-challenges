@@ -1,0 +1,67 @@
+{
+  "case_id": "v3_line_growth_curve",
+  "kind": "chart",
+  "all_pass": true,
+  "checks": [
+    {
+      "name": "figure.svg exists",
+      "pass": true,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "figure.png exists",
+      "pass": true,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "figure.pdf exists",
+      "pass": true,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "provenance.json exists",
+      "pass": true,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "SVG has editable <text> for every label",
+      "pass": true,
+      "required": ">= 4",
+      "measured": 19
+    },
+    {
+      "name": "PNG DPI >= requested",
+      "pass": true,
+      "required": 300,
+      "measured": 300
+    },
+    {
+      "name": "PNG structurally complete (IEND)",
+      "pass": true,
+      "required": true,
+      "measured": "complete"
+    },
+    {
+      "name": "PDF structurally complete (%%EOF)",
+      "pass": true,
+      "required": true,
+      "measured": "complete"
+    },
+    {
+      "name": "provenance covers all entities & relationships",
+      "pass": true,
+      "required": "3/0",
+      "measured": "3/0"
+    },
+    {
+      "name": "no UNSPECIFIED entity source",
+      "pass": true,
+      "required": 0,
+      "measured": 0
+    }
+  ]
+}

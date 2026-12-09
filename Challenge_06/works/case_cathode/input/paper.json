@@ -1,0 +1,42 @@
+{
+  "source": "paper.pdf",
+  "n_pages": 6,
+  "pages": [
+    {
+      "page": 1,
+      "text": "Surface reconstruction governs capacity fade in Ni-rich NCM811 cathodes\nAbstract: Ni-rich layered oxides promise high energy density for Li-ion cells.\nCapacity fade above 4.3 V remains a critical barrier.\nWe link surface reconstruction to impedance growth in NCM811.\n",
+      "n_chars": 267,
+      "n_images": 0
+    },
+    {
+      "page": 2,
+      "text": "Introduction: why high-voltage cycling degrades NCM811\nFig. 1B sketches the oxygen-loss pathway at the particle surface.\nLattice oxygen loss drives layered-to-spinel reconstruction.\nNCM811 delivers 200 mAh/g but degrades rapidly above 4.3 V.\n",
+      "n_chars": 242,
+      "n_images": 0
+    },
+    {
+      "page": 3,
+      "text": "Methods: cell build and surface probes\nPouch cells were cycled between 3.0 and 4.5 V at C/3 and 25 C.\nSurface chemistry was probed by XPS and STEM-EELS.\nFig. 2A shows the cycling protocol and cell configuration.\n",
+      "n_chars": 212,
+      "n_images": 0
+    },
+    {
+      "page": 4,
+      "text": "Results: capacity retention\nFig. 3C compares retention at 4.3 V and 4.5 V cutoffs.\nCells retained 71% of initial capacity after 500 cycles at 4.5 V.\nAverage coulombic efficiency was 99.82% over 500 cycles.\n",
+      "n_chars": 206,
+      "n_images": 0
+    },
+    {
+      "page": 5,
+      "text": "Results: impedance and surface reconstruction\nCharge-transfer resistance rose from 38 to 146 ohm after 500 cycles.\nA 4 nm NiO-like rock-salt layer formed on the primary particles.\nTable 2 lists impedance components before and after cycling.\n",
+      "n_chars": 241,
+      "n_images": 0
+    },
+    {
+      "page": 6,
+      "text": "Conclusion, mitigation and limitations\nFig. 5D summarizes the proposed degradation mechanism.\nA 2 nm ALD Al2O3 coating improved retention to 84%.\nLimitations: one cathode batch and no full-cell thermal data.\n",
+      "n_chars": 208,
+      "n_images": 0
+    }
+  ]
+}

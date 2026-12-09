@@ -1,0 +1,9 @@
+{
+  "case_id": "membrane_bad_ref",
+  "stage": "render_schematic",
+  "rc": 2,
+  "stderr": "[render_schematic] ERROR: relationship references unknown entity id: 'gauge'",
+  "expected": "relationship references unknown entity id",
+  "note": "按设计在渲染前拦截：relationship 的 to='gauge' 未在 entities 中声明；因此本目录没有 figure.* / provenance.json / preflight.json（不伪造）。",
+  "recorded_at": "2026-12-09T07:27:28.066249+00:00"
+}

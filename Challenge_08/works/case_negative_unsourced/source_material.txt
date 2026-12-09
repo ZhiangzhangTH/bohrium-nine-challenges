@@ -1,0 +1,95 @@
+# 源材料：Scaling deep learning for materials discovery
+
+> 原始论文：Merchant, A., Batzner, S., Schoenholz, S.S. et al. *Scaling deep learning for
+> materials discovery.* Nature 624, 80–85 (2023). DOI: 10.1038/s41586-023-06735-9
+> （CC BY 4.0；https://www.nature.com/articles/s41586-023-06735-9）
+>
+> 本文件仅供 CH08「学术汇报内容组织」Skill 的演示使用：正文英文句子为原文**逐字摘录**
+> （去掉了行内引用编号与链接，未改写措辞、数字与限定词）；中文仅为编者添加的节标题，
+> 不是原文内容。每条摘录前的 `[S##]` 是本地定位号，不属于原文。
+> 本 Skill 的所有页面 source 字段都指向下列某一条逐字句子，verify_sources.py 会机械回查。
+
+## §1 问题与缺口（Background）
+
+[S1] From microchips to batteries and photovoltaics, discovery of inorganic crystals has been bottlenecked by expensive trial-and-error approaches.
+
+[S2] Experimental approaches over the decades have catalogued 20,000 computationally stable structures (out of a total of 200,000 entries) in the Inorganic Crystal Structure Database (ICSD).
+
+[S3] Although data-driven methods that aid in further materials discovery have been pursued, thus far, machine-learning techniques have been ineffective in estimating stability (decomposition energy) with respect to the convex hull of energies from competing phases.
+
+[S4] Building on 48,000 stable crystals identified in continuing studies, improved efficiency enables the discovery of 2.2 million structures below the current convex hull, many of which escaped previous human chemical intuition.
+
+## §2 方法（Method）
+
+[S5] Our approach relies on two pillars: first, we establish methods for generating diverse candidate structures, including new symmetry-aware partial substitutions (SAPS) and random structure search.
+
+[S6] Second, we use state-of-the art graph neural networks (GNNs) that improve modelling of material properties given structure or composition.
+
+[S7] In a series of rounds, these graph networks for materials exploration (GNoME) are trained on available data and used to filter candidate structures.
+
+[S8] The energy of the filtered candidates is computed using DFT, both verifying model predictions and serving as a data flywheel to train more robust models on larger datasets in the next round of active learning.
+
+[S9] Whereas the hit rate for both structural and compositional frameworks start at less than 6% and 3%, respectively, performance improves steadily through six rounds of active learning.
+
+[S10] Final ensembles of GNoME models improve to a prediction error of 11 meV atom−1 on relaxed structures and hit rates of greater than 80% and 33%, respectively, clearly showing the benefits of scale.
+
+[S11] Previous work benchmarked this task at a mean absolute error (MAE) of 28 meV atom−1
+
+[S12] however, we find that the improved networks achieve a MAE of 21 meV atom−1
+
+[S13] The scale and diversity of hundreds of millions of first-principles calculations also unlock modelling capabilities for downstream applications
+
+[S33] improve the precision of stable predictions (hit rate) to above 80% with structure and 33% per 100 trials with composition only, compared with 1% in previous work
+
+## §3 结果：发现规模（Results — scale）
+
+[S14] In particular, GNoME models found 2.2 million crystal structures stable with respect to the Materials Project. Of these, 381,000 entries live on the updated convex hull as newly discovered materials.
+
+[S15] Given that discovered materials compete for stability, the updated convex hull consists of 381,000 new entries for a total of 421,000 stable crystals, representing an-order-of-magnitude expansion from all previous discoveries.
+
+[S16] Clustering by means of prototype analysis supports the diversity of discovered crystals with GNoME, leading to more than 45,500 novel prototypes in Fig. 2c (a 5.6 times increase from 8,000 of the Materials Project)
+
+[S17] We see substantial gains in the number of structures with more than four unique elements in Fig. 2a.
+
+[S18] GNoME enables accurate predictions of structures with 5+ unique elements (despite omission from training)
+
+## §4 结果：验证（Results — validation）
+
+[S19] Of the experimental structures aggregated in the ICSD, 736 match structures that were independently obtained through GNoME.
+
+[S20] Similarly, of the 3,182 compositions added to the Materials Project since the snapshot, 2,202 are available in the GNoME database and 91% match on structure.
+
+[S21] 84% of the discovered binaries and ternary materials also present negative phase-separation energies
+
+[S22] 86.8% of tested quaternaries also remain stable on the r2SCAN convex hull.
+
+[S23] the GNoME materials could be bumped off the convex hull by future discoveries, similar to how GNoME displaces at least 5,000 ‘stable’ materials from the Materials Project and the OQMD.
+
+## §5 应用筛选（Application screening）
+
+[S24] Methods from previous studies suggest that approximately 1,000 layered materials are stable compared with the Materials Project, whereas this number increases to about 52,000 with GNoME-based discoveries.
+
+[S25] we find 528 promising Li-ion conductors among GNoME discoveries, a 25 times increase compared with the original study.
+
+[S26] GNoME has discovered an extra 15 candidates stable relative to the Materials Project compared with the original nine.
+
+[S27] Stable discoveries that are on the final convex hull will be made available to screen for technological applications, as we demonstrate for layered materials and solid-electrolyte candidates.
+
+## §6 局限、外溢与结论（Limitations, downstream, conclusion）
+
+[S28] We show that GNNs trained on a large and diverse set of first-principles calculations can enable the efficient discovery of inorganic materials, increasing the number of stable crystals by more than an order of magnitude.
+
+[S29] Some open problems remain for the transition of findings in applications, including a greater understanding of phase transitions through competing polymorphs, dynamic stability arising from vibrational profiles and configurational entropies and, ultimately, synthesizability.
+
+[S30] We use GNoME potentials pretrained on datasets of increasing size in molecular-dynamics simulations on 623 never-before-seen compositions.
+
+[S31] Associated datasets empower machine-learned interatomic potentials, giving accurate and robust molecular-dynamics simulations out of the box on unseen bulk materials.
+
+[S32] The zero-shot GNoME potential, not fine-tuned on any data from this composition, outperforms even a state-of-the-art NequIP model trained on hundreds of structures.
+
+## §7 图表清单（Figures cited）
+
+- Fig. 1: GNoME enables efficient discovery.（发现流程与规模；c 面板给出 736 个实验验证结构中的 6 个例子）
+- Fig. 2: Summaries of discovered stable crystals.（a 4+ 元素；b 相分离能；c 45,500 个新原型；d r2SCAN 验证 84%）
+- Fig. 3: Scaling learned interatomic potentials.（a 623 个未见组成上的超离子导体分类；b–d 零样本力误差与分布迁移）
+- 主文没有编号表格；补充表格见原文 Supplementary Information（本演示不引用未读到的补充表）。

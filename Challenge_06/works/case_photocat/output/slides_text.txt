@@ -1,0 +1,21 @@
+[slide 1] Z-scheme BiVO4/WO3 photoanode enables bias-free solar water oxidation
+[slide 2] BiVO4 的光生电荷复合是太阳能水氧化的效率瓶颈
+[slide 2] • BiVO4 电子传输差、表面复合快
+• WO3 导带位置合适，但带隙 2.7 eV
+• 无电子介质的 Z-scheme 能否形成仍不清楚
+[slide 3] 水热 WO3 纳米棒与旋涂 BiVO4 形成紧密的核壳异质结
+[slide 3] • WO3 纳米棒：水热 180 C、6 h
+• BiVO4 旋涂后 450 C 退火 2 h
+• PEC 测试：0.5 M Na2SO4、AM 1.5G、100 mW/cm2
+[slide 4] 异质结光电流达 3.6 mA/cm2，是纯 BiVO4 的 2.1 倍
+[slide 4] • 1.23 V vs RHE 下 3.6 mA/cm2
+• 纯 BiVO4 为 1.7 mA/cm2，提升 2.1 倍
+• 斩光 J-V 曲线见 Fig. 3A
+[slide 5] 机理是 WO3 向 BiVO4 的直接 Z-scheme 电荷转移
+[slide 5] • 瞬态吸收证实 WO3→BiVO4 电子转移
+• 无需电子介质
+• 示意机理见 Fig. 4C，不是实验数据
+[slide 6] 稳定性可用，但 O2 法拉第效率仅 78% 是边界
+[slide 6] • 10 h 后电流保持 92%
+• O2 法拉第效率 78%
+• 限制：仅一批薄膜，O2 为间接检测

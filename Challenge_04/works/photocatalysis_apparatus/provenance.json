@@ -1,0 +1,54 @@
+{
+  "case_id": "photocatalysis_apparatus",
+  "title": "光催化反应装置：光照—冷却—在线分析接口",
+  "generated_at": "2026-12-09T07:27:22.944186+00:00",
+  "spec_sha256": "fc288482d9f92d984f25194de7445d9ca2ab4c67300e8eaa3896265939281945",
+  "entities": [
+    {
+      "id": "xenon_lamp",
+      "label": "氙灯",
+      "source": "氙灯(1)"
+    },
+    {
+      "id": "reactor",
+      "label": "石英反应器",
+      "source": "石英反应器(2)"
+    },
+    {
+      "id": "stirrer",
+      "label": "磁力搅拌器",
+      "source": "磁力搅拌器(3)"
+    },
+    {
+      "id": "chiller",
+      "label": "冷却水循环机",
+      "source": "冷却水循环机(4)"
+    },
+    {
+      "id": "gc",
+      "label": "气相色谱仪",
+      "source": "气相色谱仪(5)"
+    }
+  ],
+  "relationships": [
+    {
+      "from": "xenon_lamp",
+      "to": "reactor",
+      "type": "flows_to",
+      "source": "氙灯(1)经石英窗口照射石英反应器(2)"
+    },
+    {
+      "from": "chiller",
+      "to": "reactor",
+      "type": "flows_to",
+      "source": "冷却水循环机(4)的冷却水经夹套进入石英反应器(2)"
+    },
+    {
+      "from": "reactor",
+      "to": "gc",
+      "type": "flows_to",
+      "source": "石英反应器(2)的气体产物经取样管路进入气相色谱仪(5)"
+    }
+  ],
+  "renderer": "render_schematic.py"
+}

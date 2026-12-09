@@ -1,0 +1,44 @@
+{
+  "case_id": "case_review_board",
+  "audience": "交叉学科评审 / 基金委员会，具备科研判断力但不熟悉材料计算与 GNN 细节",
+  "duration_minutes": 12,
+  "pages": 4,
+  "page_map": [
+    {
+      "slide_index": 2,
+      "claim": "评审先分清边界：这项工作解决稳定性判别，不解决材料制备",
+      "evidence_strength": "强",
+      "source": "Although data-driven methods that aid in further materials discovery have been pursued, thus far, machine-learning techniques have been ineffective in estimating stability (decomposition energy) with respect to the convex hull of energies from competing phases.",
+      "n_bullets": 4,
+      "qa_count": 2,
+      "notes_markers": true
+    },
+    {
+      "slide_index": 3,
+      "claim": "创新点：六轮 DFT 主动学习把 hit rate 从 1% 量级推到 >80%（结构）/33%（仅成分）",
+      "evidence_strength": "强",
+      "source": "Final ensembles of GNoME models improve to a prediction error of 11 meV atom−1 on relaxed structures and hit rates of greater than 80% and 33%, respectively, clearly showing the benefits of scale.",
+      "n_bullets": 4,
+      "qa_count": 2,
+      "notes_markers": true
+    },
+    {
+      "slide_index": 4,
+      "claim": "证据强度分层：发现规模强、计算复核中强、实验与合成性弱",
+      "evidence_strength": "中",
+      "source": "Of the experimental structures aggregated in the ICSD, 736 match structures that were independently obtained through GNoME.",
+      "n_bullets": 4,
+      "qa_count": 2,
+      "notes_markers": true
+    },
+    {
+      "slide_index": 5,
+      "claim": "结论：值得继续投入的是候选库与主动学习范式，不是「已可商用材料」",
+      "evidence_strength": "中",
+      "source": "we find 528 promising Li-ion conductors among GNoME discoveries, a 25 times increase compared with the original study.",
+      "n_bullets": 4,
+      "qa_count": 2,
+      "notes_markers": true
+    }
+  ]
+}

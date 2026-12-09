@@ -1,0 +1,38 @@
+{
+  "case_id": "case_pvk_column",
+  "title": "钙钛矿电池湿热稳定性提升",
+  "description": "4 panel 竖排（layout.cols=1），3.6×9.2 in 单栏版式，验证 layout.cols 增强。",
+  "note": "synthetic-demo：演示夹具，数值为占位值，锚定到 tests/materials/pvk_base.txt。",
+  "export": {"width_in": 3.6, "height_in": 9.2, "dpi": 300},
+  "layout": {"cols": 1},
+  "panels": [
+    {
+      "id": "Q1",
+      "role": "问题",
+      "title": "湿热衰减",
+      "points": ["85 °C / 85% RH 衰减", "HTL 吸湿降解"],
+      "source": "[S1 问题]"
+    },
+    {
+      "id": "M1",
+      "role": "方法",
+      "title": "界面钝化",
+      "points": ["双添加剂修饰 HTL", "2 nm Al2O3 层"],
+      "source": "[S2 方法]"
+    },
+    {
+      "id": "R1",
+      "role": "结果",
+      "title": "效率与寿命",
+      "points": ["PCE 24.1%", "1000 h 保持 92%"],
+      "source": "[S4 结果]"
+    },
+    {
+      "id": "C1",
+      "role": "结论",
+      "title": "结论",
+      "points": ["T80 提升约 4 倍", "需户外验证"],
+      "source": "[S6 结论]"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+# PowerShell / Windows
+Thumbs.db
+desktop.ini
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# 临时与中间产物
+_work/
+*.tmp
+*.log
+!**/test_v3_output.txt
+!**/stress_output.txt
+!**/build_log.txt
+!**/*.log.md
+!**/run.log

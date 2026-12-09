@@ -1,0 +1,38 @@
+{
+  "case_id": "case_negative_unsourced",
+  "title": "GNoME 产业化简报（负例：含未锚定断言与夸大数字）",
+  "generated_at": "2026-12-09T07:44:51.894703+00:00",
+  "builder": "build_pptx.py",
+  "n_slides": 5,
+  "slides": [
+    {
+      "slide_index": 2,
+      "title": "项目产出是 381,000 个新凸包条目，可用于产业筛选",
+      "source": "Given that discovered materials compete for stability, the updated convex hull consists of 381,000 new entries for a total of 421,000 stable crystals, representing an-order-of-magnitude expansion from all previous discoveries.",
+      "n_bullets": 3,
+      "has_notes": true
+    },
+    {
+      "slide_index": 3,
+      "title": "已有 1,200 个候选进入实验合成，产业化路径已验证",
+      "source": "§4 实验验证：1,200 个候选已合成",
+      "n_bullets": 3,
+      "has_notes": true
+    },
+    {
+      "slide_index": 4,
+      "title": "固态电池方向筛出 528 个 Li-ion 导体候选",
+      "source": "we find 528 promising Li-ion conductors among GNoME discoveries, a 25 times increase compared with the original study.",
+      "n_bullets": 3,
+      "has_notes": true
+    },
+    {
+      "slide_index": 5,
+      "title": "建议合作方按 1,200 个已合成清单直接做器件",
+      "source": "§6 产业化建议",
+      "n_bullets": 3,
+      "has_notes": true
+    }
+  ],
+  "renderer_available": false
+}

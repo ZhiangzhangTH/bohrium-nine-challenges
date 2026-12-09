@@ -1,0 +1,72 @@
+{
+  "case_id": "ch06_case_photocat_v3",
+  "status": "complete",
+  "all_pass": true,
+  "all_anchored": true,
+  "files": {
+    "presentation.pptx": "presentation.pptx",
+    "evidence.json": "evidence.json",
+    "preflight.json": "preflight.json",
+    "source_check.json": "source_check.json"
+  },
+  "counts": {
+    "n_slides": 5
+  },
+  "roles": [],
+  "layout": {},
+  "truncated_panels": [],
+  "verification": [
+    {
+      "name": "presentation.pptx exists",
+      "pass": true,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "evidence.json exists",
+      "pass": true,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "pptx opens and contains slide text",
+      "pass": true,
+      "required": null,
+      "measured": "11 text blocks"
+    },
+    {
+      "name": "evidence slide count matches spec",
+      "pass": true,
+      "required": 6,
+      "measured": 6
+    },
+    {
+      "name": "no UNSPECIFIED slide source",
+      "pass": true,
+      "required": 0,
+      "measured": 0
+    }
+  ],
+  "source_anchoring": {
+    "case_id": "ch06_case_photocat_v3",
+    "n_checked": 5,
+    "n_problems": 0,
+    "all_anchored": true,
+    "problems": [],
+    "n_numbers": 0,
+    "numbers_all_anchored": true,
+    "numbers_unanchored": [],
+    "strict_numbers": false,
+    "note": "mechanical anchoring check only; not scientific certification. all_anchored covers source strings; numbers_all_anchored covers numeric tokens in panel points."
+  },
+  "output_contract": {
+    "kind": "pptx",
+    "files": [
+      "presentation.pptx",
+      "evidence.json",
+      "slides_text.txt",
+      "preflight.json",
+      "source_check.json"
+    ]
+  }
+}

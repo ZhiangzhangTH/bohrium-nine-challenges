@@ -1,0 +1,11 @@
+# Local synthetic fixture (authored 2026-12-09 for pipeline validation; not measured data, not an official hidden case).
+# Table S3 | dose_response | inhibition rate (%), single replicate series
+Table S3 | dose_response | compound-A_inhibition | 2,4,6,8,10,12 ug/mL
+Table S3 | dose_response | compound-B_inhibition | 2,4,6,8,10,12 ug/mL
+concentration_ug_mL,compound-A_inhibition_pct,compound-B_inhibition_pct
+2,6.1,3.2
+4,12.4,7.9
+6,23.8,15.6
+8,35.2,24.1
+10,44.7,31.8
+12,52.3,39.5

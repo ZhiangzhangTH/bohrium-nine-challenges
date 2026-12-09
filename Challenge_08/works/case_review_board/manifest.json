@@ -1,0 +1,81 @@
+{
+  "case_id": "case_review_board",
+  "title": "GNoME 评审版：创新在范式，证据强度需要分层看",
+  "generated_at": "2026-12-09T07:44:50.527711+00:00",
+  "audience": "交叉学科评审 / 基金委员会，具备科研判断力但不熟悉材料计算与 GNN 细节",
+  "goal": "让交叉学科评审在 12 分钟内判断这项工作的创新性、证据强度与可转化边界，形成是否继续投入的建议",
+  "duration_minutes": 12,
+  "pages_content": 4,
+  "pages_total_including_title": 5,
+  "page_budget_rule": "2 <= pages_content <= ceil(duration_minutes / 3)",
+  "evidence_strength_by_slide": [
+    "强",
+    "强",
+    "中",
+    "中"
+  ],
+  "sources": [
+    "Although data-driven methods that aid in further materials discovery have been pursued, thus far, machine-learning techniques have been ineffective in estimating stability (decomposition energy) with respect to the convex hull of energies from competing phases.",
+    "Final ensembles of GNoME models improve to a prediction error of 11 meV atom−1 on relaxed structures and hit rates of greater than 80% and 33%, respectively, clearly showing the benefits of scale.",
+    "Of the experimental structures aggregated in the ICSD, 736 match structures that were independently obtained through GNoME.",
+    "we find 528 promising Li-ion conductors among GNoME discoveries, a 25 times increase compared with the original study."
+  ],
+  "pipeline_rc": {
+    "verify": 0,
+    "build": 0,
+    "validate": 0,
+    "assemble": 0
+  },
+  "renderer": {
+    "name": "office-renderer",
+    "available": false,
+    "pdf": null,
+    "png": null
+  },
+  "files": {
+    "evidence.json": {
+      "bytes": 1850,
+      "sha256": "f64da2bea3e13b63753c0fb8ede4b25ce165b2b6123806cb080f69122ea68378"
+    },
+    "page_map.json": {
+      "bytes": 2040,
+      "sha256": "24ddb6359ee8d87dd80fd41793e539a67482fecdc499d0340d966103f9e00a91"
+    },
+    "preflight.json": {
+      "bytes": 755,
+      "sha256": "575e820dfa292423044d4d0acf32c83ef5b0dd515042b7f44cc134dd256c4a04"
+    },
+    "presentation.pptx": {
+      "bytes": 43406,
+      "sha256": "81e1236d8dcaef31fd750f233d7684031d581dab18b3d97cf316737a72601d8c"
+    },
+    "render.json": {
+      "bytes": 1057,
+      "sha256": "ef3b5e7235634c2f0430e2edd91e6c510f192b6c6f8d720c03cda99a03c4d1db"
+    },
+    "result.json": {
+      "bytes": 2249,
+      "sha256": "1bdf8143091790149fe85fde69e0261492b78ef78a854d985c3b2b46d503c283"
+    },
+    "slides_text.txt": {
+      "bytes": 1447,
+      "sha256": "19bab47da6ac119944d3528b794720064899249515825031e1c133075cafbd61"
+    },
+    "source_check.json": {
+      "bytes": 403,
+      "sha256": "198321685b3dddb541179f1f859b1b28cbc89e906f06d67576f9bc64b5b47b89"
+    },
+    "source_material.txt": {
+      "bytes": 7319,
+      "sha256": "2f632f47b76ed9b3f323699c458c157ba86cb5e265dc8f47a99aff468b6d1df0"
+    },
+    "speaker_notes.md": {
+      "bytes": 5144,
+      "sha256": "c581f55e9e8fe617165f0b0a3f9fe44c9bba68650d448a636c49567eaaab6ec8"
+    },
+    "spec.json": {
+      "bytes": 6781,
+      "sha256": "505d6d7ff4dfc0b4a78de97938c26120415638099b716d2af225bc43bcb4d312"
+    }
+  }
+}

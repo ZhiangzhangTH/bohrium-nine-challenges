@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="259.2pt" height="662.4pt" viewBox="0 0 259.2 662.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.8.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 662.4 
+L 259.2 662.4 
+L 259.2 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 129.6 183.148333 
+L 129.6 188.775 
+" clip-path="url(#clip0)" style="fill: none; stroke: #37474f; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 129.6 188.775 
+L 129.6 188.775 
+" clip-path="url(#clip0)" style="fill: none; stroke: #37474f; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 129.6 188.775 
+L 129.6 194.401667 
+" clip-path="url(#clip0)" style="fill: none; stroke: #37474f; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 129.6 325.573333 
+L 129.6 331.2 
+" clip-path="url(#clip0)" style="fill: none; stroke: #37474f; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 129.6 331.2 
+L 129.6 331.2 
+" clip-path="url(#clip0)" style="fill: none; stroke: #37474f; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 129.6 331.2 
+L 129.6 336.826667 
+" clip-path="url(#clip0)" style="fill: none; stroke: #37474f; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 129.6 467.998333 
+L 129.6 473.625 
+" clip-path="url(#clip0)" style="fill: none; stroke: #37474f; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 129.6 473.625 
+L 129.6 473.625 
+" clip-path="url(#clip0)" style="fill: none; stroke: #37474f; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 129.6 473.625 
+L 129.6 479.251667 
+" clip-path="url(#clip0)" style="fill: none; stroke: #37474f; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="patch_2">
+    <path d="M 34.65 184.555 
+L 224.55 184.555 
+Q 228.77 184.555 228.77 180.335 
+L 228.77 54.79 
+Q 228.77 50.57 224.55 50.57 
+L 34.65 50.57 
+Q 30.43 50.57 30.43 54.79 
+L 30.43 180.335 
+Q 30.43 184.555 34.65 184.555 
+z
+" clip-path="url(#clip0)" style="fill: #fafafa; stroke: #9e9e9e; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 34.65 326.98 
+L 224.55 326.98 
+Q 228.77 326.98 228.77 322.76 
+L 228.77 197.215 
+Q 228.77 192.995 224.55 192.995 
+L 34.65 192.995 
+Q 30.43 192.995 30.43 197.215 
+L 30.43 322.76 
+Q 30.43 326.98 34.65 326.98 
+z
+" clip-path="url(#clip0)" style="fill: #fafafa; stroke: #9e9e9e; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 34.65 469.405 
+L 224.55 469.405 
+Q 228.77 469.405 228.77 465.185 
+L 228.77 339.64 
+Q 228.77 335.42 224.55 335.42 
+L 34.65 335.42 
+Q 30.43 335.42 30.43 339.64 
+L 30.43 465.185 
+Q 30.43 469.405 34.65 469.405 
+z
+" clip-path="url(#clip0)" style="fill: #fafafa; stroke: #9e9e9e; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 34.65 611.83 
+L 224.55 611.83 
+Q 228.77 611.83 228.77 607.61 
+L 228.77 482.065 
+Q 228.77 477.845 224.55 477.845 
+L 34.65 477.845 
+Q 30.43 477.845 30.43 482.065 
+L 30.43 607.61 
+Q 30.43 611.83 34.65 611.83 
+z
+" clip-path="url(#clip0)" style="fill: #fafafa; stroke: #9e9e9e; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_10">
+    <path d="M 129.6 194.401667 
+L 126.083333 190.885 
+L 133.116667 190.885 
+" clip-path="url(#clip0)" style="fill: none; stroke: #37474f; stroke-width: 1.4; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_11">
+    <path d="M 129.6 336.826667 
+L 126.083333 333.31 
+L 133.116667 333.31 
+" clip-path="url(#clip0)" style="fill: none; stroke: #37474f; stroke-width: 1.4; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_12">
+    <path d="M 129.6 479.251667 
+L 126.083333 475.735 
+L 133.116667 475.735 
+" clip-path="url(#clip0)" style="fill: none; stroke: #37474f; stroke-width: 1.4; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #555555; font: 700 8.5px 'Microsoft YaHei', 'SimHei', 'Noto Sans CJK SC', 'Noto Sans SC', 'Source Han Sans SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: middle" x="129.6" y="64.164154" transform="rotate(-0 129.6 64.164154)">问题</text>
+   </g>
+   <g id="text_2">
+    <text style="font: 700 9.5px 'Microsoft YaHei', 'SimHei', 'Noto Sans CJK SC', 'Noto Sans SC', 'Source Han Sans SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: middle" x="129.6" y="110.332044" transform="rotate(-0 129.6 110.332044)">湿热衰减</text>
+   </g>
+   <g id="text_3">
+    <text style="font: 7.5px 'Microsoft YaHei', 'SimHei', 'Noto Sans CJK SC', 'Noto Sans SC', 'Source Han Sans SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: start" x="40.276667" y="121.034596" transform="rotate(-0 40.276667 121.034596)">• 85 °C / 85% RH 衰减</text>
+   </g>
+   <g id="text_4">
+    <text style="font: 7.5px 'Microsoft YaHei', 'SimHei', 'Noto Sans CJK SC', 'Noto Sans SC', 'Source Han Sans SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: start" x="40.276667" y="136.50793" transform="rotate(-0 40.276667 136.50793)">• HTL 吸湿降解</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #555555; font: 700 8.5px 'Microsoft YaHei', 'SimHei', 'Noto Sans CJK SC', 'Noto Sans SC', 'Source Han Sans SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: middle" x="129.6" y="206.589154" transform="rotate(-0 129.6 206.589154)">方法</text>
+   </g>
+   <g id="text_6">
+    <text style="font: 700 9.5px 'Microsoft YaHei', 'SimHei', 'Noto Sans CJK SC', 'Noto Sans SC', 'Source Han Sans SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: middle" x="129.6" y="252.757044" transform="rotate(-0 129.6 252.757044)">界面钝化</text>
+   </g>
+   <g id="text_7">
+    <text style="font: 7.5px 'Microsoft YaHei', 'SimHei', 'Noto Sans CJK SC', 'Noto Sans SC', 'Source Han Sans SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: start" x="40.276667" y="263.459596" transform="rotate(-0 40.276667 263.459596)">• 双添加剂修饰 HTL</text>
+   </g>
+   <g id="text_8">
+    <text style="font: 7.5px 'Microsoft YaHei', 'SimHei', 'Noto Sans CJK SC', 'Noto Sans SC', 'Source Han Sans SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: start" x="40.276667" y="278.93293" transform="rotate(-0 40.276667 278.93293)">• 2 nm Al2O3 层</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #555555; font: 700 8.5px 'Microsoft YaHei', 'SimHei', 'Noto Sans CJK SC', 'Noto Sans SC', 'Source Han Sans SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: middle" x="129.6" y="349.014154" transform="rotate(-0 129.6 349.014154)">结果</text>
+   </g>
+   <g id="text_10">
+    <text style="font: 700 9.5px 'Microsoft YaHei', 'SimHei', 'Noto Sans CJK SC', 'Noto Sans SC', 'Source Han Sans SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: middle" x="129.6" y="395.182044" transform="rotate(-0 129.6 395.182044)">效率与寿命</text>
+   </g>
+   <g id="text_11">
+    <text style="font: 7.5px 'Microsoft YaHei', 'SimHei', 'Noto Sans CJK SC', 'Noto Sans SC', 'Source Han Sans SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: start" x="40.276667" y="405.884596" transform="rotate(-0 40.276667 405.884596)">• PCE 24.1%</text>
+   </g>
+   <g id="text_12">
+    <text style="font: 7.5px 'Microsoft YaHei', 'SimHei', 'Noto Sans CJK SC', 'Noto Sans SC', 'Source Han Sans SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: start" x="40.276667" y="421.35793" transform="rotate(-0 40.276667 421.35793)">• 1000 h 保持 92%</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #555555; font: 700 8.5px 'Microsoft YaHei', 'SimHei', 'Noto Sans CJK SC', 'Noto Sans SC', 'Source Han Sans SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: middle" x="129.6" y="491.439154" transform="rotate(-0 129.6 491.439154)">结论</text>
+   </g>
+   <g id="text_14">
+    <text style="font: 700 9.5px 'Microsoft YaHei', 'SimHei', 'Noto Sans CJK SC', 'Noto Sans SC', 'Source Han Sans SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: middle" x="129.6" y="537.607044" transform="rotate(-0 129.6 537.607044)">结论</text>
+   </g>
+   <g id="text_15">
+    <text style="font: 7.5px 'Microsoft YaHei', 'SimHei', 'Noto Sans CJK SC', 'Noto Sans SC', 'Source Han Sans SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: start" x="40.276667" y="548.309596" transform="rotate(-0 40.276667 548.309596)">• T80 提升约 4 倍</text>
+   </g>
+   <g id="text_16">
+    <text style="font: 7.5px 'Microsoft YaHei', 'SimHei', 'Noto Sans CJK SC', 'Noto Sans SC', 'Source Han Sans SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: start" x="40.276667" y="563.78293" transform="rotate(-0 40.276667 563.78293)">• 需户外验证</text>
+   </g>
+   <g id="text_17">
+    <text style="font: 700 12px 'Microsoft YaHei', 'SimHei', 'Noto Sans CJK SC', 'Noto Sans SC', 'Source Han Sans SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: middle" x="129.6" y="26.444688" transform="rotate(-0 129.6 26.444688)">钙钛矿电池湿热稳定性提升</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="clip0">
+   <rect x="3" y="7.666667" width="253.2" height="647.066667"/>
+  </clipPath>
+ </defs>
+</svg>

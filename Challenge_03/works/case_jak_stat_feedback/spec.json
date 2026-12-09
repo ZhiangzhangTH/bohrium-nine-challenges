@@ -1,0 +1,79 @@
+{
+  "case_id": "case_jak_stat_feedback",
+  "title": "IFN-γ/JAK-STAT 通路与 SOCS1 负反馈环（人源 HSA）",
+  "entities": [
+    {
+      "id": "TF_STAT1",
+      "label": "HSA:STAT1 转录因子（蛋白）",
+      "kind": "protein",
+      "source": "UniProt P42224 (STAT1)"
+    },
+    {
+      "id": "REC_IFNGR1",
+      "label": "HSA:IFNGR1 受体（蛋白）",
+      "kind": "protein",
+      "source": "UniProt P15260 (IFNGR1)"
+    },
+    {
+      "id": "GENE_SOCS1",
+      "label": "HSA:SOCS1 靶基因（基因）",
+      "kind": "gene",
+      "source": "UniProt O15524 (SOCS1)"
+    },
+    {
+      "id": "LIG_IFNG",
+      "label": "HSA:IFNG 配体（蛋白）",
+      "kind": "protein",
+      "source": "UniProt P01579 (IFNG)"
+    },
+    {
+      "id": "KIN_JAK1",
+      "label": "HSA:JAK1 激酶（蛋白）",
+      "kind": "protein",
+      "source": "UniProt P23458 (JAK1)"
+    }
+  ],
+  "relationships": [
+    {
+      "from": "LIG_IFNG",
+      "to": "REC_IFNGR1",
+      "type": "binds",
+      "source": "KEGG hsa04630 JAK-STAT signaling pathway"
+    },
+    {
+      "from": "REC_IFNGR1",
+      "to": "KIN_JAK1",
+      "type": "activates",
+      "source": "KEGG hsa04630 JAK-STAT signaling pathway"
+    },
+    {
+      "from": "KIN_JAK1",
+      "to": "TF_STAT1",
+      "type": "phosphorylates",
+      "source": "KEGG hsa04630 JAK-STAT signaling pathway; UniProt P42224 (STAT1)"
+    },
+    {
+      "from": "TF_STAT1",
+      "to": "GENE_SOCS1",
+      "type": "activates",
+      "source": "KEGG hsa04630 JAK-STAT signaling pathway"
+    },
+    {
+      "from": "GENE_SOCS1",
+      "to": "KIN_JAK1",
+      "type": "inhibits",
+      "source": "UniProt O15524 (SOCS1); KEGG hsa04630 JAK-STAT signaling pathway"
+    }
+  ],
+  "legend": {
+    "binds": "结合",
+    "activates": "激活",
+    "phosphorylates": "磷酸化（修饰）",
+    "inhibits": "抑制"
+  },
+  "export": {
+    "width_in": 9.5,
+    "height_in": 5.6,
+    "dpi": 300
+  }
+}

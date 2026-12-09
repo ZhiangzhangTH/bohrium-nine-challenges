@@ -1,0 +1,14 @@
+[slide 1] Z-scheme BiVO4/WO3 photoanode enables bias-free solar water oxidation
+[slide 2] BiVO4 的电荷复合是效率瓶颈
+[slide 2] • BiVO4 电子传输差、表面复合快
+• WO3 带隙 2.7 eV
+[slide 3] 异质结光电流达 3.6 mA/cm2
+[slide 3] • 1.23 V vs RHE 下 3.6 mA/cm2
+• 提升 2.1 倍
+[slide 4] 包覆后光电流进一步提升到 4.8 mA/cm2
+[slide 4] • 包覆样品达到 4.8 mA/cm2
+• 该数字在论文中不存在（故意编造）
+• 本页没有给出可回溯来源
+[slide 5] 机理是无电子介质的 Z-scheme
+[slide 5] • 瞬态吸收证实 WO3→BiVO4 电子转移
+• 机理见 Fig. 9Z

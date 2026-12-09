@@ -1,0 +1,8 @@
+# Local synthetic fixture (authored 2026-12-09 for pipeline validation; not measured data, not an official hidden case).
+# Table S6 | negative_missing_source | data present, source deliberately UNSPECIFIED
+Table S6 | negative_missing_source | APX_mean | 0,100,200 mM
+Table S6 | negative_missing_source | APX_sd | 0,100,200 mM
+NaCl_mM,APX_mean,APX_sd
+0,4.5,0.4
+100,9.8,0.8
+200,13.2,1.1

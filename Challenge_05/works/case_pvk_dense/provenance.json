@@ -1,0 +1,96 @@
+{
+  "case_id": "case_pvk_dense",
+  "title": "钙钛矿电池湿热稳定性：八面板全链路（演示）",
+  "generated_at": "2026-12-09T07:14:51.888317+00:00",
+  "renderer": "render_abstract.py",
+  "spec_sha256": "61a3c151e79c285dfada5eb6b27e324cda25f0e4fac354e77635f513924e963d",
+  "layout": {
+    "cols": 4,
+    "rows": 2,
+    "width_in": 9.0,
+    "height_in": 6.0,
+    "dpi": 300
+  },
+  "panels": [
+    {
+      "id": "B1",
+      "role": "背景",
+      "title": "领域现状",
+      "source": "[S8 背景]",
+      "points_total": 3,
+      "points_rendered": 3,
+      "truncated": false
+    },
+    {
+      "id": "Q1",
+      "role": "问题",
+      "title": "衰减机制",
+      "source": "[S1 问题]",
+      "points_total": 3,
+      "points_rendered": 3,
+      "truncated": false
+    },
+    {
+      "id": "M1",
+      "role": "方法",
+      "title": "双添加剂方案",
+      "source": "[S2 方法]",
+      "points_total": 3,
+      "points_rendered": 3,
+      "truncated": false
+    },
+    {
+      "id": "I1",
+      "role": "界面",
+      "title": "界面证据",
+      "source": "[S3 界面]",
+      "points_total": 3,
+      "points_rendered": 3,
+      "truncated": false
+    },
+    {
+      "id": "R1",
+      "role": "结果",
+      "title": "主要结果",
+      "source": "[S4 结果]",
+      "points_total": 3,
+      "points_rendered": 3,
+      "truncated": false
+    },
+    {
+      "id": "R2",
+      "role": "量化",
+      "title": "量化指标",
+      "source": "[S9 量化]",
+      "points_total": 5,
+      "points_rendered": 4,
+      "truncated": true
+    },
+    {
+      "id": "V1",
+      "role": "验证",
+      "title": "稳健性",
+      "source": "[S5 验证]",
+      "points_total": 3,
+      "points_rendered": 3,
+      "truncated": false
+    },
+    {
+      "id": "C1",
+      "role": "结论",
+      "title": "结论",
+      "source": "[S6 结论]",
+      "points_total": 3,
+      "points_rendered": 3,
+      "truncated": false
+    }
+  ],
+  "truncation": [
+    {
+      "id": "R2",
+      "points_total": 5,
+      "points_rendered": 4
+    }
+  ],
+  "max_points_per_panel": 4
+}

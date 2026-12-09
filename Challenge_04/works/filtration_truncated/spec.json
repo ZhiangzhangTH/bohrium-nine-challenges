@@ -1,0 +1,20 @@
+{
+  "case_id": "filtration_truncated",
+  "title": "减压过滤装置：漏斗—抽滤瓶—真空泵/滤液瓶（负例：PDF 截断）",
+  "source_text": "实验装置：减压过滤装置由布氏漏斗(1)、抽滤瓶(2)、真空泵(3)与滤液瓶(4)组成。布氏漏斗(1)下端接抽滤瓶(2)；抽滤瓶(2)侧口经真空管接真空泵(3)；抽滤瓶(2)底部接滤液瓶(4)。",
+  "n_entities": 4,
+  "n_relationships": 3,
+  "entities": [
+    {"id": "buchner", "kind": "component", "label": "布氏漏斗", "source": "布氏漏斗(1)"},
+    {"id": "flask", "kind": "component", "label": "抽滤瓶", "source": "抽滤瓶(2)"},
+    {"id": "vacuum_pump", "kind": "component", "label": "真空泵", "source": "真空泵(3)"},
+    {"id": "filtrate", "kind": "component", "label": "滤液瓶", "source": "滤液瓶(4)"}
+  ],
+  "relationships": [
+    {"from": "buchner", "to": "flask", "type": "flows_to", "source": "布氏漏斗(1)下端接抽滤瓶(2)"},
+    {"from": "flask", "to": "vacuum_pump", "type": "flows_to", "source": "抽滤瓶(2)侧口经真空管接真空泵(3)"},
+    {"from": "flask", "to": "filtrate", "type": "flows_to", "source": "抽滤瓶(2)底部接滤液瓶(4)"}
+  ],
+  "legend": {"flows_to": "物料/接口流向"},
+  "export": {"width_in": 9.0, "height_in": 4.2, "dpi": 300}
+}

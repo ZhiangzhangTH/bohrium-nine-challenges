@@ -1,0 +1,27 @@
+# works build log
+
+## case_pvk_standard  ok=True
+case_id=case_pvk_standard panels=4 rc={'verify': 0, 'render': 0, 'validate': 0, 'assemble': 0} status=complete
+sizes={'figure.svg': 10620, 'figure.png': 193457, 'figure.pdf': 69197} sha256_16={"figure.svg": "0da26f173899a06d", "figure.png": "c1cf416d1aaef918", "figure.pdf": "240180355fddb023"}
+checks={'verify_rc': True, 'render_rc': True, 'validate_rc': True, 'status': True, 'artifacts': True}
+
+## case_pvk_interface  ok=True
+case_id=case_pvk_interface panels=6 rc={'verify': 0, 'render': 0, 'validate': 0, 'assemble': 0} status=complete
+sizes={'figure.svg': 15951, 'figure.png': 230889, 'figure.pdf': 76660} sha256_16={"figure.svg": "779740c1115bdd10", "figure.png": "ab9db49c70b05e79", "figure.pdf": "2ef68787e45a71cf"}
+checks={'verify_rc': True, 'render_rc': True, 'validate_rc': True, 'status': True, 'artifacts': True}
+
+## case_pvk_column  ok=True
+case_id=case_pvk_column panels=4 rc={'verify': 0, 'render': 0, 'validate': 0, 'assemble': 0} status=complete
+sizes={'figure.svg': 10351, 'figure.png': 124279, 'figure.pdf': 42545} sha256_16={"figure.svg": "54326e2c8cb03821", "figure.png": "62f6834690d69d10", "figure.pdf": "e2f69c66d5c50c48"}
+checks={'verify_rc': True, 'render_rc': True, 'validate_rc': True, 'status': True, 'artifacts': True}
+
+## case_pvk_dense  ok=True
+case_id=case_pvk_dense panels=8 rc={'verify': 0, 'render': 0, 'validate': 0, 'assemble': 0} status=complete
+sizes={'figure.svg': 20604, 'figure.png': 276096, 'figure.pdf': 90102} sha256_16={"figure.svg": "5b7df86424fd767d", "figure.png": "1b15c8f6fb6ff84e", "figure.pdf": "aa0f4e60bffa4a48"}
+checks={'verify_rc': True, 'render_rc': True, 'validate_rc': True, 'status': True, 'artifacts': True}
+
+## case_pvk_negative  ok=True
+case_id=case_pvk_negative panels=4 rc={'verify': 1, 'render': 0, 'validate': 0, 'assemble': 0} status=partial
+sizes={'figure.svg': 9261, 'figure.png': 138410, 'figure.pdf': 54151} sha256_16={"figure.svg": "9ea40a5395d19623", "figure.png": "18f82824ad2e7ff5", "figure.pdf": "f2fba41800b40821"}
+checks={'verify_rc': True, 'render_rc': True, 'validate_rc': True, 'status': True, 'artifacts': True}
+

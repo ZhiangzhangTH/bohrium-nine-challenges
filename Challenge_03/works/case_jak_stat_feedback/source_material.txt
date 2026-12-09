@@ -1,0 +1,25 @@
+案例材料：IFN-γ/JAK-STAT 通路与 SOCS1 负反馈（人源 HSA；V3 新夹具，非官方案例）
+来源核对：UniProt 条目经 rest.uniprot.org 核对（2026-12-09）；KEGG hsa04630 经 rest.kegg.jp 核对（2026-12-09）。
+
+【配体与受体层】
+F1. IFNG 编码干扰素 γ（IFN-γ）前体。[UniProt P01579 (IFNG)]
+F2. IFN-γ 结合其同源受体 IFNGR1/IFNGR2 复合物。[KEGG hsa04630 JAK-STAT signaling pathway]
+F3. IFNGR1 是 IFN-γ 受体 1（α 链）。[UniProt P15260 (IFNGR1)]
+
+【JAK 激活层】
+F4. 细胞因子结合受体后，受体相关 JAK 家族酪氨酸激酶被激活。[KEGG hsa04630 JAK-STAT signaling pathway]
+F5. JAK1 是受体相关的酪氨酸蛋白激酶。[UniProt P23458 (JAK1)]
+
+【STAT 与靶基因层】
+F6. STATs 由 JAK 家族成员磷酸化而活化。[KEGG hsa04630 JAK-STAT signaling pathway; UniProt P42224 (STAT1)]
+F7. 活化的 STAT 二聚化后转位入核并调节靶基因表达。[KEGG hsa04630 JAK-STAT signaling pathway]
+F8. STAT1 是信号转导与转录激活因子 1。[UniProt P42224 (STAT1)]
+F9. SOCS1 是 STAT 诱导的 STAT 抑制因子（SSI-1），即 JAK 结合蛋白（JAB）。[UniProt O15524 (SOCS1)]
+F10. STAT1 激活 SOCS1 转录。[KEGG hsa04630 JAK-STAT signaling pathway]
+
+【负反馈层】
+F11. SOCS1 结合 JAK1 并抑制其激酶活性，从而减弱 STAT1 磷酸化。[UniProt O15524 (SOCS1); KEGG hsa04630 JAK-STAT signaling pathway]
+
+【边界说明】
+本夹具只画 IFN-γ→IFNGR1→JAK1→STAT1→SOCS1⊣JAK1 的主干与负反馈环（5 个实体、5 条边）。
+JAK2、IFNGR2、STAT1 二聚化、核转位、PI3K/MAPK 侧支与 SOCS3 均未画入，不应据图推断。

@@ -1,0 +1,22 @@
+[Page 1] Z-scheme BiVO4/WO3 photoanode enables bias-free solar water oxidation
+[Page 1] Abstract: solar water splitting needs efficient photogenerated charge separation.
+[Page 1] Direct Z-scheme heterojunctions can suppress bulk charge recombination.
+[Page 1] We report a BiVO4/WO3 photoanode with a 2.1-fold photocurrent gain.
+[Page 2] Introduction: the charge-separation bottleneck
+[Page 2] Fig. 1A shows that BiVO4 suffers from poor electron transport and surface recombination.
+[Page 2] WO3 has a suitable conduction band but a wide bandgap of 2.7 eV.
+[Page 2] Whether a Z-scheme forms without an electron mediator remains unclear.
+[Page 3] Methods: synthesis and photoelectrochemical testing
+[Page 3] WO3 nanorods were grown by hydrothermal synthesis at 180 C for 6 h.
+[Page 3] BiVO4 was deposited by spin coating and annealed at 450 C for 2 h.
+[Page 3] Photocurrent was measured in 0.5 M Na2SO4 under AM 1.5G at 100 mW/cm2.
+[Page 3] Fig. 2B shows the cross-sectional morphology of the heterojunction.
+[Page 4] Results: photoelectrochemical performance
+[Page 4] Fig. 3A: the heterojunction reached 3.6 mA/cm2 at 1.23 V versus RHE.
+[Page 4] This is 2.1-fold the photocurrent of bare BiVO4 (1.7 mA/cm2).
+[Page 4] Table 1 lists photocurrent, onset potential and charge separation yield.
+[Page 5] Mechanism, stability and limitations
+[Page 5] Transient absorption confirms electron transfer from WO3 to BiVO4.
+[Page 5] Fig. 4C shows the proposed direct Z-scheme charge-transfer pathway.
+[Page 5] Table 2 reports 92% current retention after 10 h and 78% O2 faradaic efficiency.
+[Page 5] Limitations: only one film batch was tested and O2 detection was indirect.

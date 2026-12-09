@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="504pt" height="324pt" viewBox="0 0 504 324" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-09T15:23:45.333808</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.8.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 324 
+L 504 324 
+L 504 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 117.641481 162 
+L 228.124444 162 
+" clip-path="url(#p8f29d6766a)" style="fill: none; stroke: #c62828; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 275.875556 162 
+L 386.358519 162 
+" clip-path="url(#p8f29d6766a)" style="fill: none; stroke: #37474f; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 228.124444 155.68 
+L 228.124444 168.32 
+" clip-path="url(#p8f29d6766a)" style="fill: none; stroke: #c62828; stroke-width: 2.6; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 386.358519 162 
+L 379.336296 158.137778 
+L 379.336296 165.862222 
+L 386.358519 162 
+" clip-path="url(#p8f29d6766a)" style="fill: none; stroke: #37474f; stroke-width: 1.4; stroke-linecap: square"/>
+   </g>
+   <g id="patch_2">
+    <path d="M 56.548148 178.151111 
+L 130.983704 178.151111 
+Q 133.792593 178.151111 133.792593 175.342222 
+L 133.792593 148.657778 
+Q 133.792593 145.848889 130.983704 145.848889 
+L 56.548148 145.848889 
+Q 53.739259 145.848889 53.739259 148.657778 
+L 53.739259 175.342222 
+Q 53.739259 178.151111 56.548148 178.151111 
+z
+" clip-path="url(#p8f29d6766a)" style="fill: #e0f7fa; stroke: #006064; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 222.506667 178.151111 
+L 281.493333 178.151111 
+Q 284.302222 178.151111 284.302222 175.342222 
+L 284.302222 148.657778 
+Q 284.302222 145.848889 281.493333 145.848889 
+L 222.506667 145.848889 
+Q 219.697778 145.848889 219.697778 148.657778 
+L 219.697778 175.342222 
+Q 219.697778 178.151111 222.506667 178.151111 
+z
+" clip-path="url(#p8f29d6766a)" style="fill: #e8f5e9; stroke: #2e7d32; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 376.878519 178.151111 
+L 443.58963 178.151111 
+Q 446.398519 178.151111 446.398519 175.342222 
+L 446.398519 148.657778 
+Q 446.398519 145.848889 443.58963 145.848889 
+L 376.878519 145.848889 
+Q 374.06963 145.848889 374.06963 148.657778 
+L 374.06963 175.342222 
+Q 374.06963 178.151111 376.878519 178.151111 
+z
+" clip-path="url(#p8f29d6766a)" style="fill: #e0f7fa; stroke: #006064; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #111111; font: 9px 'Microsoft YaHei', 'SimHei', 'Noto Sans CJK SC', 'Noto Sans SC', 'Source Han Sans SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: middle" x="93.765926" y="164.478516" transform="rotate(-0 93.765926 164.478516)">化合物 X</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #111111; font: 9px 'Microsoft YaHei', 'SimHei', 'Noto Sans CJK SC', 'Noto Sans SC', 'Source Han Sans SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: middle" x="252" y="164.478516" transform="rotate(-0 252 164.478516)">酶 Y</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #111111; font: 9px 'Microsoft YaHei', 'SimHei', 'Noto Sans CJK SC', 'Noto Sans SC', 'Source Han Sans SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: middle" x="410.234074" y="164.478516" transform="rotate(-0 410.234074 164.478516)">底物 Z</text>
+   </g>
+   <g id="text_4">
+    <text style="font: 700 11px 'Microsoft YaHei', 'SimHei', 'Noto Sans CJK SC', 'Noto Sans SC', 'Source Han Sans SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: middle" x="252" y="19.669297" transform="rotate(-0 252 19.669297)">负例：实体来源缺失</text>
+   </g>
+   <g id="line2d_5">
+    <path d="M 157.434074 311.573333 
+L 182.714074 311.573333 
+" clip-path="url(#p8f29d6766a)" style="fill: none; stroke: #c62828; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 182.714074 311.573333 
+" clip-path="url(#p8f29d6766a)" style="fill: none; stroke: #c62828; stroke-width: 1.5; stroke-linecap: square"/>
+    <defs>
+     <path id="m0b1430c57e" d="M 7 0 
+L -7 -0 
+" style="stroke: #c62828"/>
+    </defs>
+    <g clip-path="url(#p8f29d6766a)">
+     <use xlink:href="#m0b1430c57e" x="182.714074" y="311.573333" style="fill: #c62828; stroke: #c62828"/>
+    </g>
+   </g>
+   <g id="text_5">
+    <text style="font: 8px 'Microsoft YaHei', 'SimHei', 'Noto Sans CJK SC', 'Noto Sans SC', 'Source Han Sans SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: start" x="188.331852" y="313.776458" transform="rotate(-0 188.331852 313.776458)">抑制</text>
+   </g>
+   <g id="line2d_7">
+    <path d="M 321.285926 311.573333 
+L 346.565926 311.573333 
+" clip-path="url(#p8f29d6766a)" style="fill: none; stroke: #37474f; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 346.565926 311.573333 
+" clip-path="url(#p8f29d6766a)" style="fill: none; stroke: #37474f; stroke-width: 1.5; stroke-linecap: square"/>
+    <defs>
+     <path id="m02af4de3f7" d="M 3 0 
+L -3 -3 
+L -3 3 
+z
+" style="stroke: #37474f; stroke-linejoin: miter"/>
+    </defs>
+    <g clip-path="url(#p8f29d6766a)">
+     <use xlink:href="#m02af4de3f7" x="346.565926" y="311.573333" style="fill: #37474f; stroke: #37474f; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="text_6">
+    <text style="font: 8px 'Microsoft YaHei', 'SimHei', 'Noto Sans CJK SC', 'Noto Sans SC', 'Source Han Sans SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: start" x="352.183704" y="313.776458" transform="rotate(-0 352.183704 313.776458)">催化转化</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p8f29d6766a">
+   <rect x="6.222222" y="4" width="491.555556" height="316"/>
+  </clipPath>
+ </defs>
+</svg>

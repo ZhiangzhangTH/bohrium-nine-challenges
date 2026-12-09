@@ -1,0 +1,60 @@
+{
+  "paper_title": "Surface reconstruction governs capacity fade in Ni-rich NCM811 cathodes",
+  "note": "synthetic demo paper (invented values) written for the V3 pipeline; page numbers are physical PDF pages",
+  "pages": [
+    {
+      "page": 1,
+      "title": "Surface reconstruction governs capacity fade in Ni-rich NCM811 cathodes",
+      "lines": [
+        "Abstract: Ni-rich layered oxides promise high energy density for Li-ion cells.",
+        "Capacity fade above 4.3 V remains a critical barrier.",
+        "We link surface reconstruction to impedance growth in NCM811."
+      ]
+    },
+    {
+      "page": 2,
+      "title": "Introduction: why high-voltage cycling degrades NCM811",
+      "lines": [
+        "Fig. 1B sketches the oxygen-loss pathway at the particle surface.",
+        "Lattice oxygen loss drives layered-to-spinel reconstruction.",
+        "NCM811 delivers 200 mAh/g but degrades rapidly above 4.3 V."
+      ]
+    },
+    {
+      "page": 3,
+      "title": "Methods: cell build and surface probes",
+      "lines": [
+        "Pouch cells were cycled between 3.0 and 4.5 V at C/3 and 25 C.",
+        "Surface chemistry was probed by XPS and STEM-EELS.",
+        "Fig. 2A shows the cycling protocol and cell configuration."
+      ]
+    },
+    {
+      "page": 4,
+      "title": "Results: capacity retention",
+      "lines": [
+        "Fig. 3C compares retention at 4.3 V and 4.5 V cutoffs.",
+        "Cells retained 71% of initial capacity after 500 cycles at 4.5 V.",
+        "Average coulombic efficiency was 99.82% over 500 cycles."
+      ]
+    },
+    {
+      "page": 5,
+      "title": "Results: impedance and surface reconstruction",
+      "lines": [
+        "Charge-transfer resistance rose from 38 to 146 ohm after 500 cycles.",
+        "A 4 nm NiO-like rock-salt layer formed on the primary particles.",
+        "Table 2 lists impedance components before and after cycling."
+      ]
+    },
+    {
+      "page": 6,
+      "title": "Conclusion, mitigation and limitations",
+      "lines": [
+        "Fig. 5D summarizes the proposed degradation mechanism.",
+        "A 2 nm ALD Al2O3 coating improved retention to 84%.",
+        "Limitations: one cathode batch and no full-cell thermal data."
+      ]
+    }
+  ]
+}

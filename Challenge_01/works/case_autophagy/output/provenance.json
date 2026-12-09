@@ -1,0 +1,82 @@
+{
+  "case_id": "case_autophagy_v3",
+  "title": "营养应激下的自噬起始通路",
+  "generated_at": "2026-12-09T07:23:36.063116+00:00",
+  "spec_sha256": "489d980fab5b6fb816a61694c7d9e60b10826a23a274975289e4f613e9cefd0a",
+  "entities": [
+    {
+      "id": "ampk",
+      "label": "AMPK",
+      "source": "能量应激时，AMPK 磷酸化 ULK1 并激活 ULK1 复合物"
+    },
+    {
+      "id": "mtorc1",
+      "label": "mTORC1",
+      "source": "营养充足时，mTORC1 磷酸化 ULK1 并抑制 ULK1 复合物活性"
+    },
+    {
+      "id": "ulk1",
+      "label": "ULK1 复合物",
+      "source": "能量应激时，AMPK 磷酸化 ULK1 并激活 ULK1 复合物"
+    },
+    {
+      "id": "vps34",
+      "label": "VPS34 复合物",
+      "source": "活化的 ULK1 复合物磷酸化 VPS34 复合物并激活其 PI3K 活性"
+    },
+    {
+      "id": "pi3p",
+      "label": "PI3P",
+      "source": "VPS34 复合物催化生成 PI3P"
+    },
+    {
+      "id": "wipi2",
+      "label": "WIPI2",
+      "source": "PI3P 结合 WIPI2"
+    },
+    {
+      "id": "lc3",
+      "label": "LC3-II",
+      "source": "WIPI2 招募 ATG16L1 并促进 LC3 脂化为 LC3-II"
+    }
+  ],
+  "relationships": [
+    {
+      "from": "ampk",
+      "to": "ulk1",
+      "type": "phosphorylates",
+      "source": "能量应激时，AMPK 磷酸化 ULK1 并激活 ULK1 复合物"
+    },
+    {
+      "from": "mtorc1",
+      "to": "ulk1",
+      "type": "inhibits",
+      "source": "营养充足时，mTORC1 磷酸化 ULK1 并抑制 ULK1 复合物活性"
+    },
+    {
+      "from": "ulk1",
+      "to": "vps34",
+      "type": "activates",
+      "source": "活化的 ULK1 复合物磷酸化 VPS34 复合物并激活其 PI3K 活性"
+    },
+    {
+      "from": "vps34",
+      "to": "pi3p",
+      "type": "produces",
+      "source": "VPS34 复合物催化生成 PI3P"
+    },
+    {
+      "from": "pi3p",
+      "to": "wipi2",
+      "type": "binds",
+      "source": "PI3P 结合 WIPI2"
+    },
+    {
+      "from": "wipi2",
+      "to": "lc3",
+      "type": "activates",
+      "source": "WIPI2 招募 ATG16L1 并促进 LC3 脂化为 LC3-II"
+    }
+  ],
+  "renderer": "render_schematic.py"
+}

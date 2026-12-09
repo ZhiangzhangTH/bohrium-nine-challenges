@@ -1,0 +1,26 @@
+{
+  "case_id": "v3_line_growth_curve",
+  "title": "不同菌株的生长曲线",
+  "generated_at": "2026-12-09T07:19:59.247744+00:00",
+  "spec_sha256": "c333c0640579e9f1ff62b3c81c42b80cae2cb466a30e655fa4a16ab6e7b37b42",
+  "entities": [
+    {
+      "id": "series_WT",
+      "label": "WT",
+      "source": "Table S4 | growth_curve | WT_OD600 | 0,2,4,6,8,10,12 h"
+    },
+    {
+      "id": "series_delta_sodA",
+      "label": "delta-sodA",
+      "source": "Table S4 | growth_curve | delta-sodA_OD600 | 0,2,4,6,8,10,12 h"
+    },
+    {
+      "id": "series_delta_catA",
+      "label": "delta-catA",
+      "source": "Table S4 | growth_curve | delta-catA_OD600 | 0,2,4,6,8,10,12 h"
+    }
+  ],
+  "relationships": [],
+  "renderer": "render_chart.py",
+  "chart_type": "line"
+}

@@ -1,0 +1,215 @@
+# V3 works run: case_er_stress
+# spec_sha256=b5668b5e7393953a0467f078e944bdaf9bf79d416a9c7164e020498b80286f73
+# python=3.11.9
+==============================================================================
+[case_er_stress] $ python.exe verify_sources.py C:\Users\86198\.bohrium\desktop\prod\sessions\41eaea3f-c726-45f2-971e-cd604f2d5922\bohrium\Bohrium_Final_Submission\Challenge_01\works\case_er_stress\input\spec.json C:\Users\86198\.bohrium\desktop\prod\sessions\41eaea3f-c726-45f2-971e-cd604f2d5922\bohrium\Bohrium_Final_Submission\Challenge_01\works\case_er_stress\input\material.txt C:\Users\86198\.bohrium\desktop\prod\sessions\41eaea3f-c726-45f2-971e-cd604f2d5922\bohrium\Bohrium_Final_Submission\Challenge_01\works\case_er_stress\output
+exit=0
+--- stdout ---
+{
+  "case_id": "case_er_stress_v3",
+  "n_checked": 18,
+  "n_problems": 0,
+  "all_anchored": true,
+  "problems": [],
+  "n_numbers": 0,
+  "numbers_all_anchored": true,
+  "numbers_unanchored": [],
+  "strict_numbers": false,
+  "note": "mechanical anchoring check only; not scientific certification. all_anchored covers source strings; numbers_all_anchored covers numeric tokens in panel points."
+}
+==============================================================================
+[case_er_stress] $ python.exe render_schematic.py C:\Users\86198\.bohrium\desktop\prod\sessions\41eaea3f-c726-45f2-971e-cd604f2d5922\bohrium\Bohrium_Final_Submission\Challenge_01\works\case_er_stress\input\spec.json C:\Users\86198\.bohrium\desktop\prod\sessions\41eaea3f-c726-45f2-971e-cd604f2d5922\bohrium\Bohrium_Final_Submission\Challenge_01\works\case_er_stress\output
+exit=0
+--- stdout ---
+{
+  "svg": "C:\\Users\\86198\\.bohrium\\desktop\\prod\\sessions\\41eaea3f-c726-45f2-971e-cd604f2d5922\\bohrium\\Bohrium_Final_Submission\\Challenge_01\\works\\case_er_stress\\output\\figure.svg",
+  "png": "C:\\Users\\86198\\.bohrium\\desktop\\prod\\sessions\\41eaea3f-c726-45f2-971e-cd604f2d5922\\bohrium\\Bohrium_Final_Submission\\Challenge_01\\works\\case_er_stress\\output\\figure.png",
+  "pdf": "C:\\Users\\86198\\.bohrium\\desktop\\prod\\sessions\\41eaea3f-c726-45f2-971e-cd604f2d5922\\bohrium\\Bohrium_Final_Submission\\Challenge_01\\works\\case_er_stress\\output\\figure.pdf",
+  "n_entities": 9,
+  "n_relationships": 9
+}
+==============================================================================
+[case_er_stress] $ python.exe validate_outputs.py C:\Users\86198\.bohrium\desktop\prod\sessions\41eaea3f-c726-45f2-971e-cd604f2d5922\bohrium\Bohrium_Final_Submission\Challenge_01\works\case_er_stress\input\spec.json C:\Users\86198\.bohrium\desktop\prod\sessions\41eaea3f-c726-45f2-971e-cd604f2d5922\bohrium\Bohrium_Final_Submission\Challenge_01\works\case_er_stress\output --kind figure --preflight C:\Users\86198\.bohrium\desktop\prod\sessions\41eaea3f-c726-45f2-971e-cd604f2d5922\bohrium\Bohrium_Final_Submission\Challenge_01\works\case_er_stress\output\preflight.json
+exit=0
+--- stdout ---
+{
+  "case_id": "case_er_stress_v3",
+  "kind": "figure",
+  "all_pass": true,
+  "checks": [
+    {
+      "name": "figure.svg exists",
+      "pass": true,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "figure.png exists",
+      "pass": true,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "figure.pdf exists",
+      "pass": true,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "provenance.json exists",
+      "pass": true,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "SVG has editable <text> for every label",
+      "pass": true,
+      "required": ">= 12",
+      "measured": 12
+    },
+    {
+      "name": "PNG DPI >= requested",
+      "pass": true,
+      "required": 300,
+      "measured": 300
+    },
+    {
+      "name": "PNG structurally complete (IEND)",
+      "pass": true,
+      "required": true,
+      "measured": "complete"
+    },
+    {
+      "name": "PDF structurally complete (%%EOF)",
+      "pass": true,
+      "required": true,
+      "measured": "complete"
+    },
+    {
+      "name": "provenance covers all entities & relationships",
+      "pass": true,
+      "required": "9/9",
+      "measured": "9/9"
+    },
+    {
+      "name": "no UNSPECIFIED entity source",
+      "pass": true,
+      "required": 0,
+      "measured": 0
+    }
+  ]
+}
+==============================================================================
+[case_er_stress] $ python.exe assemble_result.py C:\Users\86198\.bohrium\desktop\prod\sessions\41eaea3f-c726-45f2-971e-cd604f2d5922\bohrium\Bohrium_Final_Submission\Challenge_01\works\case_er_stress\input\spec.json C:\Users\86198\.bohrium\desktop\prod\sessions\41eaea3f-c726-45f2-971e-cd604f2d5922\bohrium\Bohrium_Final_Submission\Challenge_01\works\case_er_stress\output
+exit=0
+--- stdout ---
+{
+  "case_id": "case_er_stress_v3",
+  "status": "complete",
+  "all_pass": true,
+  "all_anchored": true,
+  "files": {
+    "figure.svg": "figure.svg",
+    "figure.png": "figure.png",
+    "figure.pdf": "figure.pdf",
+    "provenance.json": "provenance.json",
+    "preflight.json": "preflight.json",
+    "source_check.json": "source_check.json"
+  },
+  "counts": {
+    "n_entities": 9,
+    "n_relationships": 9
+  },
+  "roles": [],
+  "layout": {},
+  "truncated_panels": [],
+  "verification": [
+    {
+      "name": "figure.svg exists",
+      "pass": true,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "figure.png exists",
+      "pass": true,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "figure.pdf exists",
+      "pass": true,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "provenance.json exists",
+      "pass": true,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "SVG has editable <text> for every label",
+      "pass": true,
+      "required": ">= 12",
+      "measured": 12
+    },
+    {
+      "name": "PNG DPI >= requested",
+      "pass": true,
+      "required": 300,
+      "measured": 300
+    },
+    {
+      "name": "PNG structurally complete (IEND)",
+      "pass": true,
+      "required": true,
+      "measured": "complete"
+    },
+    {
+      "name": "PDF structurally complete (%%EOF)",
+      "pass": true,
+      "required": true,
+      "measured": "complete"
+    },
+    {
+      "name": "provenance covers all entities & relationships",
+      "pass": true,
+      "required": "9/9",
+      "measured": "9/9"
+    },
+    {
+      "name": "no UNSPECIFIED entity source",
+      "pass": true,
+      "required": 0,
+      "measured": 0
+    }
+  ],
+  "source_anchoring": {
+    "case_id": "case_er_stress_v3",
+    "n_checked": 18,
+    "n_problems": 0,
+    "all_anchored": true,
+    "problems": [],
+    "n_numbers": 0,
+    "numbers_all_anchored": true,
+    "numbers_unanchored": [],
+    "strict_numbers": false,
+    "note": "mechanical anchoring check only; not scientific certification. all_anchored covers source strings; numbers_all_anchored covers numeric tokens in panel points."
+  },
+  "output_contract": {
+    "kind": "figure",
+    "files": [
+      "figure.svg",
+      "figure.png",
+      "figure.pdf",
+      "provenance.json",
+      "preflight.json",
+      "source_check.json",
+      "result.json"
+    ],
+    "editable_svg": true
+  }
+}
+
+SUMMARY {"case_id": "case_er_stress_v3", "spec_sha256": "b5668b5e7393953a0467f078e944bdaf9bf79d416a9c7164e020498b80286f73", "exits": {"verify_sources": 0, "render_schematic": 0, "validate_outputs": 0, "assemble_result": 0}, "status": "complete", "all_pass": true, "all_anchored": true, "pass": true}

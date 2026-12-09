@@ -1,0 +1,195 @@
+{
+  "case_id": "v3_heatmap_root_transcriptome",
+  "chart_type": "heatmap",
+  "title": "小麦根系转录组时间序列 (log2FC)",
+  "xlabel": "胁迫时间",
+  "ylabel": "基因",
+  "data": {
+    "matrix": [
+      [
+        0.0,
+        1.8,
+        3.1,
+        2.4,
+        0.9
+      ],
+      [
+        0.0,
+        2.3,
+        3.8,
+        3.0,
+        1.2
+      ],
+      [
+        0.0,
+        1.5,
+        2.7,
+        2.1,
+        0.6
+      ],
+      [
+        0.0,
+        -0.8,
+        -1.6,
+        -2.2,
+        -1.1
+      ],
+      [
+        0.0,
+        1.1,
+        2.0,
+        2.9,
+        1.7
+      ],
+      [
+        0.0,
+        0.7,
+        1.4,
+        2.3,
+        1.9
+      ]
+    ],
+    "row_labels": [
+      "TaNAC29",
+      "TaWRKY33",
+      "TaDREB2",
+      "TaHKT1;5",
+      "TaSOS1",
+      "TaNHX1"
+    ],
+    "col_labels": [
+      "0 h",
+      "6 h",
+      "12 h",
+      "24 h",
+      "48 h"
+    ],
+    "source": "Table S2 | root_transcriptome | all rows and columns"
+  },
+  "entities": [
+    {
+      "id": "row_TaNAC29",
+      "label": "TaNAC29",
+      "kind": "row",
+      "source": "Table S2 | root_transcriptome | TaNAC29 | 0h,6h,12h,24h,48h"
+    },
+    {
+      "id": "row_TaWRKY33",
+      "label": "TaWRKY33",
+      "kind": "row",
+      "source": "Table S2 | root_transcriptome | TaWRKY33 | 0h,6h,12h,24h,48h"
+    },
+    {
+      "id": "row_TaDREB2",
+      "label": "TaDREB2",
+      "kind": "row",
+      "source": "Table S2 | root_transcriptome | TaDREB2 | 0h,6h,12h,24h,48h"
+    },
+    {
+      "id": "row_TaHKT1_5",
+      "label": "TaHKT1;5",
+      "kind": "row",
+      "source": "Table S2 | root_transcriptome | TaHKT1;5 | 0h,6h,12h,24h,48h"
+    },
+    {
+      "id": "row_TaSOS1",
+      "label": "TaSOS1",
+      "kind": "row",
+      "source": "Table S2 | root_transcriptome | TaSOS1 | 0h,6h,12h,24h,48h"
+    },
+    {
+      "id": "row_TaNHX1",
+      "label": "TaNHX1",
+      "kind": "row",
+      "source": "Table S2 | root_transcriptome | TaNHX1 | 0h,6h,12h,24h,48h"
+    }
+  ],
+  "relationships": [],
+  "data_mapping": [
+    {
+      "glyph": "cell_color",
+      "row": "TaNAC29",
+      "field": "log2FC",
+      "columns": [
+        "0 h",
+        "6 h",
+        "12 h",
+        "24 h",
+        "48 h"
+      ],
+      "source": "Table S2 | root_transcriptome | TaNAC29 | 0h,6h,12h,24h,48h"
+    },
+    {
+      "glyph": "cell_color",
+      "row": "TaWRKY33",
+      "field": "log2FC",
+      "columns": [
+        "0 h",
+        "6 h",
+        "12 h",
+        "24 h",
+        "48 h"
+      ],
+      "source": "Table S2 | root_transcriptome | TaWRKY33 | 0h,6h,12h,24h,48h"
+    },
+    {
+      "glyph": "cell_color",
+      "row": "TaDREB2",
+      "field": "log2FC",
+      "columns": [
+        "0 h",
+        "6 h",
+        "12 h",
+        "24 h",
+        "48 h"
+      ],
+      "source": "Table S2 | root_transcriptome | TaDREB2 | 0h,6h,12h,24h,48h"
+    },
+    {
+      "glyph": "cell_color",
+      "row": "TaHKT1;5",
+      "field": "log2FC",
+      "columns": [
+        "0 h",
+        "6 h",
+        "12 h",
+        "24 h",
+        "48 h"
+      ],
+      "source": "Table S2 | root_transcriptome | TaHKT1;5 | 0h,6h,12h,24h,48h"
+    },
+    {
+      "glyph": "cell_color",
+      "row": "TaSOS1",
+      "field": "log2FC",
+      "columns": [
+        "0 h",
+        "6 h",
+        "12 h",
+        "24 h",
+        "48 h"
+      ],
+      "source": "Table S2 | root_transcriptome | TaSOS1 | 0h,6h,12h,24h,48h"
+    },
+    {
+      "glyph": "cell_color",
+      "row": "TaNHX1",
+      "field": "log2FC",
+      "columns": [
+        "0 h",
+        "6 h",
+        "12 h",
+        "24 h",
+        "48 h"
+      ],
+      "source": "Table S2 | root_transcriptome | TaNHX1 | 0h,6h,12h,24h,48h"
+    }
+  ],
+  "export": {
+    "width_in": 6.0,
+    "height_in": 4.6,
+    "dpi": 300
+  },
+  "n_entities": 6,
+  "n_relationships": 0
+}

@@ -1,0 +1,23 @@
+{
+    "renderer":  "Microsoft PowerPoint COM (16.0)",
+    "renderer_available":  true,
+    "pptx":  "presentation.pptx",
+    "pdf":  "presentation.pdf",
+    "previews":  [
+                     "preview/slide-01.png",
+                     "preview/slide-02.png",
+                     "preview/slide-03.png",
+                     "preview/slide-04.png",
+                     "preview/slide-05.png",
+                     "preview/slide-06.png",
+                     "preview/slide-07.png",
+                     "preview/slide-08.png"
+                 ],
+    "n_slides":  8,
+    "preview_width_px":  1600,
+    "preview_height_px":  900,
+    "rendered_at":  "2026-12-09T07:40:11.8277492Z",
+    "errors":  [
+
+               ]
+}

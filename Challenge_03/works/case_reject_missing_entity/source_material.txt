@@ -1,0 +1,12 @@
+案例材料：负例夹具——关系引用缺失实体（V3 新夹具，非官方案例）
+来源核对：UniProt 条目经 rest.uniprot.org 核对（2026-12-09）；Reactome R-HSA-9755511 经 reactome.org ContentService 核对（2026-12-09）。
+
+F1. NFE2L2 是核因子 erythroid 2 相关因子 2（NRF2）。[UniProt Q16236 (NFE2L2)]
+F2. HMOX1 编码血红素加氧酶 1。[UniProt P09601 (HMOX1)]
+F3. KEAP1 复合物介导 NFE2L2 泛素化。[Reactome R-HSA-9755511 KEAP1-NFE2L2 pathway]
+F4. 核内 NFE2L2 激活 HMOX1 转录。[Reactome R-HSA-9755511 KEAP1-NFE2L2 pathway]
+
+【本夹具的故意缺陷】
+- relationships[0].from = "PROT_CUL3"，但 entities 中没有 id=PROT_CUL3 的实体。
+- 期望行为：语义自检报「关系引用缺失实体」，render_schematic.py 退出码 2，不生成 figure.svg/png/pdf；
+  validate_outputs.py 因缺少产物 all_pass=false；assemble_result.py 组装 status=partial。

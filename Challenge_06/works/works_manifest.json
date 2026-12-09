@@ -1,0 +1,552 @@
+{
+  "suite": "challenge-06 v3 works",
+  "generated_at": "2026-12-09T07:45:20.889313+00:00",
+  "note": "all papers are synthetic PDFs built with PyMuPDF for pipeline testing; they are not real publications and not official cases",
+  "n_cases": 4,
+  "n_pass": 4,
+  "all_pass": true,
+  "renderer": {
+    "renderer_available": false,
+    "reason": "no office-renderer / soffice locally"
+  },
+  "cases": [
+    {
+      "case": "case_photocat",
+      "case_id": "ch06_case_photocat_v3",
+      "pass": true,
+      "exits": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected_exits": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "complete",
+      "expected_status": "complete",
+      "n_content_slides": 5,
+      "n_deck_slides": 6,
+      "extract": {
+        "n_pages": 5,
+        "n_material_lines": 22
+      },
+      "source_check": {
+        "n_checked": 5,
+        "n_problems": 0,
+        "all_anchored": true
+      },
+      "source_problems": [],
+      "preflight_all_pass": true,
+      "preflight_failing": [],
+      "locator": [
+        {
+          "slide": 2,
+          "declared_page": 2,
+          "page_range_ok": true,
+          "line_found_on_pages": [
+            2
+          ],
+          "page_matches_line": true,
+          "has_fig_or_table": true
+        },
+        {
+          "slide": 3,
+          "declared_page": 3,
+          "page_range_ok": true,
+          "line_found_on_pages": [
+            3
+          ],
+          "page_matches_line": true,
+          "has_fig_or_table": true
+        },
+        {
+          "slide": 4,
+          "declared_page": 4,
+          "page_range_ok": true,
+          "line_found_on_pages": [
+            4
+          ],
+          "page_matches_line": true,
+          "has_fig_or_table": true
+        },
+        {
+          "slide": 5,
+          "declared_page": 5,
+          "page_range_ok": true,
+          "line_found_on_pages": [
+            5
+          ],
+          "page_matches_line": true,
+          "has_fig_or_table": true
+        },
+        {
+          "slide": 6,
+          "declared_page": 5,
+          "page_range_ok": true,
+          "line_found_on_pages": [
+            5
+          ],
+          "page_matches_line": true,
+          "has_fig_or_table": true
+        }
+      ],
+      "locator_bad_pages": [],
+      "locator_no_fig": [],
+      "render_note": {
+        "renderer_available": false,
+        "renderer_tool": null,
+        "reason": "no office-renderer / pdf-render-tool / soffice in this local environment; preview was NOT generated",
+        "preview_source": "none; only validate_outputs --kind pptx structural preflight",
+        "template_adapted": false,
+        "checked_at": "2026-12-09T07:44:54.183261+00:00"
+      },
+      "files": {
+        "presentation.pptx": {
+          "exists": true,
+          "bytes": 43592,
+          "sha256": "ffca379b4420a47da20bb99820315117b87a31ba2ccc4da430dcace5d99f93c0"
+        },
+        "evidence.json": {
+          "exists": true,
+          "bytes": 1643,
+          "sha256": "84f04c9a782d92ef17ec0de0b3ce809118bc3acb7e5aedb041cc38c5fd9ec505"
+        },
+        "slides_text.txt": {
+          "exists": true,
+          "bytes": 1118,
+          "sha256": "de63eba882387cd4be3c207ddae0269080157981618cd347b6e34688c6655c9a"
+        },
+        "preflight.json": {
+          "exists": true,
+          "bytes": 760,
+          "sha256": "aad313b2f86e61e2044d8fa5b445c1b1a7e68b58e07db6d904546bf266fcd0ce"
+        },
+        "source_check.json": {
+          "exists": true,
+          "bytes": 407,
+          "sha256": "c26884e8ca173905df63ab5a9555ba0512f3adb21ee278c61b6dbd66878a26a6"
+        },
+        "result.json": {
+          "exists": true,
+          "bytes": 1748,
+          "sha256": "b5ce3e543056d37b439a573830000103b1b7d9e115b21a909439dbf33fb9db2d"
+        },
+        "render_note.json": {
+          "exists": true,
+          "bytes": 345,
+          "sha256": "c22b1f93b93ebf9de41092ba6b3ebf086fb1ac7cabe0751946f8de9d5b9072ee"
+        }
+      }
+    },
+    {
+      "case": "case_cathode",
+      "case_id": "ch06_case_cathode_v3",
+      "pass": true,
+      "exits": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected_exits": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "complete",
+      "expected_status": "complete",
+      "n_content_slides": 6,
+      "n_deck_slides": 7,
+      "extract": {
+        "n_pages": 6,
+        "n_material_lines": 24
+      },
+      "source_check": {
+        "n_checked": 6,
+        "n_problems": 0,
+        "all_anchored": true
+      },
+      "source_problems": [],
+      "preflight_all_pass": true,
+      "preflight_failing": [],
+      "locator": [
+        {
+          "slide": 2,
+          "declared_page": 2,
+          "page_range_ok": true,
+          "line_found_on_pages": [
+            2
+          ],
+          "page_matches_line": true,
+          "has_fig_or_table": false
+        },
+        {
+          "slide": 3,
+          "declared_page": 2,
+          "page_range_ok": true,
+          "line_found_on_pages": [
+            2
+          ],
+          "page_matches_line": true,
+          "has_fig_or_table": true
+        },
+        {
+          "slide": 4,
+          "declared_page": 3,
+          "page_range_ok": true,
+          "line_found_on_pages": [
+            3
+          ],
+          "page_matches_line": true,
+          "has_fig_or_table": true
+        },
+        {
+          "slide": 5,
+          "declared_page": 4,
+          "page_range_ok": true,
+          "line_found_on_pages": [
+            4
+          ],
+          "page_matches_line": true,
+          "has_fig_or_table": true
+        },
+        {
+          "slide": 6,
+          "declared_page": 5,
+          "page_range_ok": true,
+          "line_found_on_pages": [
+            5
+          ],
+          "page_matches_line": true,
+          "has_fig_or_table": true
+        },
+        {
+          "slide": 7,
+          "declared_page": 6,
+          "page_range_ok": true,
+          "line_found_on_pages": [
+            6
+          ],
+          "page_matches_line": true,
+          "has_fig_or_table": true
+        }
+      ],
+      "locator_bad_pages": [],
+      "locator_no_fig": [
+        2
+      ],
+      "render_note": {
+        "renderer_available": false,
+        "renderer_tool": null,
+        "reason": "no office-renderer / pdf-render-tool / soffice in this local environment; preview was NOT generated",
+        "preview_source": "none; only validate_outputs --kind pptx structural preflight",
+        "template_adapted": false,
+        "checked_at": "2026-12-09T07:45:03.917294+00:00"
+      },
+      "files": {
+        "presentation.pptx": {
+          "exists": true,
+          "bytes": 45762,
+          "sha256": "c9e79635193857e21c33fe101a635d4688e28109037b4ad398f5d65424329742"
+        },
+        "evidence.json": {
+          "exists": true,
+          "bytes": 1815,
+          "sha256": "98849b85274b697f6b0713b8a3549b664a6bbef90af3094ef23342906bb84d37"
+        },
+        "slides_text.txt": {
+          "exists": true,
+          "bytes": 1249,
+          "sha256": "1bfe0a7cca18c489ea405c4e8a60229e92a0601f8e57e9b61012376cf74ed065"
+        },
+        "preflight.json": {
+          "exists": true,
+          "bytes": 759,
+          "sha256": "b78c588f336fa0a42fbfe571debfac5d7da6c20f79d03d6633b7fc59b7682b6e"
+        },
+        "source_check.json": {
+          "exists": true,
+          "bytes": 406,
+          "sha256": "c4cfd0111e11b1bd8daf53ce1fab826cd1eab90e24d721a412f2e46823467765"
+        },
+        "result.json": {
+          "exists": true,
+          "bytes": 1746,
+          "sha256": "04e1d2d31709b349d98610d74e8302bcf9b3f1723eca876211f7597547286930"
+        },
+        "render_note.json": {
+          "exists": true,
+          "bytes": 345,
+          "sha256": "148556c74ecde3b35524b2a6ab03d6cdbc20bcd666b202c7d6722aeaaef49345"
+        }
+      }
+    },
+    {
+      "case": "case_mycorrhiza",
+      "case_id": "ch06_case_mycorrhiza_v3",
+      "pass": true,
+      "exits": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected_exits": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "complete",
+      "expected_status": "complete",
+      "n_content_slides": 5,
+      "n_deck_slides": 6,
+      "extract": {
+        "n_pages": 5,
+        "n_material_lines": 21
+      },
+      "source_check": {
+        "n_checked": 5,
+        "n_problems": 0,
+        "all_anchored": true
+      },
+      "source_problems": [],
+      "preflight_all_pass": true,
+      "preflight_failing": [],
+      "locator": [
+        {
+          "slide": 2,
+          "declared_page": 1,
+          "page_range_ok": true,
+          "line_found_on_pages": [
+            1
+          ],
+          "page_matches_line": true,
+          "has_fig_or_table": false
+        },
+        {
+          "slide": 3,
+          "declared_page": 2,
+          "page_range_ok": true,
+          "line_found_on_pages": [
+            2
+          ],
+          "page_matches_line": true,
+          "has_fig_or_table": true
+        },
+        {
+          "slide": 4,
+          "declared_page": 3,
+          "page_range_ok": true,
+          "line_found_on_pages": [
+            3
+          ],
+          "page_matches_line": true,
+          "has_fig_or_table": true
+        },
+        {
+          "slide": 5,
+          "declared_page": 4,
+          "page_range_ok": true,
+          "line_found_on_pages": [
+            4
+          ],
+          "page_matches_line": true,
+          "has_fig_or_table": true
+        },
+        {
+          "slide": 6,
+          "declared_page": 5,
+          "page_range_ok": true,
+          "line_found_on_pages": [
+            5
+          ],
+          "page_matches_line": true,
+          "has_fig_or_table": true
+        }
+      ],
+      "locator_bad_pages": [],
+      "locator_no_fig": [
+        2
+      ],
+      "render_note": {
+        "renderer_available": false,
+        "renderer_tool": null,
+        "reason": "no office-renderer / pdf-render-tool / soffice in this local environment; preview was NOT generated",
+        "preview_source": "none; only validate_outputs --kind pptx structural preflight",
+        "template_adapted": false,
+        "checked_at": "2026-12-09T07:45:12.636716+00:00"
+      },
+      "files": {
+        "presentation.pptx": {
+          "exists": true,
+          "bytes": 43469,
+          "sha256": "565a78b51c526895ecaa94bdc8f3144fe6c4f2bd9c973510e72e9bbcdc6345b7"
+        },
+        "evidence.json": {
+          "exists": true,
+          "bytes": 1556,
+          "sha256": "97eb9e13286540e1f87127e3492b4cc193a4b32f0afd9d46dcc146ce6b811fc8"
+        },
+        "slides_text.txt": {
+          "exists": true,
+          "bytes": 1107,
+          "sha256": "931196c3d05451c0f6bafd83e5be86720d4c6e0d4bff10bb668386b494393029"
+        },
+        "preflight.json": {
+          "exists": true,
+          "bytes": 762,
+          "sha256": "dd50eddfcec47fd8230920ccd9f75a64d0a2fc44b784eed3580497eee122f656"
+        },
+        "source_check.json": {
+          "exists": true,
+          "bytes": 409,
+          "sha256": "36130895585a74be51482821a3c0cc4ce9a4124cc7587bf901a511239c3a9b81"
+        },
+        "result.json": {
+          "exists": true,
+          "bytes": 1752,
+          "sha256": "78f022046f5fa380ccd4c021e12ae84b9f931a6794c1ff1617a62852f46cd4a5"
+        },
+        "render_note.json": {
+          "exists": true,
+          "bytes": 345,
+          "sha256": "e1df3b33f91f112a9f078a85363251cc28f9ab70f6b908641bf4ef575c7528d0"
+        }
+      }
+    },
+    {
+      "case": "case_negative",
+      "case_id": "ch06_case_negative_v3",
+      "pass": true,
+      "exits": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "expected_exits": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "status": "partial",
+      "expected_status": "partial",
+      "n_content_slides": 4,
+      "n_deck_slides": 5,
+      "extract": {
+        "n_pages": 5,
+        "n_material_lines": 22
+      },
+      "source_check": {
+        "n_checked": 4,
+        "n_problems": 2,
+        "all_anchored": false
+      },
+      "source_problems": [
+        "missing/UNSPECIFIED source",
+        "source not found in material"
+      ],
+      "preflight_all_pass": false,
+      "preflight_failing": [
+        "no UNSPECIFIED slide source"
+      ],
+      "locator": [
+        {
+          "slide": 2,
+          "declared_page": 2,
+          "page_range_ok": true,
+          "line_found_on_pages": [
+            2
+          ],
+          "page_matches_line": true,
+          "has_fig_or_table": true
+        },
+        {
+          "slide": 3,
+          "declared_page": 4,
+          "page_range_ok": true,
+          "line_found_on_pages": [
+            4
+          ],
+          "page_matches_line": true,
+          "has_fig_or_table": true
+        },
+        {
+          "slide": 4,
+          "declared_page": null,
+          "page_range_ok": false,
+          "line_found_on_pages": null,
+          "page_matches_line": false,
+          "has_fig_or_table": false
+        },
+        {
+          "slide": 5,
+          "declared_page": 5,
+          "page_range_ok": true,
+          "line_found_on_pages": null,
+          "page_matches_line": false,
+          "has_fig_or_table": true
+        }
+      ],
+      "locator_bad_pages": [
+        4,
+        5
+      ],
+      "locator_no_fig": [
+        4
+      ],
+      "render_note": {
+        "renderer_available": false,
+        "renderer_tool": null,
+        "reason": "no office-renderer / pdf-render-tool / soffice in this local environment; preview was NOT generated",
+        "preview_source": "none; only validate_outputs --kind pptx structural preflight",
+        "template_adapted": false,
+        "checked_at": "2026-12-09T07:45:20.870200+00:00"
+      },
+      "files": {
+        "presentation.pptx": {
+          "exists": true,
+          "bytes": 40790,
+          "sha256": "39033f1d1b0d2f5e36feca9ab8681c64dac1d1f58017a6c8fbbda72236cc87e3"
+        },
+        "evidence.json": {
+          "exists": true,
+          "bytes": 1218,
+          "sha256": "98bace1bafd7af7c910d2844af24e75804ac896006436f161ddca17611b75955"
+        },
+        "slides_text.txt": {
+          "exists": true,
+          "bytes": 640,
+          "sha256": "f1c17d7eca62447430204fa3d17885f63895f5f6167e39c9e23de549f7537aff"
+        },
+        "preflight.json": {
+          "exists": true,
+          "bytes": 761,
+          "sha256": "82e1ffbdf9e8ba818364d59625ff046e996393856cfccdd2294a8a4decf69e86"
+        },
+        "source_check.json": {
+          "exists": true,
+          "bytes": 810,
+          "sha256": "ae202f7b4f131c20c006c4c72c7478569a2471994048247839a07f3c00a8b4f6"
+        },
+        "result.json": {
+          "exists": true,
+          "bytes": 2246,
+          "sha256": "bd451f597a09f2929cf3374a99063cbdb6896e693eb506a4e76d8c6d417a659b"
+        },
+        "render_note.json": {
+          "exists": true,
+          "bytes": 345,
+          "sha256": "648c853c3d93815779c53288f820007caf35da298e64251aefb3fa90c11d636b"
+        }
+      }
+    }
+  ]
+}

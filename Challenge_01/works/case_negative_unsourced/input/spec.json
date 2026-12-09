@@ -1,0 +1,22 @@
+{
+  "case_id": "case_negative_unsourced_v3",
+  "title": "负例：实体来源缺失",
+  "n_entities": 3,
+  "n_relationships": 2,
+  "entities": [
+    {"id": "compound_x", "label": "化合物 X", "kind": "component", "source": "化合物 X 抑制酶 Y"},
+    {"id": "enzyme_y", "label": "酶 Y", "kind": "protein", "source": "UNSPECIFIED"},
+    {"id": "substrate_z", "label": "底物 Z", "kind": "component", "source": "酶 Y 催化底物 Z 转化"}
+  ],
+  "relationships": [
+    {"from": "compound_x", "to": "enzyme_y", "type": "inhibits", "source": "化合物 X 抑制酶 Y"},
+    {"from": "enzyme_y", "to": "substrate_z", "type": "converts_to", "source": "酶 Y 催化底物 Z 转化"}
+  ],
+  "export": {"width_in": 7.0, "height_in": 4.5, "dpi": 300},
+  "legend": {"inhibits": "抑制", "converts_to": "催化转化"},
+  "output_contract": {
+    "kind": "figure",
+    "files": ["figure.svg", "figure.png", "figure.pdf", "provenance.json", "preflight.json", "source_check.json", "result.json"],
+    "editable_svg": true
+  }
+}

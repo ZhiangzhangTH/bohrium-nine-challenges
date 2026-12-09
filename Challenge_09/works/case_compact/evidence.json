@@ -1,0 +1,48 @@
+{
+  "case_id": "case_compact",
+  "title": "AlphaFold 3：三条可复核的结论",
+  "generated_at": "2026-12-09T07:51:59.392464+00:00",
+  "builder": "apply_template.py",
+  "template": "template.pptx",
+  "n_slides": 4,
+  "slides": [
+    {
+      "slide_index": 2,
+      "title": "结论一：一个框架覆盖多类生物分子",
+      "layout": "内容版式",
+      "placeholder_idx": [
+        0,
+        1
+      ],
+      "source": "Abramson et al. 2024, Nature 630:493–500, Abstract / Fig. 1a–b",
+      "n_bullets": 3,
+      "has_notes": true
+    },
+    {
+      "slide_index": 3,
+      "title": "结论二：蛋白–配体与蛋白–核酸的精度提升",
+      "layout": "内容版式",
+      "placeholder_idx": [
+        0,
+        1
+      ],
+      "source": "Abramson et al. 2024, Nature 630:493–500, Results: PoseBusters (Fig. 1c)",
+      "n_bullets": 4,
+      "has_notes": true
+    },
+    {
+      "slide_index": 4,
+      "title": "结论三：边界清楚，失败模式可定位",
+      "layout": "内容版式",
+      "placeholder_idx": [
+        0,
+        1
+      ],
+      "source": "Abramson et al. 2024, Nature 630:493–500, Results / Fig. 5c–e",
+      "n_bullets": 4,
+      "has_notes": true
+    }
+  ],
+  "renderer_available": false,
+  "template_inheritance": "template_inheritance.json"
+}

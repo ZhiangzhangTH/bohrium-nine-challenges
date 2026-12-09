@@ -1,0 +1,26 @@
+{
+  "case_id": "v3_bar_wheat_salinity",
+  "title": "盐胁迫下小麦幼苗抗氧化酶活性",
+  "generated_at": "2026-12-09T07:19:52.121432+00:00",
+  "spec_sha256": "7bc7fce77b13ec481726f045d98bab6ff61ae4b14d120c1ec4b30b22d425e1ad",
+  "entities": [
+    {
+      "id": "series_CAT",
+      "label": "CAT",
+      "source": "Table S1 | wheat_salinity | CAT_mean | 0,50,100,150 mM"
+    },
+    {
+      "id": "series_POD",
+      "label": "POD",
+      "source": "Table S1 | wheat_salinity | POD_mean | 0,50,100,150 mM"
+    },
+    {
+      "id": "series_SOD",
+      "label": "SOD",
+      "source": "Table S1 | wheat_salinity | SOD_mean | 0,50,100,150 mM"
+    }
+  ],
+  "relationships": [],
+  "renderer": "render_chart.py",
+  "chart_type": "bar"
+}

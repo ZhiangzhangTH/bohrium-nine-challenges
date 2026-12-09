@@ -1,0 +1,71 @@
+{
+  "case_id": "ch06_case_cathode_v3",
+  "title": "Surface reconstruction governs capacity fade in Ni-rich NCM811 cathodes",
+  "n_slides": 6,
+  "output_contract": {
+    "kind": "pptx",
+    "files": ["presentation.pptx", "evidence.json", "slides_text.txt", "preflight.json", "source_check.json"]
+  },
+  "slides": [
+    {
+      "title": "高电压下 NCM811 的容量衰减是产业化必须跨过的门槛",
+      "bullets": [
+        "NCM811 比容量约 200 mAh/g",
+        "4.3 V 以上容量衰减快",
+        "表层氧流失是主要嫌疑"
+      ],
+      "notes": "先给能量密度收益，再给高电压代价；把表层氧流失立为待验证的机制假设。",
+      "source": "[Page 2] NCM811 delivers 200 mAh/g but degrades rapidly above 4.3 V."
+    },
+    {
+      "title": "氧流失驱动的层状—尖晶石重构发生在颗粒表层",
+      "bullets": [
+        "晶格氧流失触发层状→尖晶石转变",
+        "重构从颗粒表面向体相推进",
+        "示意路径见 Fig. 1B，不是实测图像"
+      ],
+      "notes": "这一页只讲机理假设，明确 Fig. 1B 是示意；实测证据留给后面的 STEM-EELS。",
+      "source": "[Page 2] Fig. 1B sketches the oxygen-loss pathway at the particle surface."
+    },
+    {
+      "title": "软包电池在 3.0–4.5 V、C/3、25 C 下循环 500 圈",
+      "bullets": [
+        "3.0–4.5 V，C/3，25 C",
+        "XPS + STEM-EELS 表征表面化学",
+        "循环协议见 Fig. 2A"
+      ],
+      "notes": "方法页只交代能影响可比性的条件：电压窗口、倍率、温度；表征手段一句话带过。",
+      "source": "[Page 3] Fig. 2A shows the cycling protocol and cell configuration."
+    },
+    {
+      "title": "4.5 V 截止 500 圈后容量保持率为 71%",
+      "bullets": [
+        "500 圈容量保持 71%",
+        "平均库仑效率 99.82%",
+        "4.3 V 与 4.5 V 对比见 Fig. 3C"
+      ],
+      "notes": "主结果页：先给保持率，再给库仑效率说明没有严重副反应；对比 4.3 V 的条件由 Fig. 3C 支撑。",
+      "source": "[Page 4] Fig. 3C compares retention at 4.3 V and 4.5 V cutoffs."
+    },
+    {
+      "title": "阻抗增长与 4 nm 岩盐相表层同步出现",
+      "bullets": [
+        "电荷转移阻抗 38→146 ohm",
+        "表面形成约 4 nm NiO 型岩盐层",
+        "阻抗分解见 Table 2"
+      ],
+      "notes": "把电化学量（阻抗）与结构量（岩盐层）放在同一页，建立相关性；强调这是相关而非单独因果证明。",
+      "source": "[Page 5] Table 2 lists impedance components before and after cycling."
+    },
+    {
+      "title": "ALD Al2O3 包覆把保持率提升到 84%，但只验证了一批材料",
+      "bullets": [
+        "2 nm ALD Al2O3 包覆后保持率 84%",
+        "降解机理总结见 Fig. 5D",
+        "限制：单一批次、缺全电池热数据"
+      ],
+      "notes": "结论页给可带走的判断：表层重构是主因，包覆有效但证据有限；主动说出单批次限制。",
+      "source": "[Page 6] Fig. 5D summarizes the proposed degradation mechanism."
+    }
+  ]
+}

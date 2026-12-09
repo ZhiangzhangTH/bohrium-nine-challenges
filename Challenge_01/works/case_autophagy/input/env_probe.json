@@ -1,0 +1,18 @@
+{
+  "platform": "local Windows (not Harbor)",
+  "python": "3.11.9",
+  "cjk_fonts": [
+    "DengXian",
+    "FangSong",
+    "FangSong_GB2312",
+    "KaiTi",
+    "Microsoft YaHei",
+    "Noto Sans SC",
+    "SimHei"
+  ],
+  "font_discovery_available": false,
+  "renderer_available": false,
+  "renderer_tool": null,
+  "reason": "office-renderer / pdf-render-tool / font-discovery are platform tools not present in this local environment",
+  "preview_source": "figure.png (matplotlib renderer output, inspected manually)"
+}

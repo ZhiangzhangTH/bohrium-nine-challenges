@@ -1,0 +1,212 @@
+# V3 edit demo: after
+# spec_sha256=fcb66114f3f2d7f5da9b68f67009bb75da3ffb486a6c9f92a27fe997a8076620
+==============================================================================
+[edit_after] $ python.exe verify_sources.py C:\Users\86198\.bohrium\desktop\prod\sessions\41eaea3f-c726-45f2-971e-cd604f2d5922\bohrium\Bohrium_Final_Submission\Challenge_01\works\edit_demo\after\spec.json C:\Users\86198\.bohrium\desktop\prod\sessions\41eaea3f-c726-45f2-971e-cd604f2d5922\bohrium\Bohrium_Final_Submission\Challenge_01\works\edit_demo\material.txt C:\Users\86198\.bohrium\desktop\prod\sessions\41eaea3f-c726-45f2-971e-cd604f2d5922\bohrium\Bohrium_Final_Submission\Challenge_01\works\edit_demo\after\output
+exit=0
+--- stdout ---
+{
+  "case_id": "case_circadian_edit_v2",
+  "n_checked": 11,
+  "n_problems": 0,
+  "all_anchored": true,
+  "problems": [],
+  "n_numbers": 0,
+  "numbers_all_anchored": true,
+  "numbers_unanchored": [],
+  "strict_numbers": false,
+  "note": "mechanical anchoring check only; not scientific certification. all_anchored covers source strings; numbers_all_anchored covers numeric tokens in panel points."
+}
+==============================================================================
+[edit_after] $ python.exe render_schematic.py C:\Users\86198\.bohrium\desktop\prod\sessions\41eaea3f-c726-45f2-971e-cd604f2d5922\bohrium\Bohrium_Final_Submission\Challenge_01\works\edit_demo\after\spec.json C:\Users\86198\.bohrium\desktop\prod\sessions\41eaea3f-c726-45f2-971e-cd604f2d5922\bohrium\Bohrium_Final_Submission\Challenge_01\works\edit_demo\after\output
+exit=0
+--- stdout ---
+{
+  "svg": "C:\\Users\\86198\\.bohrium\\desktop\\prod\\sessions\\41eaea3f-c726-45f2-971e-cd604f2d5922\\bohrium\\Bohrium_Final_Submission\\Challenge_01\\works\\edit_demo\\after\\output\\figure.svg",
+  "png": "C:\\Users\\86198\\.bohrium\\desktop\\prod\\sessions\\41eaea3f-c726-45f2-971e-cd604f2d5922\\bohrium\\Bohrium_Final_Submission\\Challenge_01\\works\\edit_demo\\after\\output\\figure.png",
+  "pdf": "C:\\Users\\86198\\.bohrium\\desktop\\prod\\sessions\\41eaea3f-c726-45f2-971e-cd604f2d5922\\bohrium\\Bohrium_Final_Submission\\Challenge_01\\works\\edit_demo\\after\\output\\figure.pdf",
+  "n_entities": 5,
+  "n_relationships": 6
+}
+==============================================================================
+[edit_after] $ python.exe validate_outputs.py C:\Users\86198\.bohrium\desktop\prod\sessions\41eaea3f-c726-45f2-971e-cd604f2d5922\bohrium\Bohrium_Final_Submission\Challenge_01\works\edit_demo\after\spec.json C:\Users\86198\.bohrium\desktop\prod\sessions\41eaea3f-c726-45f2-971e-cd604f2d5922\bohrium\Bohrium_Final_Submission\Challenge_01\works\edit_demo\after\output --kind figure --preflight C:\Users\86198\.bohrium\desktop\prod\sessions\41eaea3f-c726-45f2-971e-cd604f2d5922\bohrium\Bohrium_Final_Submission\Challenge_01\works\edit_demo\after\output\preflight.json
+exit=0
+--- stdout ---
+{
+  "case_id": "case_circadian_edit_v2",
+  "kind": "figure",
+  "all_pass": true,
+  "checks": [
+    {
+      "name": "figure.svg exists",
+      "pass": true,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "figure.png exists",
+      "pass": true,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "figure.pdf exists",
+      "pass": true,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "provenance.json exists",
+      "pass": true,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "SVG has editable <text> for every label",
+      "pass": true,
+      "required": ">= 10",
+      "measured": 10
+    },
+    {
+      "name": "PNG DPI >= requested",
+      "pass": true,
+      "required": 300,
+      "measured": 300
+    },
+    {
+      "name": "PNG structurally complete (IEND)",
+      "pass": true,
+      "required": true,
+      "measured": "complete"
+    },
+    {
+      "name": "PDF structurally complete (%%EOF)",
+      "pass": true,
+      "required": true,
+      "measured": "complete"
+    },
+    {
+      "name": "provenance covers all entities & relationships",
+      "pass": true,
+      "required": "5/6",
+      "measured": "5/6"
+    },
+    {
+      "name": "no UNSPECIFIED entity source",
+      "pass": true,
+      "required": 0,
+      "measured": 0
+    }
+  ]
+}
+==============================================================================
+[edit_after] $ python.exe assemble_result.py C:\Users\86198\.bohrium\desktop\prod\sessions\41eaea3f-c726-45f2-971e-cd604f2d5922\bohrium\Bohrium_Final_Submission\Challenge_01\works\edit_demo\after\spec.json C:\Users\86198\.bohrium\desktop\prod\sessions\41eaea3f-c726-45f2-971e-cd604f2d5922\bohrium\Bohrium_Final_Submission\Challenge_01\works\edit_demo\after\output
+exit=0
+--- stdout ---
+{
+  "case_id": "case_circadian_edit_v2",
+  "status": "complete",
+  "all_pass": true,
+  "all_anchored": true,
+  "files": {
+    "figure.svg": "figure.svg",
+    "figure.png": "figure.png",
+    "figure.pdf": "figure.pdf",
+    "provenance.json": "provenance.json",
+    "preflight.json": "preflight.json",
+    "source_check.json": "source_check.json"
+  },
+  "counts": {
+    "n_entities": 5,
+    "n_relationships": 6
+  },
+  "roles": [],
+  "layout": {},
+  "truncated_panels": [],
+  "verification": [
+    {
+      "name": "figure.svg exists",
+      "pass": true,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "figure.png exists",
+      "pass": true,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "figure.pdf exists",
+      "pass": true,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "provenance.json exists",
+      "pass": true,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "SVG has editable <text> for every label",
+      "pass": true,
+      "required": ">= 10",
+      "measured": 10
+    },
+    {
+      "name": "PNG DPI >= requested",
+      "pass": true,
+      "required": 300,
+      "measured": 300
+    },
+    {
+      "name": "PNG structurally complete (IEND)",
+      "pass": true,
+      "required": true,
+      "measured": "complete"
+    },
+    {
+      "name": "PDF structurally complete (%%EOF)",
+      "pass": true,
+      "required": true,
+      "measured": "complete"
+    },
+    {
+      "name": "provenance covers all entities & relationships",
+      "pass": true,
+      "required": "5/6",
+      "measured": "5/6"
+    },
+    {
+      "name": "no UNSPECIFIED entity source",
+      "pass": true,
+      "required": 0,
+      "measured": 0
+    }
+  ],
+  "source_anchoring": {
+    "case_id": "case_circadian_edit_v2",
+    "n_checked": 11,
+    "n_problems": 0,
+    "all_anchored": true,
+    "problems": [],
+    "n_numbers": 0,
+    "numbers_all_anchored": true,
+    "numbers_unanchored": [],
+    "strict_numbers": false,
+    "note": "mechanical anchoring check only; not scientific certification. all_anchored covers source strings; numbers_all_anchored covers numeric tokens in panel points."
+  },
+  "output_contract": {
+    "kind": "figure",
+    "files": [
+      "figure.svg",
+      "figure.png",
+      "figure.pdf",
+      "provenance.json",
+      "preflight.json",
+      "source_check.json",
+      "result.json"
+    ],
+    "editable_svg": true
+  }
+}

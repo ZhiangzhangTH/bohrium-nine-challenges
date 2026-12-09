@@ -1,0 +1,2 @@
+示例（synthetic）材料（SYNTHETIC example, no biological claim）：A 激活 B，B 激活 C。
+仅用于演示接口，不构成任何生物学结论，也不代表任何真实通路。

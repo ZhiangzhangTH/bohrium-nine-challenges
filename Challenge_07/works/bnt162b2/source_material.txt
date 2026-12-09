@@ -1,0 +1,44 @@
+# 源材料提取稿（source material）— BNT162b2 6 个月随访
+paper_title: Safety and Efficacy of the BNT162b2 mRNA Covid-19 Vaccine through 6 Months
+authors: Stephen J. Thomas et al. (C4591001 Clinical Trial Group)
+journal: New England Journal of Medicine, 2021
+doi: 10.1056/NEJMoa2110345
+trial: ClinicalTrials.gov NCT04368728
+note: 本文件是抽取阶段的产物（结构化摘要的压缩摘录）；数字均为原文 token，未取整。slidespec 的每条 source 与关键数字都须能回溯到本文件。
+
+## Thomas et al. 2021, NEJM, Abstract — Background
+BNT162b2 是脂质纳米颗粒配方的核苷修饰 mRNA 疫苗，编码预融合稳定的、膜锚定的 SARS-CoV-2 全长刺突蛋白。
+疫苗对 Covid-19 高效，已在全球获批、附条件批准或紧急使用授权。
+首次授权时，接种后超过 2 个月的数据尚不可得。
+
+## Thomas et al. 2021, NEJM, Abstract — Methods
+正在进行中的安慰剂对照、观察者盲、多国、关键性效力试验。
+随机分配 44,165 名 16 岁及以上参与者，以及 2,264 名 12–15 岁参与者，
+接受两剂 30 μg 的 BNT162b2 或安慰剂，间隔 21 天。
+试验终点为针对实验室确诊 Covid-19 的疫苗效力与安全性，均在接种后 6 个月内评估。
+
+## Thomas et al. 2021, NEJM, Abstract — Results
+BNT162b2 持续安全，不良事件特征可接受；因不良事件退出试验的参与者很少。
+在无既往 SARS-CoV-2 感染证据、可评估的参与者中，6 个月随访期内疫苗效力为 91.3%
+（95% 置信区间 89.0–93.2）。效力随时间逐渐下降。
+在无既往感染的参与者中，不同国家、年龄、性别、种族与风险因素人群的效力为 86–100%。
+对重症疾病的效力为 96.7%（95% CI 80.3–99.9）。
+在南非，以 Beta（B.1.351）变异株流行为主期间，观察到 100% 的疫苗效力（95% CI 53.5–100）。
+
+## Thomas et al. 2021, NEJM, Abstract — Conclusions
+在 6 个月随访期内，尽管效力逐渐下降，BNT162b2 仍具有良好安全性，并在预防 Covid-19 方面高度有效。
+更长期的效力与安全性、以及新变异株下的表现，需要继续随访。
+
+## Thomas et al. 2021, NEJM, Abstract — Methods / Results
+效力分析排除有既往 SARS-CoV-2 感染证据的参与者；主要终点为实验室确诊 Covid-19。
+安全性通过不良事件、严重不良事件与退出情况评估。
+
+## SOURCE INDEX（每行与 slidespec 中某条 source 逐字一致，供 verify_sources.py 锚定核对）
+Thomas et al. 2021, NEJM, Abstract — Background
+Thomas et al. 2021, NEJM, Abstract — Methods
+Thomas et al. 2021, NEJM, Abstract — Methods / Results
+Thomas et al. 2021, NEJM, Abstract — Results
+Thomas et al. 2021, NEJM, Abstract — Conclusions
+
+## KEY NUMBERS（供数字一致性核对；与 slides 中的数字 token 一一对应）
+2 6 16 12 15 21 30 44 165 2 264 86 95 100 89.0 91.3 93.2 96.7 80.3 99.9 53.5

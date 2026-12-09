@@ -1,0 +1,104 @@
+{
+  "case_id": "case_longtitle",
+  "title": "AlphaFold 3：在统一框架下处理蛋白–配体、蛋白–核酸与抗体–抗原复合物的结构预测及其边界",
+  "subtitle": "长标题/双栏/章节页的版式约束压力用例 · Nature 630, 493–500 (2024)",
+  "source_paper": {
+    "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+    "venue": "Nature 630, 493–500 (2024)",
+    "doi": "10.1038/s41586-024-07487-w",
+    "url": "https://www.nature.com/articles/s41586-024-07487-w"
+  },
+  "template": {
+    "file": "../_fixtures/template.pptx",
+    "master": { "index": 0, "name": "学术汇报母版" },
+    "cover_layout": { "name": "封面版式" },
+    "section_layout": { "name": "章节版式" },
+    "content_layout": { "name": "内容版式" },
+    "two_column_layout": { "name": "双栏版式" },
+    "placeholder_targets": {
+      "title": { "idx": 0, "type": "TITLE" },
+      "subtitle": { "idx": 1, "type": "SUBTITLE" },
+      "body": { "idx": 1, "type": "BODY" },
+      "body_right": { "idx": 2, "type": "BODY" },
+      "footer": { "idx": 11, "type": "FOOTER" },
+      "slide_number": { "idx": 12, "type": "SLIDE_NUMBER" }
+    },
+    "footer_text": "AlphaFold 3 · 版式压力用例 · Nature 630:493–500 (2024)",
+    "slide_number_on_cover": false
+  },
+  "type_scale": { "title_pt": 30, "body_pt": 18, "body2_pt": 16, "footer_pt": 10, "min_body_pt": 14 },
+  "slides": [
+    {
+      "kind": "content",
+      "layout": "内容版式",
+      "title": "研究问题：当复合物同时包含蛋白、核酸、小分子与离子时，单一专用预测器为何无法给出可比较的结构假设，这一缺口在真实科研流程中会造成什么后果，我们又该如何在模板限定的版心内把这条主线讲清楚而不丢失任何证据定位",
+      "bullets": [
+        "专用方法只覆盖单一相互作用类型，跨类型比较缺少共同基准（Introduction）",
+        "经典对接依赖口袋等特权信息，真实盲对接不可用（PoseBusters）",
+        "结构假设不可比较，会直接影响下游实验设计（Fig. 1c）"
+      ],
+      "notes": "刻意使用超长标题，验证标题框的溢出估计与字号阶梯下探。",
+      "footer": "AlphaFold 3 · 超长标题 · Nature 630:493–500 (2024)",
+      "source": "Abramson et al. 2024, Nature 630:493–500, Introduction (p.1)"
+    },
+    {
+      "kind": "section",
+      "layout": "章节版式",
+      "title": "证据链：从架构到基准，再到失败模式的逐层核对",
+      "bullets": [
+        "架构 → 基准 → 限制，三段各自可回读"
+      ],
+      "notes": "章节页只做导航。",
+      "footer": "AlphaFold 3 · 证据链 · Nature 630:493–500 (2024)",
+      "source": "Abramson et al. 2024, Nature 630:493–500, Methods (structure overview)"
+    },
+    {
+      "kind": "two_column",
+      "layout": "双栏版式",
+      "title": "方法：Pairformer 主干与原子级扩散模块的分工",
+      "columns": {
+        "left": [
+          "主干 48 个 block；pair 表示 c = 128，single 表示 c = 384（Fig. 2a）",
+          "扩散模块直接作用于原始原子坐标，不用旋转框架或等变处理（Fig. 2b）",
+          "训练目标是对加噪坐标去噪，迫使网络学习多尺度结构（Fig. 2b）"
+        ],
+        "right": [
+          "输入覆盖蛋白序列、核酸、小分子与离子（Abstract）",
+          "输出是原子坐标分布，可多次采样并排序（Fig. 2b）",
+          "pLDDT / PAE / ipTM 等置信度与真实精度校准（Fig. 4）",
+          "左栏较长、右栏较短，用于验证双栏各自独立估溢出"
+        ]
+      },
+      "notes": "双栏各自做溢出估计，不共享一个字号决策。",
+      "footer": "AlphaFold 3 · 双栏方法 · Nature 630:493–500 (2024)",
+      "source": "Abramson et al. 2024, Nature 630:493–500, Methods / Fig. 2a–b"
+    },
+    {
+      "kind": "content",
+      "layout": "内容版式",
+      "title": "限制与结论：把失败模式写成可复核的检查项",
+      "bullets": [
+        "手性违规率 4.4%，排名已加入手性惩罚仍未消除",
+        "原子重叠主要出现在 > 100 个核苷酸且 > 2,000 个残基的蛋白–核酸复合物",
+        "单残基聚糖成功率 46.1%（n = 167），多残基 42.1%（n = 131）",
+        "RNA 单体未超过 CASP15 人机协作最佳提交 AIchemy_RNA2",
+        "核孔复合物仍有 1,854 个未解析残基（PDB 7F60）",
+        "示例：7PZB 全复合物 LDDT 82.8、GDT 90.1；7PNM 4,665 残基 LDDT 83.0"
+      ],
+      "notes": "六条要点是接近正文框容量的上界，用于验证不靠压字号硬塞。",
+      "footer": "AlphaFold 3 · 限制与结论 · Nature 630:493–500 (2024)",
+      "source": "Abramson et al. 2024, Nature 630:493–500, Results / Fig. 5c–e"
+    }
+  ],
+  "output_contract": {
+    "presentation.pptx": "可编辑演示件（真实版式占位符）",
+    "template_inheritance.json": "逐页继承证据（含 fit 估计）",
+    "evidence.json": "逐页来源映射",
+    "slides_text.txt": "逐页文本快照",
+    "template_info.json": "模板结构清单",
+    "source_check.json": "来源锚定检查",
+    "preflight.json": "结构预检",
+    "result.json": "汇总结果",
+    "limits": "无 soffice，渲染一致性未验证"
+  }
+}

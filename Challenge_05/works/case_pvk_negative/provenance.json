@@ -1,0 +1,54 @@
+{
+  "case_id": "case_pvk_negative",
+  "title": "负例：来源锚点缺失的图形摘要（钙钛矿演示）",
+  "generated_at": "2026-12-09T07:14:56.511189+00:00",
+  "renderer": "render_abstract.py",
+  "spec_sha256": "92fa8ba36a8aee406310037e43eb962ea16c7a6ea670a06dfba1eb5b702447d3",
+  "layout": {
+    "cols": 4,
+    "rows": 1,
+    "width_in": 8.5,
+    "height_in": 5.0,
+    "dpi": 300
+  },
+  "panels": [
+    {
+      "id": "Q1",
+      "role": "问题",
+      "title": "湿热衰减机制不明",
+      "source": "[S1 问题]",
+      "points_total": 2,
+      "points_rendered": 2,
+      "truncated": false
+    },
+    {
+      "id": "M1",
+      "role": "方法",
+      "title": "双添加剂 + 阻挡层",
+      "source": "[S2 方法]",
+      "points_total": 2,
+      "points_rendered": 2,
+      "truncated": false
+    },
+    {
+      "id": "R1",
+      "role": "结果",
+      "title": "效率与寿命",
+      "source": "[S9 结果]",
+      "points_total": 2,
+      "points_rendered": 2,
+      "truncated": false
+    },
+    {
+      "id": "C1",
+      "role": "结论",
+      "title": "协同钝化",
+      "source": "[S6 结论]",
+      "points_total": 2,
+      "points_rendered": 2,
+      "truncated": false
+    }
+  ],
+  "truncation": [],
+  "max_points_per_panel": 4
+}

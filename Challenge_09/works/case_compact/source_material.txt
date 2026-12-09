@@ -1,0 +1,76 @@
+# Source material — AlphaFold 3 (Abramson et al., Nature 630, 493–500, 2024)
+# DOI: 10.1038/s41586-024-07487-w | https://www.nature.com/articles/s41586-024-07487-w
+# Verbatim excerpts used to anchor every slide. Numbers below are quoted from the
+# paper text / figure captions; nothing is derived or invented.
+
+## Abstract
+Here we describe our AlphaFold 3 model with a substantially updated diffusion-based
+architecture that is capable of predicting the joint structure of complexes including
+proteins, nucleic acids, small molecules, ions and modified residues. The new AlphaFold
+model demonstrates substantially improved accuracy over many previous specialized tools:
+far greater accuracy for protein–ligand interactions compared with state-of-the-art
+docking tools, much higher accuracy for protein–nucleic acid interactions compared with
+nucleic-acid-specific predictors and substantially higher antibody–antigen prediction
+accuracy compared with AlphaFold-Multimer v.2.3. Together, these results show that
+high-accuracy modelling across biomolecular space is possible within a single unified
+deep-learning framework.
+
+## Introduction (p.1)
+Here we present AlphaFold 3 (AF3)—a model that is capable of high-accuracy prediction of
+complexes containing nearly all molecular types present in the Protein Data Bank (PDB)
+(Fig. 1a,b). In all but one category, it achieves a substantially higher performance than
+strong methods that specialize in just the given task (Fig. 1c and Extended Data Table 1),
+including higher accuracy at protein structure and the structure of protein–protein
+interactions. Almost all of these methods are also highly specialized to particular
+interaction types and cannot predict the structure of general biomolecular complexes
+containing many types of entities.
+
+## Architecture (Fig. 2a–b captions and main text)
+The pair representation has dimension (n, n, c) and the single representation has
+dimension (n, c). n is the number of tokens (polymer residues and atoms); c is the number
+of channels (128 for the pair representation and 384 for the single representation).
+Each of the 48 blocks has an independent set of trainable parameters.
+The diffusion module (Fig. 2b) operates directly on raw atom coordinates, and on a coarse
+abstract token representation, without rotational frames or any equivariant processing.
+The diffusion model is trained to receive 'noised' atomic coordinates and then predict the
+true coordinates. This task requires the network to learn protein structure at a variety of
+length scales.
+
+## Results: protein–ligand (PoseBusters)
+Performance on protein–ligand interfaces was evaluated on the PoseBusters benchmark set,
+which is composed of 428 protein–ligand structures released to the PDB in 2021 or later.
+Accuracy on the PoseBusters set is reported as the percentage of protein–ligand pairs with
+pocket-aligned ligand root mean squared deviation (r.m.s.d.) of less than 2 Å.
+Even so, AF3 greatly outperforms classical docking tools such as Vina (Fisher's exact
+test, P = 2.27 × 10−13) and greatly outperforms all other true blind docking like
+RoseTTAFold All-Atom (P = 4.45 × 10−25).
+
+## Results: glycans and RNA
+The percentage of successful predictions (pocket r.m.s.d. < 2 Å) for multi-residue glycans
+on all-quality experimental data is 42.1% (n = 131 clusters), which is slightly lower than
+the success rate for single-residue glycans on all-quality experimental data of 46.1%
+(n = 167).
+We did not reach the performance of the best human-expert-aided CASP15 submission
+AIchemy_RNA2 (Fig. 1c).
+
+## Limitations (Fig. 5 and main text)
+Despite this, we still observe a chirality violation rate of 4.4% in the benchmark.
+Almost all remaining clashes occur for protein–nucleic complexes with both greater than
+100 nucleotides and greater than 2,000 residues in total.
+Predictions (blue) of both apo (with 10 overlaid samples) and holo structures are in the
+closed conformation (Fig. 5c).
+A nuclear pore complex with 1,854 unresolved residues (PDB 7F60).
+
+## Example structures (Fig. 1a–b caption)
+Bacterial CRP/FNR family transcriptional regulator protein bound to DNA and cGMP
+(PDB 7PZB; full-complex LDDT, 82.8; GDT, 90.1).
+Human coronavirus OC43 spike protein, 4,665 residues, heavily glycosylated and bound by
+neutralizing antibodies (PDB 7PNM; full-complex LDDT, 83.0; GDT, 83.1).
+
+# SOURCE INDEX (one line per slide.source; used by verify_sources.py)
+Abramson et al. 2024, Nature 630:493–500, Introduction (p.1)
+Abramson et al. 2024, Nature 630:493–500, Methods / Fig. 2a–b
+Abramson et al. 2024, Nature 630:493–500, Results: PoseBusters (Fig. 1c)
+Abramson et al. 2024, Nature 630:493–500, Results / Fig. 5c–e
+Abramson et al. 2024, Nature 630:493–500, Abstract / Fig. 1a–b
+Abramson et al. 2024, Nature 630:493–500, Methods (structure overview)

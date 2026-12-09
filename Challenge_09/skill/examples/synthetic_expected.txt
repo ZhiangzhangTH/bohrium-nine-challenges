@@ -1,0 +1,67 @@
+示例（synthetic）最小调用 —— 期望输出片段
+================================================================
+本文件是**示例（synthetic）**，由 2026-12-09 本地实跑得到，只用于说明
+apply_template.py 的输出结构；不是任何正式案例的结果。
+
+命令：
+  python tests/fixtures/make_template.py /tmp/template.pptx
+  python skill/scripts/apply_template.py \
+      skill/examples/synthetic_slidespec.json /tmp/out --template /tmp/template.pptx
+
+stdout（exit 0）：
+  {"pptx": "/tmp/out/presentation.pptx",
+   "n_slides": 2,
+   "template": "/tmp/template.pptx",
+   "layouts_used": ["封面版式", "内容版式"],
+   "all_pass": true,
+   "assertions": {"layouts_match": true,
+                  "placeholders_verified": true,
+                  "placeholder_idx_match": true,
+                  "positions_inherited": true,
+                  "footers_from_layout_placeholder": true,
+                  "no_handwritten_textboxes": true,
+                  "renderer_available": false},
+   "report": "/tmp/out/template_inheritance.json"}
+
+/tmp/out/template_inheritance.json（节选，第 2 页）：
+{
+  "case_id": "example_synthetic",
+  "n_slides": 2,
+  "layouts_used": ["封面版式", "内容版式"],
+  "all_pass": true,
+  "assertions": {
+    "layouts_match": true,
+    "placeholders_verified": true,
+    "placeholder_idx_match": true,
+    "positions_inherited": true,
+    "footers_from_layout_placeholder": true,
+    "no_handwritten_textboxes": true,
+    "renderer_available": false
+  },
+  "slide_2": {
+    "layout": {"requested": "内容版式", "actual": "内容版式", "index": 1,
+               "master": "学术汇报母版", "master_index": 0},
+    "placeholder_map": [
+      {"idx": 0, "role": "title", "type": "TITLE (1)", "is_placeholder": true,
+       "shape_id": 2, "text": "示例内容页", "text_matches_spec": true,
+       "spPr_has_xfrm": false, "position_inherited_from_layout": true,
+       "effective_left_in": 0.72, "layout_left_in": 0.72,
+       "effective_top_in": 0.5, "layout_top_in": 0.5, "explicit_size_pt": 30.0},
+      {"idx": 1, "role": "body", "type": "OBJECT (7)", "is_placeholder": true,
+       "shape_id": 3,
+       "text": "第一条要点写入 BODY 占位符 idx=1\n第二条要点同样来自版式克隆",
+       "text_matches_spec": true, "spPr_has_xfrm": false,
+       "position_inherited_from_layout": true,
+       "effective_left_in": 0.78, "layout_left_in": 0.78,
+       "effective_top_in": 2.02, "layout_top_in": 2.02, "explicit_size_pt": 18.0}
+    ],
+    "footer": {"idx": 11, "is_placeholder": true, "type": "FOOTER (15)",
+               "text": "示例（synthetic）页脚", "from_layout_placeholder": true},
+    "slide_number": {"idx": 12, "is_placeholder": true, "field": "slidenum", "value": 2},
+    "non_placeholder_textboxes": 0
+  }
+}
+
+要点：idx=0/1 是真实占位符（is_placeholder=true），spPr_has_xfrm=false 说明
+位置来自版式；页脚是 idx=11 的 FOOTER 占位符；页码是 slidenum 域；页面上没有
+任何非占位符文本框。渲染一致性需平台 office-renderer，本示例未验证。

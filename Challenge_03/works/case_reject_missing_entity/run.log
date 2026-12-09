@@ -1,0 +1,12 @@
+case_id: case_reject_missing_entity
+run_at: 2026-12-09T07:56:46.683235+00:00
+python: 3.11.9  matplotlib: 3.8.2
+
+1) verify_sources.py case_reject_missing_entity.json case_reject_missing_entity_material.txt .  -> rc=0
+2) render_mechanism.py case_reject_missing_entity.json .  -> rc=2
+3) validate_outputs.py case_reject_missing_entity.json . --kind figure  -> rc=1 (all_pass=False)
+4) assemble_result.py case_reject_missing_entity.json .  -> rc=0 (status=partial)
+
+semantic_issues: 1
+spec_sha256: 1d5c5b6358103a3dbb9541e21f8704dae3aaccf19060f22d451e4a0bf0e6efdf
+source_check: all_anchored=True n_checked=4

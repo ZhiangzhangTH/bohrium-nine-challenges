@@ -1,0 +1,53 @@
+{
+  "paper_title": "Z-scheme BiVO4/WO3 photoanode enables bias-free solar water oxidation",
+  "note": "synthetic demo paper (invented values) written for the V3 pipeline; page numbers are physical PDF pages",
+  "pages": [
+    {
+      "page": 1,
+      "title": "Z-scheme BiVO4/WO3 photoanode enables bias-free solar water oxidation",
+      "lines": [
+        "Abstract: solar water splitting needs efficient photogenerated charge separation.",
+        "Direct Z-scheme heterojunctions can suppress bulk charge recombination.",
+        "We report a BiVO4/WO3 photoanode with a 2.1-fold photocurrent gain."
+      ]
+    },
+    {
+      "page": 2,
+      "title": "Introduction: the charge-separation bottleneck",
+      "lines": [
+        "Fig. 1A shows that BiVO4 suffers from poor electron transport and surface recombination.",
+        "WO3 has a suitable conduction band but a wide bandgap of 2.7 eV.",
+        "Whether a Z-scheme forms without an electron mediator remains unclear."
+      ]
+    },
+    {
+      "page": 3,
+      "title": "Methods: synthesis and photoelectrochemical testing",
+      "lines": [
+        "WO3 nanorods were grown by hydrothermal synthesis at 180 C for 6 h.",
+        "BiVO4 was deposited by spin coating and annealed at 450 C for 2 h.",
+        "Photocurrent was measured in 0.5 M Na2SO4 under AM 1.5G at 100 mW/cm2.",
+        "Fig. 2B shows the cross-sectional morphology of the heterojunction."
+      ]
+    },
+    {
+      "page": 4,
+      "title": "Results: photoelectrochemical performance",
+      "lines": [
+        "Fig. 3A: the heterojunction reached 3.6 mA/cm2 at 1.23 V versus RHE.",
+        "This is 2.1-fold the photocurrent of bare BiVO4 (1.7 mA/cm2).",
+        "Table 1 lists photocurrent, onset potential and charge separation yield."
+      ]
+    },
+    {
+      "page": 5,
+      "title": "Mechanism, stability and limitations",
+      "lines": [
+        "Transient absorption confirms electron transfer from WO3 to BiVO4.",
+        "Fig. 4C shows the proposed direct Z-scheme charge-transfer pathway.",
+        "Table 2 reports 92% current retention after 10 h and 78% O2 faradaic efficiency.",
+        "Limitations: only one film batch was tested and O2 detection was indirect."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "case_id": "example_synthetic",
+  "title": "示例（synthetic）：A→B→C",
+  "entities": [
+    {"id": "A", "label": "HSA:A 蛋白（蛋白）", "kind": "protein", "source": "SYNTHETIC example, no biological claim"},
+    {"id": "B", "label": "HSA:B 蛋白（蛋白）", "kind": "protein", "source": "SYNTHETIC example, no biological claim"},
+    {"id": "C", "label": "HSA:C 靶基因（基因）", "kind": "gene", "source": "SYNTHETIC example, no biological claim"}
+  ],
+  "relationships": [
+    {"from": "A", "to": "B", "type": "activates", "source": "SYNTHETIC example, no biological claim"},
+    {"from": "B", "to": "C", "type": "activates", "source": "SYNTHETIC example, no biological claim"}
+  ],
+  "legend": {"activates": "激活"},
+  "export": {"width_in": 6.0, "height_in": 3.5, "dpi": 300}
+}

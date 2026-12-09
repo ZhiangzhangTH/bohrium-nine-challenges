@@ -1,0 +1,24 @@
+[Page 1] Surface reconstruction governs capacity fade in Ni-rich NCM811 cathodes
+[Page 1] Abstract: Ni-rich layered oxides promise high energy density for Li-ion cells.
+[Page 1] Capacity fade above 4.3 V remains a critical barrier.
+[Page 1] We link surface reconstruction to impedance growth in NCM811.
+[Page 2] Introduction: why high-voltage cycling degrades NCM811
+[Page 2] Fig. 1B sketches the oxygen-loss pathway at the particle surface.
+[Page 2] Lattice oxygen loss drives layered-to-spinel reconstruction.
+[Page 2] NCM811 delivers 200 mAh/g but degrades rapidly above 4.3 V.
+[Page 3] Methods: cell build and surface probes
+[Page 3] Pouch cells were cycled between 3.0 and 4.5 V at C/3 and 25 C.
+[Page 3] Surface chemistry was probed by XPS and STEM-EELS.
+[Page 3] Fig. 2A shows the cycling protocol and cell configuration.
+[Page 4] Results: capacity retention
+[Page 4] Fig. 3C compares retention at 4.3 V and 4.5 V cutoffs.
+[Page 4] Cells retained 71% of initial capacity after 500 cycles at 4.5 V.
+[Page 4] Average coulombic efficiency was 99.82% over 500 cycles.
+[Page 5] Results: impedance and surface reconstruction
+[Page 5] Charge-transfer resistance rose from 38 to 146 ohm after 500 cycles.
+[Page 5] A 4 nm NiO-like rock-salt layer formed on the primary particles.
+[Page 5] Table 2 lists impedance components before and after cycling.
+[Page 6] Conclusion, mitigation and limitations
+[Page 6] Fig. 5D summarizes the proposed degradation mechanism.
+[Page 6] A 2 nm ALD Al2O3 coating improved retention to 84%.
+[Page 6] Limitations: one cathode batch and no full-cell thermal data.

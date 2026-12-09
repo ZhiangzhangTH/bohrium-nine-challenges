@@ -1,0 +1,45 @@
+{
+  "case_id": "ch06_case_mycorrhiza_v3",
+  "title": "Ectomycorrhizal fungi stabilize soil carbon under nitrogen deposition",
+  "generated_at": "2026-12-09T07:45:08.710200+00:00",
+  "builder": "build_pptx.py",
+  "n_slides": 6,
+  "slides": [
+    {
+      "slide_index": 2,
+      "title": "氮沉降如何改变温带森林土壤碳库仍无定论",
+      "source": "[Page 1] Whether ECM fungi amplify or offset carbon losses is unresolved.",
+      "n_bullets": 3,
+      "has_notes": true
+    },
+    {
+      "slide_index": 3,
+      "title": "假设：氮添加压低菌丝生物量，进而削弱碳稳定化",
+      "source": "[Page 2] Fig. 1A shows the conceptual carbon-flow framework.",
+      "n_bullets": 3,
+      "has_notes": true
+    },
+    {
+      "slide_index": 4,
+      "title": "24 个样地、18 个月的菌丝内生长袋实验",
+      "source": "[Page 3] Fig. 2C maps the plot design and sampling scheme.",
+      "n_bullets": 3,
+      "has_notes": true
+    },
+    {
+      "slide_index": 5,
+      "title": "高氮下菌丝生物量降 34%，矿物结合碳低 18%",
+      "source": "[Page 4] Table 3 reports mixed-model coefficients for each predictor.",
+      "n_bullets": 3,
+      "has_notes": true
+    },
+    {
+      "slide_index": 6,
+      "title": "真菌坏死体贡献 41% 矿物结合碳，但因果仍待验证",
+      "source": "[Page 5] Fig. 4D summarizes the proposed carbon-stabilization feedback.",
+      "n_bullets": 3,
+      "has_notes": true
+    }
+  ],
+  "renderer_available": false
+}

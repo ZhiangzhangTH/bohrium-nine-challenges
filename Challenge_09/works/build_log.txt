@@ -1,0 +1,45 @@
+build_works.py run at 2026-12-09T07:51:51.907887+00:00
+[template] make_template rc=0 
+[template] inspect_template rc=0 -> _fixtures/template_info.json
+
+=== case_alphafold3 ===
+  inspect_template rc=0
+  verify_sources rc=0 (expect 0) all_anchored=True
+  apply_template rc=0 inheritance={'all_pass': True, 'n_slides': 7, 'layouts_used': ['封面版式', '内容版式', '章节版式', '双栏版式', '内容版式', '双栏版式', '内容版式']} 
+  validate_outputs rc=0 (expect 0)
+  assemble_result rc=0 status=complete
+  finalize rc=0
+  final status=complete (expect complete)
+  files: {"evidence.json": 2421, "preflight.json": 754, "presentation.pptx": 49879, "result.json": 3262, "slides_text.txt": 3388, "slidespec.json": 8609, "source_check.json": 401, "source_material.txt": 4862, "template_info.json": 9630, "template_inheritance.json": 49482}
+
+=== case_compact ===
+  inspect_template rc=0
+  verify_sources rc=0 (expect 0) all_anchored=True
+  apply_template rc=0 inheritance={'all_pass': True, 'n_slides': 4, 'layouts_used': ['封面版式', '内容版式', '内容版式', '内容版式']} 
+  validate_outputs rc=0 (expect 0)
+  assemble_result rc=0 status=complete
+  finalize rc=0
+  final status=complete (expect complete)
+  files: {"evidence.json": 1365, "preflight.json": 751, "presentation.pptx": 41486, "result.json": 2757, "slides_text.txt": 1409, "slidespec.json": 3414, "source_check.json": 398, "source_material.txt": 4862, "template_info.json": 9630, "template_inheritance.json": 25845}
+
+=== case_longtitle ===
+  inspect_template rc=0
+  verify_sources rc=0 (expect 0) all_anchored=True
+  apply_template rc=0 inheritance={'all_pass': True, 'n_slides': 5, 'layouts_used': ['封面版式', '内容版式', '章节版式', '双栏版式', '内容版式']} 
+  validate_outputs rc=0 (expect 0)
+  assemble_result rc=0 status=complete
+  finalize rc=0
+  final status=complete (expect complete)
+  files: {"evidence.json": 2083, "preflight.json": 753, "presentation.pptx": 44489, "result.json": 2804, "slides_text.txt": 2528, "slidespec.json": 5409, "source_check.json": 400, "source_material.txt": 4862, "template_info.json": 9630, "template_inheritance.json": 35609}
+
+=== case_bad_source ===
+  inspect_template rc=0
+  verify_sources rc=1 (expect 1) all_anchored=False
+  apply_template rc=0 inheritance={'all_pass': True, 'n_slides': 4, 'layouts_used': ['封面版式', '内容版式', '内容版式', '内容版式']} 
+  validate_outputs rc=1 (expect 1)
+  assemble_result rc=0 status=partial
+  finalize rc=0
+  final status=partial (expect partial)
+  files: {"evidence.json": 1256, "preflight.json": 756, "presentation.pptx": 40858, "result.json": 3088, "slides_text.txt": 835, "slidespec.json": 2668, "source_check.json": 549, "source_material.txt": 4862, "template_info.json": 9630, "template_inheritance.json": 24641}
+
+OVERALL: PASS

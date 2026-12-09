@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="648pt" height="360pt" viewBox="0 0 648 360" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-09T15:27:22.543265</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.8.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 360 
+L 648 360 
+L 648 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 139.463632 280.273186 
+L 302.968368 191.428147 
+" clip-path="url(#p965daff857)" style="fill: none; stroke: #37474f; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 139.463632 79.726814 
+L 302.968368 168.571853 
+" clip-path="url(#p965daff857)" style="fill: none; stroke: #37474f; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 347.936 180 
+L 505.632 180 
+" clip-path="url(#p965daff857)" style="fill: none; stroke: #37474f; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 302.968368 191.428147 
+L 294.933923 191.387191 
+L 298.631265 198.191543 
+L 302.968368 191.428147 
+" clip-path="url(#p965daff857)" style="fill: none; stroke: #37474f; stroke-width: 1.4; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 302.968368 168.571853 
+L 298.631265 161.808457 
+L 294.933923 168.612809 
+L 302.968368 168.571853 
+" clip-path="url(#p965daff857)" style="fill: none; stroke: #37474f; stroke-width: 1.4; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 505.632 180 
+L 498.592 176.128 
+L 498.592 183.872 
+L 505.632 180 
+" clip-path="url(#p965daff857)" style="fill: none; stroke: #37474f; stroke-width: 1.4; stroke-linecap: square"/>
+   </g>
+   <g id="patch_2">
+    <path d="M 92.736 307.893333 
+L 144.128 307.893333 
+Q 146.944 307.893333 146.944 305.077333 
+L 146.944 278.325333 
+Q 146.944 275.509333 144.128 275.509333 
+L 92.736 275.509333 
+Q 89.92 275.509333 89.92 278.325333 
+L 89.92 305.077333 
+Q 89.92 307.893333 92.736 307.893333 
+z
+" clip-path="url(#p965daff857)" style="fill: #e0f7fa; stroke: #006064; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 286.688 196.192 
+L 361.312 196.192 
+Q 364.128 196.192 364.128 193.376 
+L 364.128 166.624 
+Q 364.128 163.808 361.312 163.808 
+L 286.688 163.808 
+Q 283.872 163.808 283.872 166.624 
+L 283.872 193.376 
+Q 283.872 196.192 286.688 196.192 
+z
+" clip-path="url(#p965daff857)" style="fill: #e0f7fa; stroke: #006064; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 81.12 196.192 
+L 155.744 196.192 
+Q 158.56 196.192 158.56 193.376 
+L 158.56 166.624 
+Q 158.56 163.808 155.744 163.808 
+L 81.12 163.808 
+Q 78.304 163.808 78.304 166.624 
+L 78.304 193.376 
+Q 78.304 196.192 81.12 196.192 
+z
+" clip-path="url(#p965daff857)" style="fill: #e0f7fa; stroke: #006064; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 77.248 84.490667 
+L 159.616 84.490667 
+Q 162.432 84.490667 162.432 81.674667 
+L 162.432 54.922667 
+Q 162.432 52.106667 159.616 52.106667 
+L 77.248 52.106667 
+Q 74.432 52.106667 74.432 54.922667 
+L 74.432 81.674667 
+Q 74.432 84.490667 77.248 84.490667 
+z
+" clip-path="url(#p965daff857)" style="fill: #e0f7fa; stroke: #006064; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 492.256 196.192 
+L 566.88 196.192 
+Q 569.696 196.192 569.696 193.376 
+L 569.696 166.624 
+Q 569.696 163.808 566.88 163.808 
+L 492.256 163.808 
+Q 489.44 163.808 489.44 166.624 
+L 489.44 193.376 
+Q 489.44 196.192 492.256 196.192 
+z
+" clip-path="url(#p965daff857)" style="fill: #e0f7fa; stroke: #006064; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #111111; font: 9px 'Microsoft YaHei', 'SimHei', 'Noto Sans CJK SC', 'Noto Sans SC', 'Source Han Sans SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: middle" x="118.432" y="294.179849" transform="rotate(-0 118.432 294.179849)">氙灯</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #111111; font: 9px 'Microsoft YaHei', 'SimHei', 'Noto Sans CJK SC', 'Noto Sans SC', 'Source Han Sans SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: middle" x="324" y="182.478516" transform="rotate(-0 324 182.478516)">石英反应器</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #111111; font: 9px 'Microsoft YaHei', 'SimHei', 'Noto Sans CJK SC', 'Noto Sans SC', 'Source Han Sans SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: middle" x="118.432" y="182.478516" transform="rotate(-0 118.432 182.478516)">磁力搅拌器</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #111111; font: 9px 'Microsoft YaHei', 'SimHei', 'Noto Sans CJK SC', 'Noto Sans SC', 'Source Han Sans SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: middle" x="118.432" y="70.777182" transform="rotate(-0 118.432 70.777182)">冷却水循环机</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #111111; font: 9px 'Microsoft YaHei', 'SimHei', 'Noto Sans CJK SC', 'Noto Sans SC', 'Source Han Sans SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: middle" x="529.568" y="182.478516" transform="rotate(-0 529.568 182.478516)">气相色谱仪</text>
+   </g>
+   <g id="text_6">
+    <text style="font: 700 11px 'Microsoft YaHei', 'SimHei', 'Noto Sans CJK SC', 'Noto Sans SC', 'Source Han Sans SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: middle" x="324" y="19.701297" transform="rotate(-0 324 19.701297)">光催化反应装置：光照—冷却—在线分析接口</text>
+   </g>
+   <g id="line2d_7">
+    <path d="M 311.328 347.552 
+L 336.672 347.552 
+" clip-path="url(#p965daff857)" style="fill: none; stroke: #37474f; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 336.672 347.552 
+" clip-path="url(#p965daff857)" style="fill: none; stroke: #37474f; stroke-width: 1.5; stroke-linecap: square"/>
+    <defs>
+     <path id="m5897a54837" d="M 3 0 
+L -3 -3 
+L -3 3 
+z
+" style="stroke: #37474f; stroke-linejoin: miter"/>
+    </defs>
+    <g clip-path="url(#p965daff857)">
+     <use xlink:href="#m5897a54837" x="336.672" y="347.552" style="fill: #37474f; stroke: #37474f; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="text_7">
+    <text style="font: 8px 'Microsoft YaHei', 'SimHei', 'Noto Sans CJK SC', 'Noto Sans SC', 'Source Han Sans SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: start" x="342.304" y="349.755125" transform="rotate(-0 342.304 349.755125)">物料/能量/接口流向</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p965daff857">
+   <rect x="7.2" y="4" width="633.6" height="352"/>
+  </clipPath>
+ </defs>
+</svg>

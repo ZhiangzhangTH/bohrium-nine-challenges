@@ -1,0 +1,44 @@
+{
+  "case_id": "case_circadian_edit_v1",
+  "title": "昼夜节律负反馈（编辑前）",
+  "generated_at": "2026-12-09T07:23:49.237954+00:00",
+  "spec_sha256": "fbc32bd53460ecba0060d63ab3f184ed5b6c3acb6b317b1c4484f0dd3942ab36",
+  "entities": [
+    {
+      "id": "clock",
+      "label": "CLOCK/BMAL1",
+      "source": "在视交叉上核中，CLOCK/BMAL1 异二聚体结合 E-box 并激活 PER2 与 CRY1 的转录"
+    },
+    {
+      "id": "per2",
+      "label": "PER2",
+      "source": "在视交叉上核中，CLOCK/BMAL1 异二聚体结合 E-box 并激活 PER2 与 CRY1 的转录"
+    },
+    {
+      "id": "cry1",
+      "label": "CRY1",
+      "source": "在视交叉上核中，CLOCK/BMAL1 异二聚体结合 E-box 并激活 PER2 与 CRY1 的转录"
+    }
+  ],
+  "relationships": [
+    {
+      "from": "clock",
+      "to": "per2",
+      "type": "activates",
+      "source": "在视交叉上核中，CLOCK/BMAL1 异二聚体结合 E-box 并激活 PER2 与 CRY1 的转录"
+    },
+    {
+      "from": "clock",
+      "to": "cry1",
+      "type": "activates",
+      "source": "在视交叉上核中，CLOCK/BMAL1 异二聚体结合 E-box 并激活 PER2 与 CRY1 的转录"
+    },
+    {
+      "from": "per2",
+      "to": "clock",
+      "type": "inhibits",
+      "source": "PER2–CRY1 复合物进入细胞核并抑制 CLOCK/BMAL1 的转录活性，构成负反馈环"
+    }
+  ],
+  "renderer": "render_schematic.py"
+}

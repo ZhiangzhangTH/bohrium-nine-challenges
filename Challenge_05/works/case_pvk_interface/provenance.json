@@ -1,0 +1,72 @@
+{
+  "case_id": "case_pvk_interface",
+  "title": "界面钝化路径：从分子设计到器件寿命（钙钛矿电池演示）",
+  "generated_at": "2026-12-09T07:14:43.190795+00:00",
+  "renderer": "render_abstract.py",
+  "spec_sha256": "e8783ef59af81cdebc53c0440ef0fc5ce8dd788723e64046000367eaf259abe8",
+  "layout": {
+    "cols": 3,
+    "rows": 2,
+    "width_in": 9.0,
+    "height_in": 6.0,
+    "dpi": 300
+  },
+  "panels": [
+    {
+      "id": "Q1",
+      "role": "问题",
+      "title": "湿热下的效率衰减",
+      "source": "[S1 问题]",
+      "points_total": 3,
+      "points_rendered": 3,
+      "truncated": false
+    },
+    {
+      "id": "M1",
+      "role": "方法",
+      "title": "双添加剂分子设计",
+      "source": "[S2 方法]",
+      "points_total": 3,
+      "points_rendered": 3,
+      "truncated": false
+    },
+    {
+      "id": "I1",
+      "role": "界面",
+      "title": "界面表征",
+      "source": "[S3 界面]",
+      "points_total": 3,
+      "points_rendered": 3,
+      "truncated": false
+    },
+    {
+      "id": "R1",
+      "role": "结果",
+      "title": "效率与寿命",
+      "source": "[S4 结果]",
+      "points_total": 3,
+      "points_rendered": 3,
+      "truncated": false
+    },
+    {
+      "id": "V1",
+      "role": "验证",
+      "title": "重复性与稳定性",
+      "source": "[S5 验证]",
+      "points_total": 3,
+      "points_rendered": 3,
+      "truncated": false
+    },
+    {
+      "id": "C1",
+      "role": "结论",
+      "title": "机制与应用",
+      "source": "[S6 结论]",
+      "points_total": 3,
+      "points_rendered": 3,
+      "truncated": false
+    }
+  ],
+  "truncation": [],
+  "max_points_per_panel": 4
+}

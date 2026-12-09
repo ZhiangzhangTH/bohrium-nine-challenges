@@ -1,0 +1,146 @@
+{
+  "case_id": "case_alphafold3",
+  "title": "AlphaFold 3：统一框架下的生物分子复合物结构预测",
+  "subtitle": "Abramson et al., Nature 630, 493–500 (2024) · DOI 10.1038/s41586-024-07487-w",
+  "source_paper": {
+    "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+    "authors": "Josh Abramson, Jonas Adler, Jack Dunger, Richard Evans, Tim Green, Alexander Pritzel, Olaf Ronneberger, Lindsay Willmore, Andrew J. Ballard, Joshua Bambrick, Sebastian W. Bodenstein, David A. Evans, Chia-Chun Hung, Michael O'Neill, David Reiman, Kathryn Tunyasuvunakool, Zachary Wu, Akvilė Žemgulytė, Eirini Arvaniti, Charles Beattie, Ottavia Bertolli, Alex Bridgland, Alexey Cherepanov, Miles Congreve, Alexander I. Cowen-Rivers, Andrew Cowie, Michael Figurnov, Fabian B. Fuchs, Hannah Gladman, Rishub Jain, Yousuf A. Khan, Caroline M. R. Low, Kuba Perlin, Anna Potapenko, Pascal Savy, Sukhdeep Singh, Adrian Stecula, Ashok Thillaisundaram, Catherine Tong, Sergei Yakneen, Ellen D. Zhong, Michal Zielinski, Augustin Žídek, Volodymyr Zykov, Isabel B. Gammons, and Demis Hassabis",
+    "venue": "Nature 630, 493–500 (2024)",
+    "doi": "10.1038/s41586-024-07487-w",
+    "url": "https://www.nature.com/articles/s41586-024-07487-w"
+  },
+  "template": {
+    "file": "../_fixtures/template.pptx",
+    "master": { "index": 0, "name": "学术汇报母版" },
+    "cover_layout": { "name": "封面版式" },
+    "section_layout": { "name": "章节版式" },
+    "content_layout": { "name": "内容版式" },
+    "two_column_layout": { "name": "双栏版式" },
+    "placeholder_targets": {
+      "title": { "idx": 0, "type": "TITLE" },
+      "subtitle": { "idx": 1, "type": "SUBTITLE" },
+      "body": { "idx": 1, "type": "BODY" },
+      "body_right": { "idx": 2, "type": "BODY" },
+      "footer": { "idx": 11, "type": "FOOTER" },
+      "slide_number": { "idx": 12, "type": "SLIDE_NUMBER" }
+    },
+    "footer_text": "AlphaFold 3 · Nature 630:493–500 (2024) · DOI 10.1038/s41586-024-07487-w",
+    "slide_number_on_cover": false
+  },
+  "type_scale": {
+    "title_pt": 30,
+    "body_pt": 18,
+    "body2_pt": 16,
+    "subtitle_pt": 18,
+    "footer_pt": 10,
+    "min_body_pt": 14
+  },
+  "slides": [
+    {
+      "kind": "content",
+      "layout": "内容版式",
+      "title": "研究问题：复合物预测仍是碎片化任务",
+      "bullets": [
+        "多数预测器高度专门化，只覆盖单一相互作用类型，无法处理含多类实体的通用复合物（Introduction）",
+        "蛋白–配体：经典对接依赖口袋等特权信息，真实盲对接场景不可用（PoseBusters，428 个结构）",
+        "蛋白–核酸：需与核酸专用预测器逐类比较（Fig. 1c）",
+        "抗体–抗原：相对 AlphaFold-Multimer v.2.3 仍有明显差距（Fig. 1c）"
+      ],
+      "notes": "先立问题：不是“再做一个结构预测器”，而是把蛋白、核酸、小分子、离子放进同一个框架。428 是 PoseBusters 评估集的规模，不是训练集。",
+      "footer": "AlphaFold 3 · 研究问题 · Nature 630:493–500 (2024)",
+      "source": "Abramson et al. 2024, Nature 630:493–500, Introduction (p.1)"
+    },
+    {
+      "kind": "section",
+      "layout": "章节版式",
+      "title": "方法与证据：一个主干，一个扩散模块",
+      "bullets": [
+        "Pairformer 主干 → 原子级扩散模块 → 置信度校准",
+        "评估：PoseBusters（蛋白–配体）、PDB 近期集合、CASP15 RNA"
+      ],
+      "notes": "过渡页只交代讲解顺序，不引入新结论。",
+      "footer": "AlphaFold 3 · 方法总览 · Nature 630:493–500 (2024)",
+      "source": "Abramson et al. 2024, Nature 630:493–500, Methods (structure overview)"
+    },
+    {
+      "kind": "two_column",
+      "layout": "双栏版式",
+      "title": "方法：Pairformer 主干 + 原子级扩散",
+      "columns": {
+        "left": [
+          "主干 48 个 block；pair 表示 c = 128，single 表示 c = 384（Fig. 2a）",
+          "扩散模块直接作用于原始原子坐标，不用旋转框架或等变处理（Fig. 2b）",
+          "训练目标：对加噪坐标去噪，迫使网络学习多尺度结构（Fig. 2b）"
+        ],
+        "right": [
+          "输入覆盖蛋白序列、核酸、小分子与离子（Abstract）",
+          "输出是原子坐标的分布，可多次采样并排序（Fig. 2b）",
+          "pLDDT / PAE / ipTM 等置信度与真实精度校准（Fig. 4）"
+        ]
+      },
+      "notes": "左栏讲结构，右栏讲输入输出与置信度。强调“统一”来自表示与扩散，而不是为每类任务写专用头。",
+      "footer": "AlphaFold 3 · 方法 · Nature 630:493–500 (2024)",
+      "source": "Abramson et al. 2024, Nature 630:493–500, Methods / Fig. 2a–b"
+    },
+    {
+      "kind": "content",
+      "layout": "内容版式",
+      "title": "关键结果：PoseBusters 上的蛋白–配体预测",
+      "bullets": [
+        "评估集：2021 年后发布到 PDB 的 428 个蛋白–配体结构（PoseBusters）",
+        "判定标准：口袋对齐后配体 r.m.s.d. < 2 Å 记为成功",
+        "相对 Vina 等经典对接显著更优（Fisher 精确检验，P = 2.27 × 10−13）",
+        "相对 RoseTTAFold All-Atom 亦显著更优（P = 4.45 × 10−25）",
+        "注意：经典对接使用了口袋等特权信息，AF3 未使用结构输入"
+      ],
+      "notes": "这一页只讲蛋白–配体。强调比较条件：基线可以使用特权信息，AF3 不使用结构输入仍然更优。",
+      "footer": "AlphaFold 3 · 主要结果 · Nature 630:493–500 (2024)",
+      "source": "Abramson et al. 2024, Nature 630:493–500, Results: PoseBusters (Fig. 1c)"
+    },
+    {
+      "kind": "two_column",
+      "layout": "双栏版式",
+      "title": "限制：物理合理性与构象覆盖",
+      "columns": {
+        "left": [
+          "手性违规率 4.4%，排名公式已加入手性惩罚仍未消除",
+          "原子重叠主要出现在 > 100 个核苷酸且 > 2,000 个残基的蛋白–核酸复合物",
+          "构象覆盖有限：cereblon 的 apo 与 holo 都被预测为闭合构象（Fig. 5c）"
+        ],
+        "right": [
+          "单残基聚糖成功率 46.1%（n = 167），多残基 42.1%（n = 131）",
+          "RNA 单体未超过 CASP15 人机协作最佳提交 AIchemy_RNA2（Fig. 1c）",
+          "核孔复合物仍有 1,854 个未解析残基（PDB 7F60，Fig. 5d）"
+        ]
+      },
+      "notes": "限制不是点缀：手性、原子重叠、构象多样性是三类不同的失败模式，分别对应不同的下游风险。",
+      "footer": "AlphaFold 3 · 限制 · Nature 630:493–500 (2024)",
+      "source": "Abramson et al. 2024, Nature 630:493–500, Results / Fig. 5c–e"
+    },
+    {
+      "kind": "content",
+      "layout": "内容版式",
+      "title": "结论：一个框架覆盖多数生物分子类别",
+      "bullets": [
+        "蛋白–配体、蛋白–核酸、抗体–抗原三类接口均受益（Abstract）",
+        "示例：7PZB 全复合物 LDDT 82.8、GDT 90.1（Fig. 1a）",
+        "示例：7PNM 4,665 个残基，LDDT 83.0、GDT 83.1（Fig. 1b）",
+        "剩余风险集中在手性、原子重叠与构象覆盖，仍需实验验证（Fig. 5）"
+      ],
+      "notes": "收束：统一框架的价值在“跨类别可用”，而不是每个 benchmark 都第一；RNA 一类就没有超过人机协作最佳提交。",
+      "footer": "AlphaFold 3 · 结论 · Nature 630:493–500 (2024)",
+      "source": "Abramson et al. 2024, Nature 630:493–500, Abstract / Fig. 1a–b"
+    }
+  ],
+  "output_contract": {
+    "presentation.pptx": "可编辑演示件：内容写入真实版式占位符（TITLE idx0 / BODY idx1-2 / FOOTER idx11 / SLIDE_NUMBER idx12）",
+    "template_inheritance.json": "逐页回读证据：版式名 → 占位符 idx → 内容映射，is_placeholder/继承位置/页脚来源",
+    "evidence.json": "逐页 source 映射（页内内容可回溯到论文图/表）",
+    "slides_text.txt": "逐页文本快照（回读自 pptx）",
+    "template_info.json": "inspect_template.py 解析出的母版/版式/占位符结构",
+    "source_check.json": "verify_sources.py 来源锚定检查",
+    "preflight.json": "validate_outputs.py 结构一致性预检",
+    "result.json": "assemble_result.py 汇总结果（status 由校验决定）",
+    "limits": "本机无 soffice/LibreOffice：pptx→PDF/PNG 渲染一致性未验证（renderer_available=false）"
+  }
+}

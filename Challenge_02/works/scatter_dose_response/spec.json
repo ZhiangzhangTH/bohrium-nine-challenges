@@ -1,0 +1,96 @@
+{
+  "case_id": "v3_scatter_dose_response",
+  "chart_type": "scatter",
+  "title": "剂量-抑制率关系",
+  "xlabel": "浓度 (ug/mL)",
+  "ylabel": "抑制率 (%)",
+  "data": {
+    "categories": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10",
+      "12"
+    ],
+    "series": [
+      {
+        "name": "compound-A",
+        "values": [
+          6.1,
+          12.4,
+          23.8,
+          35.2,
+          44.7,
+          52.3
+        ],
+        "source": "Table S3 | dose_response | compound-A_inhibition | 2,4,6,8,10,12 ug/mL"
+      },
+      {
+        "name": "compound-B",
+        "values": [
+          3.2,
+          7.9,
+          15.6,
+          24.1,
+          31.8,
+          39.5
+        ],
+        "source": "Table S3 | dose_response | compound-B_inhibition | 2,4,6,8,10,12 ug/mL"
+      }
+    ]
+  },
+  "entities": [
+    {
+      "id": "series_compound_A",
+      "label": "compound-A",
+      "kind": "series",
+      "source": "Table S3 | dose_response | compound-A_inhibition | 2,4,6,8,10,12 ug/mL"
+    },
+    {
+      "id": "series_compound_B",
+      "label": "compound-B",
+      "kind": "series",
+      "source": "Table S3 | dose_response | compound-B_inhibition | 2,4,6,8,10,12 ug/mL"
+    }
+  ],
+  "relationships": [],
+  "data_mapping": [
+    {
+      "glyph": "point_position",
+      "series": "compound-A",
+      "field": "inhibition_%",
+      "categories": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "10",
+        "12"
+      ],
+      "source": "Table S3 | dose_response | compound-A_inhibition | 2,4,6,8,10,12 ug/mL"
+    },
+    {
+      "glyph": "point_position",
+      "series": "compound-B",
+      "field": "inhibition_%",
+      "categories": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "10",
+        "12"
+      ],
+      "source": "Table S3 | dose_response | compound-B_inhibition | 2,4,6,8,10,12 ug/mL"
+    }
+  ],
+  "export": {
+    "width_in": 5.8,
+    "height_in": 4.2,
+    "dpi": 300
+  },
+  "n_entities": 2,
+  "n_relationships": 0,
+  "notes": "concentrations are evenly spaced by 2 ug/mL, so categorical positions are proportional to dose"
+}

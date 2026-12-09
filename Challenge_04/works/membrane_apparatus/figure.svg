@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="648pt" height="331.2pt" viewBox="0 0 648 331.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-09T15:27:19.775150</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.8.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 331.2 
+L 648 331.2 
+L 648 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 117.081739 165.6 
+L 223.175652 165.6 
+" clip-path="url(#pd7da3364fd)" style="fill: none; stroke: #37474f; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 270.953043 165.6 
+L 377.046957 165.6 
+" clip-path="url(#pd7da3364fd)" style="fill: none; stroke: #37474f; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 422.321846 176.24427 
+L 533.420763 231.540078 
+" clip-path="url(#pd7da3364fd)" style="fill: none; stroke: #37474f; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 422.321846 154.95573 
+L 533.420763 99.659922 
+" clip-path="url(#pd7da3364fd)" style="fill: none; stroke: #37474f; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 223.175652 165.6 
+L 216.149565 161.735652 
+L 216.149565 169.464348 
+L 223.175652 165.6 
+" clip-path="url(#pd7da3364fd)" style="fill: none; stroke: #37474f; stroke-width: 1.4; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 377.046957 165.6 
+L 370.02087 161.735652 
+L 370.02087 169.464348 
+L 377.046957 165.6 
+" clip-path="url(#pd7da3364fd)" style="fill: none; stroke: #37474f; stroke-width: 1.4; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 533.420763 231.540078 
+L 528.852573 224.949879 
+L 525.408838 231.868941 
+L 533.420763 231.540078 
+" clip-path="url(#pd7da3364fd)" style="fill: none; stroke: #37474f; stroke-width: 1.4; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 533.420763 99.659922 
+L 525.408838 99.331059 
+L 528.852573 106.250121 
+L 533.420763 99.659922 
+" clip-path="url(#pd7da3364fd)" style="fill: none; stroke: #37474f; stroke-width: 1.4; stroke-linecap: square"/>
+   </g>
+   <g id="patch_2">
+    <path d="M 55.954783 181.76 
+L 130.431304 181.76 
+Q 133.241739 181.76 133.241739 178.949565 
+L 133.241739 152.250435 
+Q 133.241739 149.44 130.431304 149.44 
+L 55.954783 149.44 
+Q 53.144348 149.44 53.144348 152.250435 
+L 53.144348 178.949565 
+Q 53.144348 181.76 55.954783 181.76 
+z
+" clip-path="url(#pd7da3364fd)" style="fill: #e0f7fa; stroke: #006064; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 217.554783 181.76 
+L 276.573913 181.76 
+Q 279.384348 181.76 279.384348 178.949565 
+L 279.384348 152.250435 
+Q 279.384348 149.44 276.573913 149.44 
+L 217.554783 149.44 
+Q 214.744348 149.44 214.744348 152.250435 
+L 214.744348 178.949565 
+Q 214.744348 181.76 217.554783 181.76 
+z
+" clip-path="url(#pd7da3364fd)" style="fill: #e0f7fa; stroke: #006064; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 363.697391 181.76 
+L 438.173913 181.76 
+Q 440.984348 181.76 440.984348 178.949565 
+L 440.984348 152.250435 
+Q 440.984348 149.44 438.173913 149.44 
+L 363.697391 149.44 
+Q 360.886957 149.44 360.886957 152.250435 
+L 360.886957 178.949565 
+Q 360.886957 181.76 363.697391 181.76 
+z
+" clip-path="url(#pd7da3364fd)" style="fill: #e0f7fa; stroke: #006064; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 513.704348 258.344348 
+L 595.909565 258.344348 
+Q 598.72 258.344348 598.72 255.533913 
+L 598.72 228.834783 
+Q 598.72 226.024348 595.909565 226.024348 
+L 513.704348 226.024348 
+Q 510.893913 226.024348 510.893913 228.834783 
+L 510.893913 255.533913 
+Q 510.893913 258.344348 513.704348 258.344348 
+z
+" clip-path="url(#pd7da3364fd)" style="fill: #e0f7fa; stroke: #006064; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 513.704348 105.175652 
+L 595.909565 105.175652 
+Q 598.72 105.175652 598.72 102.365217 
+L 598.72 75.666087 
+Q 598.72 72.855652 595.909565 72.855652 
+L 513.704348 72.855652 
+Q 510.893913 72.855652 510.893913 75.666087 
+L 510.893913 102.365217 
+Q 510.893913 105.175652 513.704348 105.175652 
+z
+" clip-path="url(#pd7da3364fd)" style="fill: #e0f7fa; stroke: #006064; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #111111; font: 9px 'Microsoft YaHei', 'SimHei', 'Noto Sans CJK SC', 'Noto Sans SC', 'Source Han Sans SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: middle" x="93.193043" y="168.078516" transform="rotate(-0 93.193043 168.078516)">原料液储罐</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #111111; font: 9px 'Microsoft YaHei', 'SimHei', 'Noto Sans CJK SC', 'Noto Sans SC', 'Source Han Sans SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: middle" x="247.064348" y="168.078516" transform="rotate(-0 247.064348 168.078516)">蠕动泵</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #111111; font: 9px 'Microsoft YaHei', 'SimHei', 'Noto Sans CJK SC', 'Noto Sans SC', 'Source Han Sans SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: middle" x="400.935652" y="168.078516" transform="rotate(-0 400.935652 168.078516)">超滤膜组件</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #111111; font: 9px 'Microsoft YaHei', 'SimHei', 'Noto Sans CJK SC', 'Noto Sans SC', 'Source Han Sans SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: middle" x="554.806957" y="244.662863" transform="rotate(-0 554.806957 244.662863)">渗透液收集瓶</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #111111; font: 9px 'Microsoft YaHei', 'SimHei', 'Noto Sans CJK SC', 'Noto Sans SC', 'Source Han Sans SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: middle" x="554.806957" y="91.494168" transform="rotate(-0 554.806957 91.494168)">浓缩液收集瓶</text>
+   </g>
+   <g id="text_6">
+    <text style="font: 700 11px 'Microsoft YaHei', 'SimHei', 'Noto Sans CJK SC', 'Noto Sans SC', 'Source Han Sans SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: middle" x="324" y="19.676253" transform="rotate(-0 324 19.676253)">膜分离评价装置：进料与渗透/截留双出口</text>
+   </g>
+   <g id="line2d_9">
+    <path d="M 311.353043 318.768696 
+L 336.646957 318.768696 
+" clip-path="url(#pd7da3364fd)" style="fill: none; stroke: #37474f; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_10">
+    <path d="M 336.646957 318.768696 
+" clip-path="url(#pd7da3364fd)" style="fill: none; stroke: #37474f; stroke-width: 1.5; stroke-linecap: square"/>
+    <defs>
+     <path id="m48ca132b51" d="M 3 0 
+L -3 -3 
+L -3 3 
+z
+" style="stroke: #37474f; stroke-linejoin: miter"/>
+    </defs>
+    <g clip-path="url(#pd7da3364fd)">
+     <use xlink:href="#m48ca132b51" x="336.646957" y="318.768696" style="fill: #37474f; stroke: #37474f; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="text_7">
+    <text style="font: 8px 'Microsoft YaHei', 'SimHei', 'Noto Sans CJK SC', 'Noto Sans SC', 'Source Han Sans SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: start" x="342.267826" y="320.971821" transform="rotate(-0 342.267826 320.971821)">物料/接口流向</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pd7da3364fd">
+   <rect x="7.826087" y="4" width="632.347826" height="323.2"/>
+  </clipPath>
+ </defs>
+</svg>

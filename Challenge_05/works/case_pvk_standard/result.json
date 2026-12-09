@@ -1,0 +1,105 @@
+{
+  "case_id": "case_pvk_standard",
+  "status": "complete",
+  "all_pass": true,
+  "all_anchored": true,
+  "files": {
+    "figure.svg": "figure.svg",
+    "figure.png": "figure.png",
+    "figure.pdf": "figure.pdf",
+    "provenance.json": "provenance.json",
+    "preflight.json": "preflight.json",
+    "source_check.json": "source_check.json"
+  },
+  "counts": {
+    "n_panels": 4
+  },
+  "roles": [
+    "问题",
+    "方法",
+    "结果",
+    "结论"
+  ],
+  "layout": {
+    "cols": 4,
+    "rows": 1,
+    "width_in": 8.5,
+    "height_in": 5.0,
+    "dpi": 300
+  },
+  "truncated_panels": [],
+  "verification": [
+    {
+      "name": "figure.svg exists",
+      "pass": true,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "figure.png exists",
+      "pass": true,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "figure.pdf exists",
+      "pass": true,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "provenance.json exists",
+      "pass": true,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "SVG has editable <text> for panels",
+      "pass": true,
+      "required": ">= 9",
+      "measured": 21
+    },
+    {
+      "name": "four elements present (problem/method/result/conclusion)",
+      "pass": true,
+      "required": "4 roles",
+      "measured": "all present"
+    },
+    {
+      "name": "PNG DPI >= requested",
+      "pass": true,
+      "required": 300,
+      "measured": 300
+    },
+    {
+      "name": "PNG structurally complete (IEND)",
+      "pass": true,
+      "required": true,
+      "measured": "complete"
+    },
+    {
+      "name": "PDF structurally complete (%%EOF)",
+      "pass": true,
+      "required": true,
+      "measured": "complete"
+    },
+    {
+      "name": "points>4 truncation recorded in provenance",
+      "pass": true,
+      "required": "all truncated panels logged",
+      "measured": "ok"
+    }
+  ],
+  "source_anchoring": {
+    "case_id": "case_pvk_standard",
+    "n_checked": 4,
+    "n_problems": 0,
+    "all_anchored": true,
+    "problems": [],
+    "n_numbers": 16,
+    "numbers_all_anchored": true,
+    "numbers_unanchored": [],
+    "strict_numbers": true,
+    "note": "mechanical anchoring check only; not scientific certification. all_anchored covers source strings; numbers_all_anchored covers numeric tokens in panel points."
+  }
+}

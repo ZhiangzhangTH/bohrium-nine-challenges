@@ -1,0 +1,376 @@
+{
+  "version": "v3",
+  "cases": [
+    {
+      "case": "case_autophagy",
+      "case_id": "case_autophagy_v3",
+      "spec_sha256": "489d980fab5b6fb816a61694c7d9e60b10826a23a274975289e4f613e9cefd0a",
+      "exits": {
+        "verify_sources": 0,
+        "render_schematic": 0,
+        "validate_outputs": 0,
+        "assemble_result": 0
+      },
+      "expected_exits": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "complete",
+      "all_pass": true,
+      "all_anchored": true,
+      "n_entities": 7,
+      "n_relationships": 6,
+      "layout": {
+        "distinct_x": 6,
+        "distinct_y": 3,
+        "min_box_gap_in": 0.1417,
+        "boxes_out_of_canvas": [],
+        "canvas_in": [
+          10.0,
+          5.0
+        ]
+      },
+      "files": {
+        "figure.svg": {
+          "exists": true,
+          "bytes": 13657,
+          "sha256": "4358750e388392fc6d058d7e379f31b87a71742a4213faaa167ca0c7fba3bf5e"
+        },
+        "figure.png": {
+          "exists": true,
+          "bytes": 106202,
+          "sha256": "8409c3d061e0af84c30b341b75a4c89c614ef9bddf3e2035f2b03f57f3689e48"
+        },
+        "figure.pdf": {
+          "exists": true,
+          "bytes": 26185,
+          "sha256": "a743f4b52cdc9e2cc7bee14a90ca513b8ab0f39c278c313a680f232c3e95d68f"
+        },
+        "provenance.json": {
+          "exists": true,
+          "bytes": 2225,
+          "sha256": "eca25f867023d7ad730fc9b8774316655a0bc44bbbd4b6ba94b9465642219661"
+        },
+        "preflight.json": {
+          "exists": true,
+          "bytes": 1418,
+          "sha256": "d4cdfd3f0e36503069379d38ecd667edb19d41d358d392e71e149ae0d718d6c4"
+        },
+        "source_check.json": {
+          "exists": true,
+          "bytes": 404,
+          "sha256": "83852c6c9e2ec8fe619a5d49b1ee664fd7310845f8298027a91cf51b8db7b7ae"
+        },
+        "result.json": {
+          "exists": true,
+          "bytes": 2548,
+          "sha256": "9f7e5fb0603568a3920a86fd74b060dbc9788b961c79efa1fe6bbaac080eabf0"
+        }
+      },
+      "checks": {
+        "exits_match": true,
+        "status_match": true,
+        "case_id_match": true,
+        "all_pass_match": true,
+        "all_anchored_match": true,
+        "all_files_present": true,
+        "result_has_output_contract": true,
+        "source_anchoring_block": true,
+        "spec_sha_differs_from_v2": true
+      },
+      "pass": true
+    },
+    {
+      "case": "case_circadian",
+      "case_id": "case_circadian_v3",
+      "spec_sha256": "c4472749f803586049f17deb28fc72c69604205adc20bf78cb9915954c94f33a",
+      "exits": {
+        "verify_sources": 0,
+        "render_schematic": 0,
+        "validate_outputs": 0,
+        "assemble_result": 0
+      },
+      "expected_exits": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "complete",
+      "all_pass": true,
+      "all_anchored": true,
+      "n_entities": 5,
+      "n_relationships": 6,
+      "layout": {
+        "distinct_x": 5,
+        "distinct_y": 5,
+        "min_box_gap_in": 1.9712,
+        "boxes_out_of_canvas": [
+          "clock",
+          "cry1",
+          "nucleus"
+        ],
+        "canvas_in": [
+          8.0,
+          6.0
+        ]
+      },
+      "files": {
+        "figure.svg": {
+          "exists": true,
+          "bytes": 11314,
+          "sha256": "9bedbb83a11850678712d0d0e16981f21482926190f97c16a673cf3a3117caab"
+        },
+        "figure.png": {
+          "exists": true,
+          "bytes": 153373,
+          "sha256": "2edd26a72204dc9e9e2f71228314fd10185e600b7470ef8cc8cd1cfaeb78285a"
+        },
+        "figure.pdf": {
+          "exists": true,
+          "bytes": 21718,
+          "sha256": "3ce62ffe523819384de496d4a31f28bc4fdfe003376bb2d55acfd9319277fd66"
+        },
+        "provenance.json": {
+          "exists": true,
+          "bytes": 2309,
+          "sha256": "b95e4c83cba9df56287b42df90191c622d0506dcfaa3ba5c471c9e7a54f547e9"
+        },
+        "preflight.json": {
+          "exists": true,
+          "bytes": 1418,
+          "sha256": "683b9622aeca239a050e2e8ce6d92b500698df6c197322351c26be5853390757"
+        },
+        "source_check.json": {
+          "exists": true,
+          "bytes": 404,
+          "sha256": "309c63b4150248ba7ea7edf8d067c6e61e039887a4e749bfeb25ef0cd4fa47f2"
+        },
+        "result.json": {
+          "exists": true,
+          "bytes": 2548,
+          "sha256": "03ab9530c7c39e5b27597f0d73f31507fafbdcc0b8ef9af85cb05aaeec13da8f"
+        }
+      },
+      "checks": {
+        "exits_match": true,
+        "status_match": true,
+        "case_id_match": true,
+        "all_pass_match": true,
+        "all_anchored_match": true,
+        "all_files_present": true,
+        "result_has_output_contract": true,
+        "source_anchoring_block": true,
+        "spec_sha_differs_from_v2": true
+      },
+      "pass": true
+    },
+    {
+      "case": "case_er_stress",
+      "case_id": "case_er_stress_v3",
+      "spec_sha256": "b5668b5e7393953a0467f078e944bdaf9bf79d416a9c7164e020498b80286f73",
+      "exits": {
+        "verify_sources": 0,
+        "render_schematic": 0,
+        "validate_outputs": 0,
+        "assemble_result": 0
+      },
+      "expected_exits": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "complete",
+      "all_pass": true,
+      "all_anchored": true,
+      "n_entities": 9,
+      "n_relationships": 9,
+      "layout": {
+        "distinct_x": 5,
+        "distinct_y": 5,
+        "min_box_gap_in": 0.707,
+        "boxes_out_of_canvas": [],
+        "canvas_in": [
+          9.0,
+          5.0
+        ]
+      },
+      "files": {
+        "figure.svg": {
+          "exists": true,
+          "bytes": 14348,
+          "sha256": "4f18df37e9e87f4089aafe54d39f6ed24be52e95691f7fc6b786827ce876287e"
+        },
+        "figure.png": {
+          "exists": true,
+          "bytes": 144005,
+          "sha256": "59efc2c20e43f8ffdae1cbc18514feb5100c193c030bc765ef770d640dfcc3ec"
+        },
+        "figure.pdf": {
+          "exists": true,
+          "bytes": 25381,
+          "sha256": "ca80b12ba2c4cc5def9d41dc0e2c44d41c722bead823239899670cf40da30847"
+        },
+        "provenance.json": {
+          "exists": true,
+          "bytes": 2837,
+          "sha256": "bef1f0c10d05551dac5c09c1cec214ee8e79f96cd446402d010a88ad2bbb48a6"
+        },
+        "preflight.json": {
+          "exists": true,
+          "bytes": 1418,
+          "sha256": "9f520d3469aa8c3539727a55467202f7f67f2e315be4f2491718ca54ffe6d864"
+        },
+        "source_check.json": {
+          "exists": true,
+          "bytes": 404,
+          "sha256": "f253be6ca27dae7f2f949bfca75ce0f65889b645dc38424b1391e6fdfdd7b5e9"
+        },
+        "result.json": {
+          "exists": true,
+          "bytes": 2548,
+          "sha256": "c3ecf06288517138b3ada93c8162f25c4eaa1986511b778642b5aa24981cad42"
+        }
+      },
+      "checks": {
+        "exits_match": true,
+        "status_match": true,
+        "case_id_match": true,
+        "all_pass_match": true,
+        "all_anchored_match": true,
+        "all_files_present": true,
+        "result_has_output_contract": true,
+        "source_anchoring_block": true,
+        "spec_sha_differs_from_v2": true
+      },
+      "pass": true
+    },
+    {
+      "case": "case_negative_unsourced",
+      "case_id": "case_negative_unsourced_v3",
+      "spec_sha256": "93bcf22f5a4f7e689ed477767963749a3f939c1ac43d1682da5738e7457cfa3a",
+      "exits": {
+        "verify_sources": 1,
+        "render_schematic": 0,
+        "validate_outputs": 1,
+        "assemble_result": 0
+      },
+      "expected_exits": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "status": "partial",
+      "all_pass": false,
+      "all_anchored": false,
+      "n_entities": 3,
+      "n_relationships": 2,
+      "layout": {
+        "distinct_x": 3,
+        "distinct_y": 1,
+        "min_box_gap_in": 1.2633,
+        "boxes_out_of_canvas": [],
+        "canvas_in": [
+          7.0,
+          4.5
+        ]
+      },
+      "files": {
+        "figure.svg": {
+          "exists": true,
+          "bytes": 6747,
+          "sha256": "21ce7de80f053091c8bb078b8160c5f282a48ce8c059eb956e8702ab1ee7f7e8"
+        },
+        "figure.png": {
+          "exists": true,
+          "bytes": 52277,
+          "sha256": "b5ec7665798ddaa201d4054f8251f9fe28eae9d743b53102f8662c8a310b35b5"
+        },
+        "figure.pdf": {
+          "exists": true,
+          "bytes": 15948,
+          "sha256": "09c29d3c02c90bca8633a2d8f0791006c548f6a19899ff3b20e064152a6815c8"
+        },
+        "provenance.json": {
+          "exists": true,
+          "bytes": 934,
+          "sha256": "e2baaef0074a6b0293feca9debd6710122a35cf36b21a5a9aca292a7f65d8970"
+        },
+        "preflight.json": {
+          "exists": true,
+          "bytes": 1427,
+          "sha256": "4c78bfbc98002c595c7e5b19d1736893d25c3bb9f634ca324189d2f126170a20"
+        },
+        "source_check.json": {
+          "exists": true,
+          "bytes": 531,
+          "sha256": "30b840313d5dcd70dc0377058faeb4791116a49003a302b803fa057b0516f27a"
+        },
+        "result.json": {
+          "exists": true,
+          "bytes": 2766,
+          "sha256": "7a672e9e1b2dbfa73cc447f389d0fc3074a89b9357a510f0311288487c15e002"
+        }
+      },
+      "checks": {
+        "exits_match": true,
+        "status_match": true,
+        "case_id_match": true,
+        "all_pass_match": true,
+        "all_anchored_match": true,
+        "all_files_present": true,
+        "result_has_output_contract": true,
+        "source_anchoring_block": true,
+        "spec_sha_differs_from_v2": true,
+        "limits_present": true
+      },
+      "pass": true
+    }
+  ],
+  "all_expected": true,
+  "edit_demo": {
+    "note": "编辑只改变 spec（实体/关系），由同一渲染器重绘；来源字符串均可在 material.txt 回溯。",
+    "spec_sha256_before": "fbc32bd53460ecba0060d63ab3f184ed5b6c3acb6b317b1c4484f0dd3942ab36",
+    "spec_sha256_after": "fcb66114f3f2d7f5da9b68f67009bb75da3ffb486a6c9f92a27fe997a8076620",
+    "spec_changed": true,
+    "entities_added": [
+      "nucleus",
+      "per_cry"
+    ],
+    "entities_removed": [],
+    "relationships_added": [
+      "cry1->per_cry:binds",
+      "per2->per_cry:binds",
+      "per_cry->clock:inhibits",
+      "per_cry->nucleus:translocates"
+    ],
+    "relationships_removed": [
+      "per2->clock:inhibits"
+    ],
+    "reason": "材料说明抑制活性由 PER2–CRY1 复合物执行；编辑前直接画成 PER2 抑制 CLOCK/BMAL1，编辑后插入复合物与核转位节点，方向与原文一致。",
+    "before": {
+      "exits": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "complete",
+      "check_pass": true
+    },
+    "after": {
+      "exits": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "complete",
+      "check_pass": true
+    }
+  }
+}

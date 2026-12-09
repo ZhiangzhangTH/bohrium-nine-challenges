@@ -1,0 +1,16 @@
+{
+  "case_id": "v3_negative_missing_source",
+  "title": "负例：实体来源缺失",
+  "generated_at": "2026-12-09T07:20:05.227810+00:00",
+  "spec_sha256": "29ce76679c4cdf32e7ee40e8ab248f100f431a1a356999282e7758b100b77b69",
+  "entities": [
+    {
+      "id": "series_APX",
+      "label": "APX",
+      "source": "UNSPECIFIED"
+    }
+  ],
+  "relationships": [],
+  "renderer": "render_chart.py",
+  "chart_type": "bar"
+}

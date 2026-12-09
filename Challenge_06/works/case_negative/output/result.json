@@ -1,0 +1,85 @@
+{
+  "case_id": "ch06_case_negative_v3",
+  "status": "partial",
+  "all_pass": false,
+  "all_anchored": false,
+  "files": {
+    "presentation.pptx": "presentation.pptx",
+    "evidence.json": "evidence.json",
+    "preflight.json": "preflight.json",
+    "source_check.json": "source_check.json"
+  },
+  "counts": {
+    "n_slides": 4
+  },
+  "roles": [],
+  "layout": {},
+  "truncated_panels": [],
+  "verification": [
+    {
+      "name": "presentation.pptx exists",
+      "pass": true,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "evidence.json exists",
+      "pass": true,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "pptx opens and contains slide text",
+      "pass": true,
+      "required": null,
+      "measured": "9 text blocks"
+    },
+    {
+      "name": "evidence slide count matches spec",
+      "pass": true,
+      "required": 5,
+      "measured": 5
+    },
+    {
+      "name": "no UNSPECIFIED slide source",
+      "pass": false,
+      "required": 0,
+      "measured": 1
+    }
+  ],
+  "source_anchoring": {
+    "case_id": "ch06_case_negative_v3",
+    "n_checked": 4,
+    "n_problems": 2,
+    "all_anchored": false,
+    "problems": [
+      {
+        "group": "slides",
+        "id": "包覆后光电流进一步提升到 4.8 mA/cm2",
+        "problem": "missing/UNSPECIFIED source"
+      },
+      {
+        "group": "slides",
+        "id": "机理是无电子介质的 Z-scheme",
+        "problem": "source not found in material",
+        "source": "[Page 5] Fig. 9Z shows a charge-transfer pathway that does not exist in this paper."
+      }
+    ],
+    "n_numbers": 0,
+    "numbers_all_anchored": true,
+    "numbers_unanchored": [],
+    "strict_numbers": false,
+    "note": "mechanical anchoring check only; not scientific certification. all_anchored covers source strings; numbers_all_anchored covers numeric tokens in panel points."
+  },
+  "output_contract": {
+    "kind": "pptx",
+    "files": [
+      "presentation.pptx",
+      "evidence.json",
+      "slides_text.txt",
+      "preflight.json",
+      "source_check.json"
+    ]
+  },
+  "limits": "status is partial: all_pass=False, all_anchored=False"
+}

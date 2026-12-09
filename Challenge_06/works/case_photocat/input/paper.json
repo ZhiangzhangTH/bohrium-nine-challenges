@@ -1,0 +1,36 @@
+{
+  "source": "paper.pdf",
+  "n_pages": 5,
+  "pages": [
+    {
+      "page": 1,
+      "text": "Z-scheme BiVO4/WO3 photoanode enables bias-free solar water oxidation\nAbstract: solar water splitting needs efficient photogenerated charge separation.\nDirect Z-scheme heterojunctions can suppress bulk charge recombination.\nWe report a BiVO4/WO3 photoanode with a 2.1-fold photocurrent gain.\n",
+      "n_chars": 292,
+      "n_images": 0
+    },
+    {
+      "page": 2,
+      "text": "Introduction: the charge-separation bottleneck\nFig. 1A shows that BiVO4 suffers from poor electron transport and surface recombination.\nWO3 has a suitable conduction band but a wide bandgap of 2.7 eV.\nWhether a Z-scheme forms without an electron mediator remains unclear.\n",
+      "n_chars": 272,
+      "n_images": 0
+    },
+    {
+      "page": 3,
+      "text": "Methods: synthesis and photoelectrochemical testing\nWO3 nanorods were grown by hydrothermal synthesis at 180 C for 6 h.\nBiVO4 was deposited by spin coating and annealed at 450 C for 2 h.\nPhotocurrent was measured in 0.5 M Na2SO4 under AM 1.5G at 100 mW/cm2.\nFig. 2B shows the cross-sectional morphology of the heterojunction.\n",
+      "n_chars": 326,
+      "n_images": 0
+    },
+    {
+      "page": 4,
+      "text": "Results: photoelectrochemical performance\nFig. 3A: the heterojunction reached 3.6 mA/cm2 at 1.23 V versus RHE.\nThis is 2.1-fold the photocurrent of bare BiVO4 (1.7 mA/cm2).\nTable 1 lists photocurrent, onset potential and charge separation yield.\n",
+      "n_chars": 246,
+      "n_images": 0
+    },
+    {
+      "page": 5,
+      "text": "Mechanism, stability and limitations\nTransient absorption confirms electron transfer from WO3 to BiVO4.\nFig. 4C shows the proposed direct Z-scheme charge-transfer pathway.\nTable 2 reports 92% current retention after 10 h and 78% O2 faradaic efficiency.\nLimitations: only one film batch was tested and O2 detection was indirect.\n",
+      "n_chars": 328,
+      "n_images": 0
+    }
+  ]
+}

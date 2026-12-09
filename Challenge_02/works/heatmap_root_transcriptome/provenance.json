@@ -1,0 +1,41 @@
+{
+  "case_id": "v3_heatmap_root_transcriptome",
+  "title": "小麦根系转录组时间序列 (log2FC)",
+  "generated_at": "2026-12-09T07:19:55.902589+00:00",
+  "spec_sha256": "d99537e05095f777c71f76e5aa97e7214f4e1c616493683e35b9519d4e5c629f",
+  "entities": [
+    {
+      "id": "row_TaNAC29",
+      "label": "TaNAC29",
+      "source": "Table S2 | root_transcriptome | TaNAC29 | 0h,6h,12h,24h,48h"
+    },
+    {
+      "id": "row_TaWRKY33",
+      "label": "TaWRKY33",
+      "source": "Table S2 | root_transcriptome | TaWRKY33 | 0h,6h,12h,24h,48h"
+    },
+    {
+      "id": "row_TaDREB2",
+      "label": "TaDREB2",
+      "source": "Table S2 | root_transcriptome | TaDREB2 | 0h,6h,12h,24h,48h"
+    },
+    {
+      "id": "row_TaHKT1_5",
+      "label": "TaHKT1;5",
+      "source": "Table S2 | root_transcriptome | TaHKT1;5 | 0h,6h,12h,24h,48h"
+    },
+    {
+      "id": "row_TaSOS1",
+      "label": "TaSOS1",
+      "source": "Table S2 | root_transcriptome | TaSOS1 | 0h,6h,12h,24h,48h"
+    },
+    {
+      "id": "row_TaNHX1",
+      "label": "TaNHX1",
+      "source": "Table S2 | root_transcriptome | TaNHX1 | 0h,6h,12h,24h,48h"
+    }
+  ],
+  "relationships": [],
+  "renderer": "render_chart.py",
+  "chart_type": "heatmap"
+}

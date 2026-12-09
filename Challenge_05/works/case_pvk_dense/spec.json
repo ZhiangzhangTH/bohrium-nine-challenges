@@ -1,0 +1,66 @@
+{
+  "case_id": "case_pvk_dense",
+  "title": "钙钛矿电池湿热稳定性：八面板全链路（演示）",
+  "description": "8 panel 两行（4+4），其中一个 panel 写 5 条 points，验证 points>4 截断且截断被 provenance 记录。",
+  "note": "synthetic-demo：演示夹具，数值为占位值，锚定到 tests/materials/pvk_dense.txt。",
+  "export": {"width_in": 9.0, "height_in": 6.0, "dpi": 300},
+  "layout": {"cols": 4},
+  "panels": [
+    {
+      "id": "B1",
+      "role": "背景",
+      "title": "领域现状",
+      "points": ["认证效率超过 26%", "湿热稳定性是瓶颈", "IEC 61215 要求 1000 h"],
+      "source": "[S8 背景]"
+    },
+    {
+      "id": "Q1",
+      "role": "问题",
+      "title": "衰减机制",
+      "points": ["85 °C / 85% RH 衰减", "HTL 吸湿降解", "离子迁移机制不明"],
+      "source": "[S1 问题]"
+    },
+    {
+      "id": "M1",
+      "role": "方法",
+      "title": "双添加剂方案",
+      "points": ["tBP/LiTFSI 双添加剂", "2 nm Al2O3 阻挡层", "24 器件/组, n=3"],
+      "source": "[S2 方法]"
+    },
+    {
+      "id": "I1",
+      "role": "界面",
+      "title": "界面证据",
+      "points": ["接触角 54° → 92°", "PbI2 峰 12.7°", "I− 迁移受抑"],
+      "source": "[S3 界面]"
+    },
+    {
+      "id": "R1",
+      "role": "结果",
+      "title": "主要结果",
+      "points": ["PCE 22.3% → 24.1%", "1000 h 保持 92%", "T80 310 → 1250 h"],
+      "source": "[S4 结果]"
+    },
+    {
+      "id": "R2",
+      "role": "量化",
+      "title": "量化指标",
+      "points": ["T80 提升约 4 倍", "效率保持率 92%", "p 小于 0.01", "标准差 0.3%", "额外待展示条目"],
+      "source": "[S9 量化]"
+    },
+    {
+      "id": "V1",
+      "role": "验证",
+      "title": "稳健性",
+      "points": ["3 批次重复", "MPP 跟踪 500 h", "EQE 偏差小于 2%"],
+      "source": "[S5 验证]"
+    },
+    {
+      "id": "C1",
+      "role": "结论",
+      "title": "结论",
+      "points": ["协同钝化机制成立", "可移植 n–i–p 结构", "需户外与放大验证"],
+      "source": "[S6 结论]"
+    }
+  ]
+}

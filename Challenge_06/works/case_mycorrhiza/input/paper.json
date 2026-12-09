@@ -1,0 +1,36 @@
+{
+  "source": "paper.pdf",
+  "n_pages": 5,
+  "pages": [
+    {
+      "page": 1,
+      "text": "Ectomycorrhizal fungi stabilize soil carbon under nitrogen deposition\nAbstract: nitrogen deposition alters soil carbon storage in temperate forests.\nWhether ECM fungi amplify or offset carbon losses is unresolved.\n",
+      "n_chars": 214,
+      "n_images": 0
+    },
+    {
+      "page": 2,
+      "text": "Introduction and hypothesis\nFig. 1A shows the conceptual carbon-flow framework.\nECM fungi allocate plant carbon into hyphal necromass.\nNitrogen addition may reduce fungal biomass and carbon stabilization.\n",
+      "n_chars": 205,
+      "n_images": 0
+    },
+    {
+      "page": 3,
+      "text": "Methods: nitrogen gradient and ingrowth bags\nWe sampled 24 plots across a nitrogen-addition gradient.\nHyphal ingrowth bags quantified carbon fluxes over 18 months.\nFig. 2C maps the plot design and sampling scheme.\n",
+      "n_chars": 214,
+      "n_images": 0
+    },
+    {
+      "page": 4,
+      "text": "Results: biomass and mineral-associated carbon\nFig. 3B relates hyphal biomass to mineral-associated carbon.\nECM hyphal biomass declined by 34% under high nitrogen.\nMineral-associated carbon was 18% lower in high-nitrogen plots.\nTable 3 reports mixed-model coefficients for each predictor.\n",
+      "n_chars": 289,
+      "n_images": 0
+    },
+    {
+      "page": 5,
+      "text": "Discussion: a carbon-stabilization feedback and its limits\nFungal necromass contributes 41% of mineral-associated carbon.\nFig. 4D summarizes the proposed carbon-stabilization feedback.\nThe correlation is consistent with, but does not prove, a causal pathway.\nLimitations: 18 months may miss decadal responses.\n",
+      "n_chars": 310,
+      "n_images": 0
+    }
+  ]
+}

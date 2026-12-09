@@ -1,0 +1,74 @@
+{
+  "case_id": "case_materials_exp",
+  "status": "complete",
+  "all_pass": true,
+  "all_anchored": true,
+  "files": {
+    "presentation.pptx": "presentation.pptx",
+    "evidence.json": "evidence.json",
+    "preflight.json": "preflight.json",
+    "source_check.json": "source_check.json"
+  },
+  "counts": {
+    "n_slides": 6
+  },
+  "roles": [],
+  "layout": {},
+  "truncated_panels": [],
+  "verification": [
+    {
+      "name": "presentation.pptx exists",
+      "pass": true,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "evidence.json exists",
+      "pass": true,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "pptx opens and contains slide text",
+      "pass": true,
+      "required": null,
+      "measured": "11 text blocks"
+    },
+    {
+      "name": "evidence slide count matches spec",
+      "pass": true,
+      "required": 6,
+      "measured": 6
+    },
+    {
+      "name": "no UNSPECIFIED slide source",
+      "pass": true,
+      "required": 0,
+      "measured": 0
+    }
+  ],
+  "source_anchoring": {
+    "case_id": "case_materials_exp",
+    "n_checked": 5,
+    "n_problems": 0,
+    "all_anchored": true,
+    "problems": [],
+    "n_numbers": 0,
+    "numbers_all_anchored": true,
+    "numbers_unanchored": [],
+    "strict_numbers": false,
+    "note": "mechanical anchoring check only; not scientific certification. all_anchored covers source strings; numbers_all_anchored covers numeric tokens in panel points."
+  },
+  "output_contract": {
+    "case_id": "case_materials_exp",
+    "audience": "materials synthesis / characterization collaborators",
+    "duration_minutes": 15,
+    "pages": 5,
+    "narrative": "deliverable → validation status → screening lists → risks → collaboration proposal",
+    "goal": "decide which computational entries are worth experimental follow-up",
+    "page_budget_rule": "2 <= pages <= ceil(duration_minutes / 3); title slide excluded",
+    "evidence_policy": "每页 notes 标注证据强度；最后建议页标 弱",
+    "preview": "runtime uses office-renderer for PDF/PNG; locally unavailable (not claimed)",
+    "source": "Merchant et al., Nature 624, 80–85 (2023), DOI 10.1038/s41586-023-06735-9"
+  }
+}

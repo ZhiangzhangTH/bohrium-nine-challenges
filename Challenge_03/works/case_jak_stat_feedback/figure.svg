@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="684pt" height="403.2pt" viewBox="0 0 684 403.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-09T15:56:35.963879</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.8.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 403.2 
+L 684 403.2 
+L 684 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 557.285062 350.530559 
+L 603.32314 52.669441 
+" clip-path="url(#pc6c8d3bd51)" style="fill: none; stroke: #455a64; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 536.778565 38.29304 
+L 147.221435 52.577267 
+" clip-path="url(#pc6c8d3bd51)" style="fill: none; stroke: #2e7d32; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 78.41756 72.049843 
+L 83.751313 326.73118 
+" clip-path="url(#pc6c8d3bd51)" style="fill: none; stroke-dasharray: 6.66,2.88; stroke-dashoffset: 0; stroke: #6a1b9a; stroke-width: 1.8"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 106.042793 327.596656 
+L 344.184664 153.130449 
+" clip-path="url(#pc6c8d3bd51)" style="fill: none; stroke: #2e7d32; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 311.989519 121.659951 
+L 132.19478 70.512459 
+" clip-path="url(#pc6c8d3bd51)" style="fill: none; stroke: #c62828; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 147.221435 52.577267 
+L 154.416067 56.197492 
+L 154.131611 48.439849 
+L 147.221435 52.577267 
+" clip-path="url(#pc6c8d3bd51)" style="fill: none; stroke: #2e7d32; stroke-width: 1.4; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 83.751313 326.73118 
+L 87.484127 319.594314 
+L 79.722971 319.756855 
+L 83.751313 326.73118 
+" clip-path="url(#pc6c8d3bd51)" style="fill: none; stroke: #6a1b9a; stroke-width: 1.4; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 344.184664 153.130449 
+L 336.197926 154.170049 
+L 340.78567 160.432202 
+L 344.184664 153.130449 
+" clip-path="url(#pc6c8d3bd51)" style="fill: none; stroke: #2e7d32; stroke-width: 1.4; stroke-linecap: square"/>
+   </g>
+   <g id="patch_2">
+    <path d="M 18.474587 359.899287 
+L 149.737444 359.899287 
+Q 152.560301 359.899287 152.560301 357.07643 
+L 152.560301 330.259287 
+Q 152.560301 327.43643 149.737444 327.43643 
+L 18.474587 327.43643 
+Q 15.65173 327.43643 15.65173 330.259287 
+L 15.65173 357.07643 
+Q 15.65173 359.899287 18.474587 359.899287 
+z
+" clip-path="url(#pc6c8d3bd51)" style="fill: #e8f5e9; stroke: #2e7d32; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 540.305714 51.988571 
+L 671.568571 51.988571 
+Q 674.391429 51.988571 674.391429 49.165714 
+L 674.391429 22.348571 
+Q 674.391429 19.525714 671.568571 19.525714 
+L 540.305714 19.525714 
+Q 537.482857 19.525714 537.482857 22.348571 
+L 537.482857 49.165714 
+Q 537.482857 51.988571 540.305714 51.988571 
+z
+" clip-path="url(#pc6c8d3bd51)" style="fill: #e8f5e9; stroke: #2e7d32; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 300.490013 153.290674 
+L 431.75287 153.290674 
+Q 434.575727 153.290674 434.575727 150.467817 
+L 434.575727 123.650674 
+Q 434.575727 120.827817 431.75287 120.827817 
+L 300.490013 120.827817 
+Q 297.667156 120.827817 297.667156 123.650674 
+L 297.667156 150.467817 
+Q 297.667156 153.290674 300.490013 153.290674 
+z
+" clip-path="url(#pc6c8d3bd51)" style="fill: #e3f2fd; stroke: #1565c0; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 489.039631 383.674286 
+L 620.302488 383.674286 
+Q 623.125345 383.674286 623.125345 380.851429 
+L 623.125345 354.034286 
+Q 623.125345 351.211429 620.302488 351.211429 
+L 489.039631 351.211429 
+Q 486.216774 351.211429 486.216774 354.034286 
+L 486.216774 380.851429 
+Q 486.216774 383.674286 489.039631 383.674286 
+z
+" clip-path="url(#pc6c8d3bd51)" style="fill: #e8f5e9; stroke: #2e7d32; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 12.431429 71.344593 
+L 143.694286 71.344593 
+Q 146.517143 71.344593 146.517143 68.521736 
+L 146.517143 41.704593 
+Q 146.517143 38.881736 143.694286 38.881736 
+L 12.431429 38.881736 
+Q 9.608571 38.881736 9.608571 41.704593 
+L 9.608571 68.521736 
+Q 9.608571 71.344593 12.431429 71.344593 
+z
+" clip-path="url(#pc6c8d3bd51)" style="fill: #e8f5e9; stroke: #2e7d32; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 130.456897 76.621502 
+L 133.932663 64.403416 
+" clip-path="url(#pc6c8d3bd51)" style="fill: none; stroke: #c62828; stroke-width: 2.6; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #111111; font: 9px 'Microsoft YaHei', 'SimHei', 'Noto Sans CJK SC', 'Noto Sans SC', 'Source Han Sans SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: middle" x="84.106016" y="346.146374" transform="rotate(-0 84.106016 346.146374)">HSA:STAT1 转录因子（蛋白）</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #111111; font: 9px 'Microsoft YaHei', 'SimHei', 'Noto Sans CJK SC', 'Noto Sans SC', 'Source Han Sans SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: middle" x="605.937143" y="38.235658" transform="rotate(-0 605.937143 38.235658)">HSA:IFNGR1 受体（蛋白）</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #111111; font: 9px 'Microsoft YaHei', 'SimHei', 'Noto Sans CJK SC', 'Noto Sans SC', 'Source Han Sans SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: middle" x="366.121442" y="139.537761" transform="rotate(-0 366.121442 139.537761)">HSA:SOCS1 靶基因（基因）</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #111111; font: 9px 'Microsoft YaHei', 'SimHei', 'Noto Sans CJK SC', 'Noto Sans SC', 'Source Han Sans SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: middle" x="554.67106" y="369.921373" transform="rotate(-0 554.67106 369.921373)">HSA:IFNG 配体（蛋白）</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #111111; font: 9px 'Microsoft YaHei', 'SimHei', 'Noto Sans CJK SC', 'Noto Sans SC', 'Source Han Sans SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: middle" x="78.062857" y="57.59168" transform="rotate(-0 78.062857 57.59168)">HSA:JAK1 激酶（蛋白）</text>
+   </g>
+   <g id="text_6">
+    <text style="font: 700 11px 'Microsoft YaHei', 'SimHei', 'Noto Sans CJK SC', 'Noto Sans SC', 'Source Han Sans SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: middle" x="342" y="19.914342" transform="rotate(-0 342 19.914342)">IFN-γ/JAK-STAT 通路与 SOCS1 负反馈环（人源 HSA）</text>
+   </g>
+   <g id="line2d_10">
+    <path d="M 128.168571 390.731429 
+L 153.574286 390.731429 
+" clip-path="url(#pc6c8d3bd51)" style="fill: none; stroke: #455a64; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="text_7">
+    <text style="font: 8px 'Microsoft YaHei', 'SimHei', 'Noto Sans CJK SC', 'Noto Sans SC', 'Source Han Sans SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: start" x="159.22" y="392.934554" transform="rotate(-0 159.22 392.934554)">结合</text>
+   </g>
+   <g id="line2d_11">
+    <path d="M 262.254286 390.731429 
+L 287.66 390.731429 
+" clip-path="url(#pc6c8d3bd51)" style="fill: none; stroke: #2e7d32; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_12">
+    <path d="M 287.66 390.731429 
+" clip-path="url(#pc6c8d3bd51)" style="fill: none; stroke: #2e7d32; stroke-width: 1.5; stroke-linecap: square"/>
+    <defs>
+     <path id="m09779bd6d7" d="M 3 0 
+L -3 -3 
+L -3 3 
+z
+" style="stroke: #2e7d32; stroke-linejoin: miter"/>
+    </defs>
+    <g clip-path="url(#pc6c8d3bd51)">
+     <use xlink:href="#m09779bd6d7" x="287.66" y="390.731429" style="fill: #2e7d32; stroke: #2e7d32; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="text_8">
+    <text style="font: 8px 'Microsoft YaHei', 'SimHei', 'Noto Sans CJK SC', 'Noto Sans SC', 'Source Han Sans SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: start" x="293.305714" y="392.934554" transform="rotate(-0 293.305714 392.934554)">激活</text>
+   </g>
+   <g id="line2d_13">
+    <path d="M 396.34 390.731429 
+L 421.745714 390.731429 
+" clip-path="url(#pc6c8d3bd51)" style="fill: none; stroke-dasharray: 6.66,2.88; stroke-dashoffset: 0; stroke: #6a1b9a; stroke-width: 1.8"/>
+   </g>
+   <g id="line2d_14">
+    <path d="M 421.745714 390.731429 
+" clip-path="url(#pc6c8d3bd51)" style="fill: none; stroke: #6a1b9a; stroke-width: 1.5; stroke-linecap: square"/>
+    <defs>
+     <path id="med0d5ab0e5" d="M 3 0 
+L -3 -3 
+L -3 3 
+z
+" style="stroke: #6a1b9a; stroke-linejoin: miter"/>
+    </defs>
+    <g clip-path="url(#pc6c8d3bd51)">
+     <use xlink:href="#med0d5ab0e5" x="421.745714" y="390.731429" style="fill: #6a1b9a; stroke: #6a1b9a; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="text_9">
+    <text style="font: 8px 'Microsoft YaHei', 'SimHei', 'Noto Sans CJK SC', 'Noto Sans SC', 'Source Han Sans SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: start" x="427.391429" y="392.934554" transform="rotate(-0 427.391429 392.934554)">磷酸化（修饰）</text>
+   </g>
+   <g id="line2d_15">
+    <path d="M 530.425714 390.731429 
+L 555.831429 390.731429 
+" clip-path="url(#pc6c8d3bd51)" style="fill: none; stroke: #c62828; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_16">
+    <path d="M 555.831429 390.731429 
+" clip-path="url(#pc6c8d3bd51)" style="fill: none; stroke: #c62828; stroke-width: 1.5; stroke-linecap: square"/>
+    <defs>
+     <path id="mfc3a602ea2" d="M 7 0 
+L -7 -0 
+" style="stroke: #c62828"/>
+    </defs>
+    <g clip-path="url(#pc6c8d3bd51)">
+     <use xlink:href="#mfc3a602ea2" x="555.831429" y="390.731429" style="fill: #c62828; stroke: #c62828"/>
+    </g>
+   </g>
+   <g id="text_10">
+    <text style="font: 8px 'Microsoft YaHei', 'SimHei', 'Noto Sans CJK SC', 'Noto Sans SC', 'Source Han Sans SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: start" x="561.477143" y="392.934554" transform="rotate(-0 561.477143 392.934554)">抑制</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pc6c8d3bd51">
+   <rect x="6.785714" y="4" width="670.428571" height="395.2"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,150 @@
+{
+  "generated_at": "2026-12-09T07:40:53Z",
+  "python": "3.11.9",
+  "cases": {
+    "gw150914": {
+      "kind": "positive",
+      "steps": {
+        "verify": {
+          "rc": 0,
+          "sec": 0.24,
+          "stdout": "{\n  \"case_id\": \"gw150914\",\n  \"n_checked\": 7,\n  \"n_problems\": 0,\n  \"all_anchored\": true,\n  \"problems\": [],\n  \"n_numbers\": 0,\n  \"numbers_all_anchored\": true,\n  \"numbers_unanchored\": [],\n  \"strict_numbers\": false,\n  \"note\": \"mechanical anchoring check only; not scientific certification. all_anchored covers source strings; numbers_all_anchored covers numeric tokens in panel points.\"\n}\n",
+          "stderr": ""
+        },
+        "build": {
+          "rc": 0,
+          "sec": 2.65,
+          "stdout": "{\n  \"pptx\": \"C:\\\\Users\\\\86198\\\\.bohrium\\\\desktop\\\\prod\\\\sessions\\\\41eaea3f-c726-45f2-971e-cd604f2d5922\\\\bohrium\\\\Bohrium_Final_Submission\\\\Challenge_07\\\\works\\\\gw150914\\\\presentation.pptx\",\n  \"n_slides\": 8\n}\n",
+          "stderr": ""
+        },
+        "validate": {
+          "rc": 0,
+          "sec": 2.69,
+          "stdout": "{\n  \"case_id\": \"gw150914\",\n  \"kind\": \"pptx\",\n  \"all_pass\": true,\n  \"checks\": [\n    {\n      \"name\": \"presentation.pptx exists\",\n      \"pass\": true,\n      \"required\": null,\n      \"measured\": null\n    },\n    {\n      \"name\": \"evidence.json exists\",\n      \"pass\": true,\n      \"required\": null,\n      \"measured\": null\n    },\n    {\n      \"name\": \"pptx opens and contains slide text\",\n      \"pass\": true,\n      \"required\": null,\n      \"measured\": \"15 text blocks\"\n    },\n    {\n      \"name\": \"evidence slide count matches spec\",\n      \"pass\": true,\n      \"required\": 8,\n      \"measured\": 8\n    },\n    {\n      \"name\": \"no UNSPECIFIED slide source\",\n      \"pass\": true,\n      \"required\": 0,\n      \"measured\": 0\n    }\n  ]\n}\n",
+          "stderr": ""
+        },
+        "assemble": {
+          "rc": 0,
+          "sec": 0.21,
+          "stdout": "{\n  \"case_id\": \"gw150914\",\n  \"status\": \"complete\",\n  \"all_pass\": true,\n  \"all_anchored\": true,\n  \"files\": {\n    \"presentation.pptx\": \"presentation.pptx\",\n    \"evidence.json\": \"evidence.json\",\n    \"preflight.json\": \"preflight.json\",\n    \"source_check.json\": \"source_check.json\"\n  },\n  \"counts\": {\n    \"n_slides\": 8\n  },\n  \"roles\": [],\n  \"layout\": {},\n  \"truncated_panels\": [],\n  \"verification\": [\n    {\n      \"name\": \"presentation.pptx exists\",\n      \"pass\": true,\n      \"required\": null,\n      \"measured\": null\n    },\n    {\n      \"name\": \"evidence.json exists\",\n      \"pass\": true,\n      \"required\": null,\n      \"measured\": null\n    },\n    {\n      \"name\": \"pptx opens and contains slide text\",\n      \"pass\": true,\n      \"required\": null,\n      \"measured\": \"15 text blocks\"\n    },\n    {\n      \"name\": \"evidence slide count matches spec\",\n      \"pass\": true,\n      \"required\": 8,\n      \"measured\": 8\n    },\n    {\n      \"name\": \"no UNSPECIFIED slide source\",\n      \"pass\": true,\n      \"required\": 0,\n      \"measured\": 0\n    }\n  ],\n  \"source_anchoring\": {\n    \"case_id\": \"gw150914\",\n    \"n_checked\": 7,\n    \"n_problems\": 0,\n    \"all_anchored\": true,\n    \"problems\": [],\n    \"n_numbers\": 0,\n    \"numbers_all_anchored\": true,\n    \"numbers_unanchored\": [],\n    \"strict_numbers\": false,\n    \"note\": \"mechanical anchoring check only; not scientific certification. all_anchored covers source strings; numbers_all_anchored covers numeric tokens in panel points.\"\n  },\n  \"output_contract\": {\n    \"editable\": \"presentation.pptx\",\n    \"preview\": [\n      \"presentation.pdf\",\n      \"preview/slide-01.png\"\n    ],\n    \"evidence\": \"evidence.json\"\n  }\n}\n",
+          "stderr": ""
+        },
+        "render": {
+          "rc": 0,
+          "sec": 8.32,
+          "stdout": "rendered 8 slides -> C:\\Users\\86198\\.bohrium\\desktop\\prod\\sessions\\41eaea3f-c726-45f2-971e-cd604f2d5922\\bohrium\\Bohrium_Final_Submission\\Challenge_07\\works\\gw150914\\presentation.pdf\n",
+          "stderr": ""
+        }
+      },
+      "status": "complete"
+    },
+    "bnt162b2": {
+      "kind": "positive",
+      "steps": {
+        "verify": {
+          "rc": 0,
+          "sec": 0.22,
+          "stdout": "{\n  \"case_id\": \"bnt162b2\",\n  \"n_checked\": 7,\n  \"n_problems\": 0,\n  \"all_anchored\": true,\n  \"problems\": [],\n  \"n_numbers\": 0,\n  \"numbers_all_anchored\": true,\n  \"numbers_unanchored\": [],\n  \"strict_numbers\": false,\n  \"note\": \"mechanical anchoring check only; not scientific certification. all_anchored covers source strings; numbers_all_anchored covers numeric tokens in panel points.\"\n}\n",
+          "stderr": ""
+        },
+        "build": {
+          "rc": 0,
+          "sec": 1.86,
+          "stdout": "{\n  \"pptx\": \"C:\\\\Users\\\\86198\\\\.bohrium\\\\desktop\\\\prod\\\\sessions\\\\41eaea3f-c726-45f2-971e-cd604f2d5922\\\\bohrium\\\\Bohrium_Final_Submission\\\\Challenge_07\\\\works\\\\bnt162b2\\\\presentation.pptx\",\n  \"n_slides\": 8\n}\n",
+          "stderr": ""
+        },
+        "validate": {
+          "rc": 0,
+          "sec": 1.87,
+          "stdout": "{\n  \"case_id\": \"bnt162b2\",\n  \"kind\": \"pptx\",\n  \"all_pass\": true,\n  \"checks\": [\n    {\n      \"name\": \"presentation.pptx exists\",\n      \"pass\": true,\n      \"required\": null,\n      \"measured\": null\n    },\n    {\n      \"name\": \"evidence.json exists\",\n      \"pass\": true,\n      \"required\": null,\n      \"measured\": null\n    },\n    {\n      \"name\": \"pptx opens and contains slide text\",\n      \"pass\": true,\n      \"required\": null,\n      \"measured\": \"15 text blocks\"\n    },\n    {\n      \"name\": \"evidence slide count matches spec\",\n      \"pass\": true,\n      \"required\": 8,\n      \"measured\": 8\n    },\n    {\n      \"name\": \"no UNSPECIFIED slide source\",\n      \"pass\": true,\n      \"required\": 0,\n      \"measured\": 0\n    }\n  ]\n}\n",
+          "stderr": ""
+        },
+        "assemble": {
+          "rc": 0,
+          "sec": 0.22,
+          "stdout": "{\n  \"case_id\": \"bnt162b2\",\n  \"status\": \"complete\",\n  \"all_pass\": true,\n  \"all_anchored\": true,\n  \"files\": {\n    \"presentation.pptx\": \"presentation.pptx\",\n    \"evidence.json\": \"evidence.json\",\n    \"preflight.json\": \"preflight.json\",\n    \"source_check.json\": \"source_check.json\"\n  },\n  \"counts\": {\n    \"n_slides\": 8\n  },\n  \"roles\": [],\n  \"layout\": {},\n  \"truncated_panels\": [],\n  \"verification\": [\n    {\n      \"name\": \"presentation.pptx exists\",\n      \"pass\": true,\n      \"required\": null,\n      \"measured\": null\n    },\n    {\n      \"name\": \"evidence.json exists\",\n      \"pass\": true,\n      \"required\": null,\n      \"measured\": null\n    },\n    {\n      \"name\": \"pptx opens and contains slide text\",\n      \"pass\": true,\n      \"required\": null,\n      \"measured\": \"15 text blocks\"\n    },\n    {\n      \"name\": \"evidence slide count matches spec\",\n      \"pass\": true,\n      \"required\": 8,\n      \"measured\": 8\n    },\n    {\n      \"name\": \"no UNSPECIFIED slide source\",\n      \"pass\": true,\n      \"required\": 0,\n      \"measured\": 0\n    }\n  ],\n  \"source_anchoring\": {\n    \"case_id\": \"bnt162b2\",\n    \"n_checked\": 7,\n    \"n_problems\": 0,\n    \"all_anchored\": true,\n    \"problems\": [],\n    \"n_numbers\": 0,\n    \"numbers_all_anchored\": true,\n    \"numbers_unanchored\": [],\n    \"strict_numbers\": false,\n    \"note\": \"mechanical anchoring check only; not scientific certification. all_anchored covers source strings; numbers_all_anchored covers numeric tokens in panel points.\"\n  },\n  \"output_contract\": {\n    \"editable\": \"presentation.pptx\",\n    \"preview\": [\n      \"presentation.pdf\",\n      \"preview/slide-01.png\"\n    ],\n    \"evidence\": \"evidence.json\"\n  }\n}\n",
+          "stderr": ""
+        },
+        "render": {
+          "rc": 0,
+          "sec": 7.97,
+          "stdout": "rendered 8 slides -> C:\\Users\\86198\\.bohrium\\desktop\\prod\\sessions\\41eaea3f-c726-45f2-971e-cd604f2d5922\\bohrium\\Bohrium_Final_Submission\\Challenge_07\\works\\bnt162b2\\presentation.pdf\n",
+          "stderr": ""
+        }
+      },
+      "status": "complete"
+    },
+    "resnet": {
+      "kind": "positive",
+      "steps": {
+        "verify": {
+          "rc": 0,
+          "sec": 0.18,
+          "stdout": "{\n  \"case_id\": \"resnet\",\n  \"n_checked\": 7,\n  \"n_problems\": 0,\n  \"all_anchored\": true,\n  \"problems\": [],\n  \"n_numbers\": 0,\n  \"numbers_all_anchored\": true,\n  \"numbers_unanchored\": [],\n  \"strict_numbers\": false,\n  \"note\": \"mechanical anchoring check only; not scientific certification. all_anchored covers source strings; numbers_all_anchored covers numeric tokens in panel points.\"\n}\n",
+          "stderr": ""
+        },
+        "build": {
+          "rc": 0,
+          "sec": 1.84,
+          "stdout": "{\n  \"pptx\": \"C:\\\\Users\\\\86198\\\\.bohrium\\\\desktop\\\\prod\\\\sessions\\\\41eaea3f-c726-45f2-971e-cd604f2d5922\\\\bohrium\\\\Bohrium_Final_Submission\\\\Challenge_07\\\\works\\\\resnet\\\\presentation.pptx\",\n  \"n_slides\": 8\n}\n",
+          "stderr": ""
+        },
+        "validate": {
+          "rc": 0,
+          "sec": 1.69,
+          "stdout": "{\n  \"case_id\": \"resnet\",\n  \"kind\": \"pptx\",\n  \"all_pass\": true,\n  \"checks\": [\n    {\n      \"name\": \"presentation.pptx exists\",\n      \"pass\": true,\n      \"required\": null,\n      \"measured\": null\n    },\n    {\n      \"name\": \"evidence.json exists\",\n      \"pass\": true,\n      \"required\": null,\n      \"measured\": null\n    },\n    {\n      \"name\": \"pptx opens and contains slide text\",\n      \"pass\": true,\n      \"required\": null,\n      \"measured\": \"15 text blocks\"\n    },\n    {\n      \"name\": \"evidence slide count matches spec\",\n      \"pass\": true,\n      \"required\": 8,\n      \"measured\": 8\n    },\n    {\n      \"name\": \"no UNSPECIFIED slide source\",\n      \"pass\": true,\n      \"required\": 0,\n      \"measured\": 0\n    }\n  ]\n}\n",
+          "stderr": ""
+        },
+        "assemble": {
+          "rc": 0,
+          "sec": 0.2,
+          "stdout": "{\n  \"case_id\": \"resnet\",\n  \"status\": \"complete\",\n  \"all_pass\": true,\n  \"all_anchored\": true,\n  \"files\": {\n    \"presentation.pptx\": \"presentation.pptx\",\n    \"evidence.json\": \"evidence.json\",\n    \"preflight.json\": \"preflight.json\",\n    \"source_check.json\": \"source_check.json\"\n  },\n  \"counts\": {\n    \"n_slides\": 8\n  },\n  \"roles\": [],\n  \"layout\": {},\n  \"truncated_panels\": [],\n  \"verification\": [\n    {\n      \"name\": \"presentation.pptx exists\",\n      \"pass\": true,\n      \"required\": null,\n      \"measured\": null\n    },\n    {\n      \"name\": \"evidence.json exists\",\n      \"pass\": true,\n      \"required\": null,\n      \"measured\": null\n    },\n    {\n      \"name\": \"pptx opens and contains slide text\",\n      \"pass\": true,\n      \"required\": null,\n      \"measured\": \"15 text blocks\"\n    },\n    {\n      \"name\": \"evidence slide count matches spec\",\n      \"pass\": true,\n      \"required\": 8,\n      \"measured\": 8\n    },\n    {\n      \"name\": \"no UNSPECIFIED slide source\",\n      \"pass\": true,\n      \"required\": 0,\n      \"measured\": 0\n    }\n  ],\n  \"source_anchoring\": {\n    \"case_id\": \"resnet\",\n    \"n_checked\": 7,\n    \"n_problems\": 0,\n    \"all_anchored\": true,\n    \"problems\": [],\n    \"n_numbers\": 0,\n    \"numbers_all_anchored\": true,\n    \"numbers_unanchored\": [],\n    \"strict_numbers\": false,\n    \"note\": \"mechanical anchoring check only; not scientific certification. all_anchored covers source strings; numbers_all_anchored covers numeric tokens in panel points.\"\n  },\n  \"output_contract\": {\n    \"editable\": \"presentation.pptx\",\n    \"preview\": [\n      \"presentation.pdf\",\n      \"preview/slide-01.png\"\n    ],\n    \"evidence\": \"evidence.json\"\n  }\n}\n",
+          "stderr": ""
+        },
+        "render": {
+          "rc": 0,
+          "sec": 8.2,
+          "stdout": "rendered 8 slides -> C:\\Users\\86198\\.bohrium\\desktop\\prod\\sessions\\41eaea3f-c726-45f2-971e-cd604f2d5922\\bohrium\\Bohrium_Final_Submission\\Challenge_07\\works\\resnet\\presentation.pdf\n",
+          "stderr": ""
+        }
+      },
+      "status": "complete"
+    },
+    "gw150914_bad_source": {
+      "kind": "negative",
+      "steps": {
+        "verify": {
+          "rc": 1,
+          "sec": 0.23,
+          "stdout": "{\n  \"case_id\": \"gw150914_bad_source\",\n  \"n_checked\": 7,\n  \"n_problems\": 1,\n  \"all_anchored\": false,\n  \"problems\": [\n    {\n      \"group\": \"slides\",\n      \"id\": \"�����36 + 29 �� 62 M��\",\n      \"problem\": \"source not found in material\",\n      \"source\": \"GW150914, PRL 116, 061102 (2016), ��7 Calibration\"\n    }\n  ],\n  \"n_numbers\": 0,\n  \"numbers_all_anchored\": true,\n  \"numbers_unanchored\": [],\n  \"strict_numbers\": false,\n  \"note\": \"mechanical anchoring check only; not scientific certification. all_anchored covers source strings; numbers_all_anchored covers numeric tokens in panel points.\"\n}\n",
+          "stderr": ""
+        },
+        "build": {
+          "rc": 0,
+          "sec": 3.49,
+          "stdout": "{\n  \"pptx\": \"C:\\\\Users\\\\86198\\\\.bohrium\\\\desktop\\\\prod\\\\sessions\\\\41eaea3f-c726-45f2-971e-cd604f2d5922\\\\bohrium\\\\Bohrium_Final_Submission\\\\Challenge_07\\\\works\\\\gw150914_bad_source\\\\presentation.pptx\",\n  \"n_slides\": 8\n}\n",
+          "stderr": ""
+        },
+        "validate": {
+          "rc": 0,
+          "sec": 1.92,
+          "stdout": "{\n  \"case_id\": \"gw150914_bad_source\",\n  \"kind\": \"pptx\",\n  \"all_pass\": true,\n  \"checks\": [\n    {\n      \"name\": \"presentation.pptx exists\",\n      \"pass\": true,\n      \"required\": null,\n      \"measured\": null\n    },\n    {\n      \"name\": \"evidence.json exists\",\n      \"pass\": true,\n      \"required\": null,\n      \"measured\": null\n    },\n    {\n      \"name\": \"pptx opens and contains slide text\",\n      \"pass\": true,\n      \"required\": null,\n      \"measured\": \"15 text blocks\"\n    },\n    {\n      \"name\": \"evidence slide count matches spec\",\n      \"pass\": true,\n      \"required\": 8,\n      \"measured\": 8\n    },\n    {\n      \"name\": \"no UNSPECIFIED slide source\",\n      \"pass\": true,\n      \"required\": 0,\n      \"measured\": 0\n    }\n  ]\n}\n",
+          "stderr": ""
+        },
+        "assemble": {
+          "rc": 0,
+          "sec": 0.21,
+          "stdout": "{\n  \"case_id\": \"gw150914_bad_source\",\n  \"status\": \"partial\",\n  \"all_pass\": true,\n  \"all_anchored\": false,\n  \"files\": {\n    \"presentation.pptx\": \"presentation.pptx\",\n    \"evidence.json\": \"evidence.json\",\n    \"preflight.json\": \"preflight.json\",\n    \"source_check.json\": \"source_check.json\"\n  },\n  \"counts\": {\n    \"n_slides\": 8\n  },\n  \"roles\": [],\n  \"layout\": {},\n  \"truncated_panels\": [],\n  \"verification\": [\n    {\n      \"name\": \"presentation.pptx exists\",\n      \"pass\": true,\n      \"required\": null,\n      \"measured\": null\n    },\n    {\n      \"name\": \"evidence.json exists\",\n      \"pass\": true,\n      \"required\": null,\n      \"measured\": null\n    },\n    {\n      \"name\": \"pptx opens and contains slide text\",\n      \"pass\": true,\n      \"required\": null,\n      \"measured\": \"15 text blocks\"\n    },\n    {\n      \"name\": \"evidence slide count matches spec\",\n      \"pass\": true,\n      \"required\": 8,\n      \"measured\": 8\n    },\n    {\n      \"name\": \"no UNSPECIFIED slide source\",\n      \"pass\": true,\n      \"required\": 0,\n      \"measured\": 0\n    }\n  ],\n  \"source_anchoring\": {\n    \"case_id\": \"gw150914_bad_source\",\n    \"n_checked\": 7,\n    \"n_problems\": 1,\n    \"all_anchored\": false,\n    \"problems\": [\n      {\n        \"group\": \"slides\",\n        \"id\": \"�����36 + 29 �� 62 M��\",\n        \"problem\": \"source not found in material\",\n        \"source\": \"GW150914, PRL 116, 061102 (2016), ��7 Calibration\"\n      }\n    ],\n    \"n_numbers\": 0,\n    \"numbers_all_anchored\": true,\n    \"numbers_unanchored\": [],\n    \"strict_numbers\": false,\n    \"note\": \"mechanical anchoring check only; not scientific certification. all_anchored covers source strings; numbers_all_anchored covers numeric tokens in panel points.\"\n  },\n  \"output_contract\": {\n    \"editable\": \"presentation.pptx\",\n    \"preview\": [\n      \"presentation.pdf\",\n      \"preview/slide-01.png\"\n    ],\n    \"evidence\": \"evidence.json\"\n  },\n  \"limits\": \"status is partial: all_pass=True, all_anchored=False\"\n}\n",
+          "stderr": ""
+        },
+        "render": {
+          "rc": 0,
+          "sec": 8.19,
+          "stdout": "rendered 8 slides -> C:\\Users\\86198\\.bohrium\\desktop\\prod\\sessions\\41eaea3f-c726-45f2-971e-cd604f2d5922\\bohrium\\Bohrium_Final_Submission\\Challenge_07\\works\\gw150914_bad_source\\presentation.pdf\n",
+          "stderr": ""
+        }
+      },
+      "status": "partial"
+    }
+  }
+}

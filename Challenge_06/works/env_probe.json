@@ -1,0 +1,17 @@
+{
+  "probed_at": "2026-12-09",
+  "host": "Windows 10 x64",
+  "python": "3.11.9",
+  "pymupdf": "2.0.0",
+  "python_pptx": "1.0.2",
+  "soffice": null,
+  "platform_tools": {
+    "pdf-text-tool": false,
+    "ocr-tool": false,
+    "pdf-render-tool": false,
+    "office-renderer": false,
+    "font-discovery": false
+  },
+  "renderer_available": false,
+  "note": "local run: none of the platform tools exists and LibreOffice is not installed, so no pptx->PDF/PNG preview was produced; every case writes render_note.json with renderer_available=false"
+}

@@ -1,0 +1,210 @@
+{
+  "generated_at": "2026-12-09T07:27:18.217394+00:00",
+  "pipeline": "verify_sources -> render_schematic -> validate_outputs --kind figure -> assemble_result",
+  "cases": [
+    {
+      "case": "membrane_apparatus",
+      "status": "complete",
+      "stages": {
+        "verify_sources": {
+          "rc": 0
+        },
+        "render_schematic": {
+          "rc": 0
+        },
+        "validate_outputs": {
+          "rc": 0
+        },
+        "assemble_result": {
+          "rc": 0
+        }
+      },
+      "counts": {
+        "n_entities": 5,
+        "n_relationships": 4
+      },
+      "files": {
+        "figure.svg": {
+          "bytes": 8351
+        },
+        "figure.png": {
+          "bytes": 114432
+        },
+        "figure.pdf": {
+          "bytes": 30530
+        },
+        "provenance.json": {
+          "bytes": 1564
+        },
+        "preflight.json": {
+          "bytes": 1417
+        },
+        "source_check.json": {
+          "bytes": 404
+        }
+      }
+    },
+    {
+      "case": "photocatalysis_apparatus",
+      "status": "complete",
+      "stages": {
+        "verify_sources": {
+          "rc": 0
+        },
+        "render_schematic": {
+          "rc": 0
+        },
+        "validate_outputs": {
+          "rc": 0
+        },
+        "assemble_result": {
+          "rc": 0
+        }
+      },
+      "counts": {
+        "n_entities": 5,
+        "n_relationships": 3
+      },
+      "files": {
+        "figure.svg": {
+          "bytes": 7583
+        },
+        "figure.png": {
+          "bytes": 113799
+        },
+        "figure.pdf": {
+          "bytes": 29975
+        },
+        "provenance.json": {
+          "bytes": 1415
+        },
+        "preflight.json": {
+          "bytes": 1423
+        },
+        "source_check.json": {
+          "bytes": 410
+        }
+      }
+    },
+    {
+      "case": "photocatalysis_route",
+      "status": "complete",
+      "stages": {
+        "verify_sources": {
+          "rc": 0
+        },
+        "render_schematic": {
+          "rc": 0
+        },
+        "validate_outputs": {
+          "rc": 0
+        },
+        "assemble_result": {
+          "rc": 0
+        }
+      },
+      "counts": {
+        "n_entities": 8,
+        "n_relationships": 7
+      },
+      "files": {
+        "figure.svg": {
+          "bytes": 11788
+        },
+        "figure.png": {
+          "bytes": 174181
+        },
+        "figure.pdf": {
+          "bytes": 47007
+        },
+        "provenance.json": {
+          "bytes": 2412
+        },
+        "preflight.json": {
+          "bytes": 1421
+        },
+        "source_check.json": {
+          "bytes": 407
+        }
+      }
+    },
+    {
+      "case": "membrane_bad_ref",
+      "status": "partial",
+      "stages": {
+        "verify_sources": {
+          "rc": 0
+        },
+        "render_schematic": {
+          "rc": 2,
+          "stderr": "[render_schematic] ERROR: relationship references unknown entity id: 'gauge'"
+        },
+        "validate_outputs": {
+          "rc": 1,
+          "note": "在 render 已中止的空目录上运行，预期 rc=1"
+        },
+        "assemble_result": {
+          "rc": 0
+        }
+      },
+      "counts": {
+        "n_entities": 3,
+        "n_relationships": 2
+      },
+      "files": {
+        "preflight.json": {
+          "bytes": 1438
+        },
+        "source_check.json": {
+          "bytes": 402
+        }
+      }
+    },
+    {
+      "case": "filtration_truncated",
+      "status": "partial",
+      "stages": {
+        "verify_sources": {
+          "rc": 0
+        },
+        "render_schematic": {
+          "rc": 0
+        },
+        "validate_before_corruption": {
+          "rc": 0
+        },
+        "validate_after_corruption": {
+          "rc": 1,
+          "note": "期望 1（%%EOF 缺失）"
+        },
+        "assemble_result": {
+          "rc": 0
+        }
+      },
+      "counts": {
+        "n_entities": 4,
+        "n_relationships": 3
+      },
+      "files": {
+        "figure.svg": {
+          "bytes": 7171
+        },
+        "figure.png": {
+          "bytes": 103874
+        },
+        "figure.pdf": {
+          "bytes": 16515
+        },
+        "provenance.json": {
+          "bytes": 1229
+        },
+        "preflight.json": {
+          "bytes": 1438
+        },
+        "source_check.json": {
+          "bytes": 406
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "case_id": "ch06_case_cathode_v3",
+  "title": "Surface reconstruction governs capacity fade in Ni-rich NCM811 cathodes",
+  "generated_at": "2026-12-09T07:44:59.688028+00:00",
+  "builder": "build_pptx.py",
+  "n_slides": 7,
+  "slides": [
+    {
+      "slide_index": 2,
+      "title": "高电压下 NCM811 的容量衰减是产业化必须跨过的门槛",
+      "source": "[Page 2] NCM811 delivers 200 mAh/g but degrades rapidly above 4.3 V.",
+      "n_bullets": 3,
+      "has_notes": true
+    },
+    {
+      "slide_index": 3,
+      "title": "氧流失驱动的层状—尖晶石重构发生在颗粒表层",
+      "source": "[Page 2] Fig. 1B sketches the oxygen-loss pathway at the particle surface.",
+      "n_bullets": 3,
+      "has_notes": true
+    },
+    {
+      "slide_index": 4,
+      "title": "软包电池在 3.0–4.5 V、C/3、25 C 下循环 500 圈",
+      "source": "[Page 3] Fig. 2A shows the cycling protocol and cell configuration.",
+      "n_bullets": 3,
+      "has_notes": true
+    },
+    {
+      "slide_index": 5,
+      "title": "4.5 V 截止 500 圈后容量保持率为 71%",
+      "source": "[Page 4] Fig. 3C compares retention at 4.3 V and 4.5 V cutoffs.",
+      "n_bullets": 3,
+      "has_notes": true
+    },
+    {
+      "slide_index": 6,
+      "title": "阻抗增长与 4 nm 岩盐相表层同步出现",
+      "source": "[Page 5] Table 2 lists impedance components before and after cycling.",
+      "n_bullets": 3,
+      "has_notes": true
+    },
+    {
+      "slide_index": 7,
+      "title": "ALD Al2O3 包覆把保持率提升到 84%，但只验证了一批材料",
+      "source": "[Page 6] Fig. 5D summarizes the proposed degradation mechanism.",
+      "n_bullets": 3,
+      "has_notes": true
+    }
+  ],
+  "renderer_available": false
+}

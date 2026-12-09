@@ -1,0 +1,24 @@
+案例材料：TGF-β/SMAD 信号通路（人源 HSA；V3 新夹具，非官方案例）
+来源核对：UniProt 条目经 rest.uniprot.org 核对（2026-12-09）；KEGG hsa04350 经 rest.kegg.jp 核对（2026-12-09）。
+
+【配体与受体层】
+F1. TGFB1 编码 TGF-β1 前体，经加工后以成熟 TGF-β1 形式分泌。[UniProt P01137 (TGFB1)]
+F2. TGF-β 家族成员结合 II 型受体，并招募 I 型受体。[KEGG hsa04350 TGF-beta signaling pathway]
+F3. II 型受体 TGFBR2 磷酸化并激活 I 型受体 TGFBR1。[KEGG hsa04350 TGF-beta signaling pathway; UniProt P37173 (TGFBR2); UniProt P36897 (TGFBR1)]
+F4. TGFBR1 是 I 型受体丝/苏氨酸激酶。[UniProt P36897 (TGFBR1)]
+F5. TGFBR2 是组成型活性的 II 型受体丝/苏氨酸激酶。[UniProt P37173 (TGFBR2)]
+
+【SMAD 级联层】
+F6. 活化的 I 型受体磷酸化受体调节型 SMAD（SMAD2、SMAD3）。[KEGG hsa04350 TGF-beta signaling pathway; UniProt Q15796 (SMAD2); UniProt P84022 (SMAD3)]
+F7. SMAD2 与 SMAD3 形成 R-SMAD 复合物。[UniProt Q15796 (SMAD2); UniProt P84022 (SMAD3)]
+F8. 磷酸化的 R-SMAD 与共介导者 SMAD4 结合，形成异源复合物。[KEGG hsa04350 TGF-beta signaling pathway; UniProt Q13485 (SMAD4)]
+F9. SMAD4 是 TGF-β 通路的共介导者（co-mediator SMAD）。[UniProt Q13485 (SMAD4)]
+
+【核内输出与抑制层】
+F10. SMAD 复合物进入细胞核并激活特定靶基因转录。[KEGG hsa04350 TGF-beta signaling pathway]
+F11. SNAI1 是 TGF-β/SMAD 通路的靶基因，编码锌指转录因子 SNAI1。[UniProt O95863 (SNAI1)]
+F12. SMAD 复合物激活 SNAI1 转录。[KEGG hsa04350 TGF-beta signaling pathway; UniProt O95863 (SNAI1)]
+F13. SKI（Ski 癌基因）作为转录辅阻遏物结合 SMAD2/3–SMAD4 复合物，抑制 TGF-β 靶基因转录。[UniProt P12755 (SKI)]
+
+【边界说明】
+本夹具只覆盖配体—受体—R-SMAD—SMAD4—靶基因的主干与 SKI 抑制，不包含 SMAD7 负反馈、BMP 分支、共受体与泛素化降解；这些内容未画入图，也不应据图推断。

@@ -1,0 +1,67 @@
+{
+  "case_id": "case_pvk_dense",
+  "kind": "abstract",
+  "all_pass": true,
+  "checks": [
+    {
+      "name": "figure.svg exists",
+      "pass": true,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "figure.png exists",
+      "pass": true,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "figure.pdf exists",
+      "pass": true,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "provenance.json exists",
+      "pass": true,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "SVG has editable <text> for panels",
+      "pass": true,
+      "required": ">= 17",
+      "measured": 42
+    },
+    {
+      "name": "four elements present (problem/method/result/conclusion)",
+      "pass": true,
+      "required": "4 roles",
+      "measured": "all present"
+    },
+    {
+      "name": "PNG DPI >= requested",
+      "pass": true,
+      "required": 300,
+      "measured": 300
+    },
+    {
+      "name": "PNG structurally complete (IEND)",
+      "pass": true,
+      "required": true,
+      "measured": "complete"
+    },
+    {
+      "name": "PDF structurally complete (%%EOF)",
+      "pass": true,
+      "required": true,
+      "measured": "complete"
+    },
+    {
+      "name": "points>4 truncation recorded in provenance",
+      "pass": true,
+      "required": "all truncated panels logged",
+      "measured": "ok"
+    }
+  ]
+}

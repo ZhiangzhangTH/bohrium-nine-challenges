@@ -1,0 +1,13 @@
+case_id: case_jak_stat_feedback
+run_at: 2026-12-09T07:56:37.770424+00:00
+python: 3.11.9  matplotlib: 3.8.2
+
+1) verify_sources.py case_jak_stat_feedback.json case_jak_stat_feedback_material.txt .  -> rc=0
+2) render_mechanism.py case_jak_stat_feedback.json .  -> rc=0
+3) validate_outputs.py case_jak_stat_feedback.json . --kind figure  -> rc=0 (all_pass=True)
+4) assemble_result.py case_jak_stat_feedback.json .  -> rc=0 (status=complete)
+
+semantic_issues: 0
+spec_sha256: 63129cd002e1a37c9e75e980429943996caa9e2e3546ba923a94e76c89741942
+source_check: all_anchored=True n_checked=10
+layout: has_cycle=True edges_through_nodes=0

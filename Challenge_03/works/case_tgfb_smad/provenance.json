@@ -1,0 +1,85 @@
+{
+  "case_id": "case_tgfb_smad",
+  "title": "TGF-β/SMAD 通路：受体→R-SMAD→SMAD4→靶基因（人源 HSA）",
+  "generated_at": "2026-12-09T07:56:33.107270+00:00",
+  "spec_sha256": "8d9c65ed59357412f447a498126b9c239c2d676d55dcd935f1519af9205e1726",
+  "entities": [
+    {
+      "id": "LIG_TGFB1",
+      "label": "HSA:TGFB1 配体（蛋白）",
+      "source": "UniProt P01137 (TGFB1)"
+    },
+    {
+      "id": "REC_TGFBR2",
+      "label": "HSA:TGFBR2 受体（蛋白）",
+      "source": "UniProt P37173 (TGFBR2)"
+    },
+    {
+      "id": "REC_TGFBR1",
+      "label": "HSA:TGFBR1 受体（蛋白）",
+      "source": "UniProt P36897 (TGFBR1)"
+    },
+    {
+      "id": "CPLX_SMAD23",
+      "label": "HSA:SMAD2/3 复合物（复合物）",
+      "source": "UniProt Q15796 (SMAD2); UniProt P84022 (SMAD3)"
+    },
+    {
+      "id": "PROT_SMAD4",
+      "label": "HSA:SMAD4 共介导者（蛋白）",
+      "source": "UniProt Q13485 (SMAD4)"
+    },
+    {
+      "id": "PROT_SKI",
+      "label": "HSA:SKI 辅阻遏物（蛋白）",
+      "source": "UniProt P12755 (SKI)"
+    },
+    {
+      "id": "GENE_SNAI1",
+      "label": "HSA:SNAI1 靶基因（基因）",
+      "source": "UniProt O95863 (SNAI1)"
+    }
+  ],
+  "relationships": [
+    {
+      "from": "LIG_TGFB1",
+      "to": "REC_TGFBR2",
+      "type": "binds",
+      "source": "KEGG hsa04350 TGF-beta signaling pathway"
+    },
+    {
+      "from": "REC_TGFBR2",
+      "to": "REC_TGFBR1",
+      "type": "phosphorylates",
+      "source": "KEGG hsa04350 TGF-beta signaling pathway; UniProt P37173 (TGFBR2); UniProt P36897 (TGFBR1)"
+    },
+    {
+      "from": "REC_TGFBR1",
+      "to": "CPLX_SMAD23",
+      "type": "phosphorylates",
+      "source": "KEGG hsa04350 TGF-beta signaling pathway; UniProt Q15796 (SMAD2); UniProt P84022 (SMAD3)"
+    },
+    {
+      "from": "CPLX_SMAD23",
+      "to": "PROT_SMAD4",
+      "type": "binds",
+      "source": "KEGG hsa04350 TGF-beta signaling pathway; UniProt Q13485 (SMAD4)"
+    },
+    {
+      "from": "PROT_SMAD4",
+      "to": "GENE_SNAI1",
+      "type": "activates",
+      "source": "KEGG hsa04350 TGF-beta signaling pathway; UniProt O95863 (SNAI1)"
+    },
+    {
+      "from": "PROT_SKI",
+      "to": "CPLX_SMAD23",
+      "type": "inhibits",
+      "source": "UniProt P12755 (SKI)"
+    }
+  ],
+  "renderer": "render_schematic.py",
+  "render_wrapper": "render_mechanism.py",
+  "layout": "layered-dag",
+  "edge_trim": "box-border-aware"
+}

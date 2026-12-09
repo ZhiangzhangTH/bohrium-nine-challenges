@@ -1,0 +1,16 @@
+# Local synthetic fixture (authored 2026-12-09 for pipeline validation; not measured data, not an official hidden case).
+# Table S4 | growth_curve | OD600, mean +/- SD, n = 3
+Table S4 | growth_curve | WT_OD600 | 0,2,4,6,8,10,12 h
+Table S4 | growth_curve | WT_SD | 0,2,4,6,8,10,12 h
+Table S4 | growth_curve | delta-sodA_OD600 | 0,2,4,6,8,10,12 h
+Table S4 | growth_curve | delta-sodA_SD | 0,2,4,6,8,10,12 h
+Table S4 | growth_curve | delta-catA_OD600 | 0,2,4,6,8,10,12 h
+Table S4 | growth_curve | delta-catA_SD | 0,2,4,6,8,10,12 h
+time_h,WT_OD600,WT_SD,delta-sodA_OD600,delta-sodA_SD,delta-catA_OD600,delta-catA_SD
+0,0.08,0.01,0.08,0.01,0.08,0.01
+2,0.15,0.02,0.12,0.01,0.14,0.02
+4,0.34,0.03,0.21,0.02,0.28,0.02
+6,0.62,0.05,0.33,0.03,0.47,0.04
+8,0.91,0.06,0.45,0.04,0.66,0.05
+10,1.18,0.07,0.51,0.04,0.79,0.06
+12,1.24,0.08,0.49,0.05,0.81,0.06

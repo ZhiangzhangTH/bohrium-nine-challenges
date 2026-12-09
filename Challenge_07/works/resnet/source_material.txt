@@ -1,0 +1,60 @@
+# 源材料提取稿（source material）— ResNet
+paper_title: Deep Residual Learning for Image Recognition
+authors: Kaiming He, Xiangyu Zhang, Shaoqing Ren, Jian Sun
+venue: CVPR 2016; arXiv:1512.03385
+doi: 10.48550/arXiv.1512.03385
+note: 本文件是抽取阶段的产物（公开论文的压缩摘录，非全文）；数字均为原文 token。slidespec 的每条 source 与关键数字都须能回溯到本文件。
+
+## He et al. 2016, CVPR, arXiv:1512.03385, Abstract
+更深的神经网络更难训练。本文提出残差学习框架，使网络可以比以往深得多。
+把层重新表述为学习相对于层输入的残差函数，而不是学习无参照的函数。
+在 ImageNet 上评估最深 152 层的残差网络——比 VGG 深 8 倍，但复杂度更低。
+这些残差网络的集成在 ImageNet 测试集上取得 3.57% 的错误率，赢得 ILSVRC 2015 分类任务第一。
+在 CIFAR-10 上分析了 100 层与 1000 层的网络。
+仅因极深的表示，在 COCO 目标检测上取得 28% 的相对提升。
+在 ILSVRC 与 COCO 2015 的 ImageNet 检测、ImageNet 定位、COCO 检测、COCO 分割任务上均获第一。
+
+## He et al. 2016, CVPR, arXiv:1512.03385, §1 Introduction
+深层网络应能表示更复杂的函数，但朴素堆叠层数增加后，训练误差反而升高——称为退化问题。
+退化不是过拟合：34 层 plain 网络的训练误差高于 18 层 plain 网络。
+本文要回答：能否让极深网络更容易优化。
+
+## He et al. 2016, CVPR, arXiv:1512.03385, §3.1 Residual Learning
+把目标映射记为 H(x)。不让堆叠层直接拟合 H(x)，而是让它们拟合残差 F(x)=H(x)−x，
+原映射则写成 H(x)=F(x)+x。若恒等映射已是最优，优化器只需把残差压到零，比从头学恒等映射更容易。
+
+## He et al. 2016, CVPR, arXiv:1512.03385, §3.2 Identity Mapping by Shortcuts
+用 shortcut 连接实现恒等映射：y=F(x)+x。恒等 shortcut 不引入额外参数，也不增加计算复杂度。
+残差块可以堆叠，shortcut 在维度不匹配时用线性投影对齐。
+
+## He et al. 2016, CVPR, arXiv:1512.03385, §3.3 Network Architectures
+在 ImageNet 上评估 18、34、50、101、152 层的残差网络。
+深层网络使用瓶颈块：1×1 降维、3×3 卷积、1×1 升维，以控制计算量。
+152 层网络比 VGG 深 8 倍，但复杂度更低；全部结构端到端训练，不依赖额外技巧。
+
+## He et al. 2016, CVPR, arXiv:1512.03385, §4.1 ImageNet Classification
+残差网络在 ImageNet 上的集成取得 3.57% 的 top-5 错误率，获 ILSVRC 2015 分类第一。
+在 18–152 层范围内，更深的残差网络持续优于更浅的网络；同等深度下残差网络优于 plain 网络。
+
+## He et al. 2016, CVPR, arXiv:1512.03385, §4.2 CIFAR-10 and Analysis
+在 CIFAR-10 上成功训练 100 层与 1000 层的残差网络。
+极深模型的收益递减：层数继续增加并不保证更好；训练极深网络的计算成本很高。
+残差块可直接用于检测与分割：COCO 目标检测取得 28% 的相对提升。
+
+## He et al. 2016, CVPR, arXiv:1512.03385, §4.2 / Abstract
+本文没有给出残差为何更易优化的理论证明，解释主要是优化层面的经验分析。
+结论基于 ImageNet、CIFAR-10 与 COCO 等视觉任务，未覆盖非视觉领域。
+ILSVRC 与 COCO 2015 的检测、定位、分割第一名均使用了残差网络。
+
+## SOURCE INDEX（每行与 slidespec 中某条 source 逐字一致，供 verify_sources.py 锚定核对）
+He et al. 2016, CVPR, arXiv:1512.03385, Abstract
+He et al. 2016, CVPR, arXiv:1512.03385, §1 Introduction
+He et al. 2016, CVPR, arXiv:1512.03385, §3.1 Residual Learning
+He et al. 2016, CVPR, arXiv:1512.03385, §3.2 Identity Mapping by Shortcuts
+He et al. 2016, CVPR, arXiv:1512.03385, §3.3 Network Architectures
+He et al. 2016, CVPR, arXiv:1512.03385, §4.1 ImageNet Classification
+He et al. 2016, CVPR, arXiv:1512.03385, §4.2 CIFAR-10 and Analysis
+He et al. 2016, CVPR, arXiv:1512.03385, §4.2 / Abstract
+
+## KEY NUMBERS（供数字一致性核对；与 slides 中的数字 token 一一对应）
+1 3 8 18 28 34 50 100 101 152 1000 3.57 2015 2016

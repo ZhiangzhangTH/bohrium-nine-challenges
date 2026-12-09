@@ -1,0 +1,98 @@
+{
+  "case_id": "case_nrf2_keap1",
+  "title": "KEAP1–NFE2L2(NRF2) 抗氧化反应：胞质滞留→核转位→ARE 靶基因（人源 HSA）",
+  "entities": [
+    {
+      "id": "MOL_ROS",
+      "label": "HSA:活性氧 ROS（代谢物）",
+      "kind": "component",
+      "source": "Gene Ontology GO:0034599 (cellular response to oxidative stress)"
+    },
+    {
+      "id": "PROT_KEAP1",
+      "label": "HSA:KEAP1 衔接蛋白（蛋白）",
+      "kind": "protein",
+      "source": "UniProt Q14145 (KEAP1)"
+    },
+    {
+      "id": "PROT_CUL3",
+      "label": "HSA:CUL3 泛素连接酶组分（蛋白）",
+      "kind": "protein",
+      "source": "UniProt Q13618 (CUL3)"
+    },
+    {
+      "id": "TF_NFE2L2",
+      "label": "HSA:NFE2L2/NRF2 转录因子（蛋白）",
+      "kind": "protein",
+      "source": "UniProt Q16236 (NFE2L2)"
+    },
+    {
+      "id": "CMP_NUCLEUS",
+      "label": "细胞核（区室）",
+      "kind": "compartment",
+      "source": "Gene Ontology GO:0005634 (nucleus)"
+    },
+    {
+      "id": "GENE_HMOX1",
+      "label": "HSA:HMOX1 靶基因（基因）",
+      "kind": "gene",
+      "source": "UniProt P09601 (HMOX1)"
+    },
+    {
+      "id": "GENE_NQO1",
+      "label": "HSA:NQO1 靶基因（基因）",
+      "kind": "gene",
+      "source": "UniProt P15559 (NQO1)"
+    }
+  ],
+  "relationships": [
+    {
+      "from": "MOL_ROS",
+      "to": "PROT_KEAP1",
+      "type": "inhibits",
+      "source": "Gene Ontology GO:0034599 (cellular response to oxidative stress); Reactome R-HSA-9755511 KEAP1-NFE2L2 pathway"
+    },
+    {
+      "from": "PROT_KEAP1",
+      "to": "TF_NFE2L2",
+      "type": "binds",
+      "source": "Reactome R-HSA-9755511 KEAP1-NFE2L2 pathway"
+    },
+    {
+      "from": "PROT_CUL3",
+      "to": "TF_NFE2L2",
+      "type": "modifies",
+      "source": "Reactome R-HSA-9755511 KEAP1-NFE2L2 pathway; UniProt Q13618 (CUL3)"
+    },
+    {
+      "from": "TF_NFE2L2",
+      "to": "CMP_NUCLEUS",
+      "type": "transports",
+      "source": "Reactome R-HSA-9755511 KEAP1-NFE2L2 pathway"
+    },
+    {
+      "from": "TF_NFE2L2",
+      "to": "GENE_HMOX1",
+      "type": "activates",
+      "source": "Reactome R-HSA-9755511 KEAP1-NFE2L2 pathway; UniProt P09601 (HMOX1); UniProt P15559 (NQO1)"
+    },
+    {
+      "from": "TF_NFE2L2",
+      "to": "GENE_NQO1",
+      "type": "activates",
+      "source": "Reactome R-HSA-9755511 KEAP1-NFE2L2 pathway; UniProt P09601 (HMOX1); UniProt P15559 (NQO1)"
+    }
+  ],
+  "legend": {
+    "inhibits": "抑制",
+    "binds": "结合",
+    "modifies": "泛素化（修饰）",
+    "transports": "转运",
+    "activates": "激活"
+  },
+  "export": {
+    "width_in": 9.0,
+    "height_in": 5.2,
+    "dpi": 300
+  }
+}

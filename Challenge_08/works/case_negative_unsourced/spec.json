@@ -1,0 +1,71 @@
+{
+  "case_id": "case_negative_unsourced",
+  "title": "GNoME 产业化简报（负例：含未锚定断言与夸大数字）",
+  "n_slides": 5,
+  "brief": {
+    "goal": "演示失败路径：当页面出现源材料中不存在的断言与数字时，来源锚定必须拦截，结果只能标 partial",
+    "audience": "项目管理 / 产业合作方，关注可落地清单与时间表",
+    "duration_minutes": 15,
+    "pages": 4,
+    "narrative": "产出→“已合成”进展→应用清单→产业化建议"
+  },
+  "output_contract": {
+    "case_id": "case_negative_unsourced",
+    "audience": "program management / industry partners",
+    "duration_minutes": 15,
+    "pages": 4,
+    "narrative": "intentionally invalid demo (unsourced claims)",
+    "goal": "exercise the failure path: verify_sources must fail, result must be partial",
+    "page_budget_rule": "2 <= pages <= ceil(duration_minutes / 3); title slide excluded",
+    "evidence_policy": "负例：保留原始（错误）标注，展示拦截结果",
+    "preview": "runtime uses office-renderer for PDF/PNG; locally unavailable (not claimed)",
+    "source": "Merchant et al., Nature 624, 80–85 (2023), DOI 10.1038/s41586-023-06735-9",
+    "expected_failure": "slide 2 and slide 4 sources are not in source_material; verify_sources rc=1; result status=partial"
+  },
+  "slides": [
+    {
+      "title": "项目产出是 381,000 个新凸包条目，可用于产业筛选",
+      "bullets": [
+        "381,000 条新条目进入更新后的凸包",
+        "稳定晶体总数达到 421,000",
+        "条目将开放用于层状材料与固态电解质筛选"
+      ],
+      "notes": "【讲解要点】\n1. 对产业听众先讲产出规模，但必须区分“计算条目”与“可采材料”。\n2. 本页数字均来自原文，可作为后续页的基线。\n3. 本页唯一主张：可筛选的候选池扩大了。\n【证据强度】强：DFT 凸包计算口径明确。\n【问答口径】\nQ1: “这些条目能直接买吗？” → A: 不能，它们是计算条目，需要合成与验证。\nQ2: “数据何时开放？” → A: 原文说最终凸包条目将开放筛选，具体时间表未给。",
+      "source": "Given that discovered materials compete for stability, the updated convex hull consists of 381,000 new entries for a total of 421,000 stable crystals, representing an-order-of-magnitude expansion from all previous discoveries.",
+      "evidence_strength": "强"
+    },
+    {
+      "title": "已有 1,200 个候选进入实验合成，产业化路径已验证",
+      "bullets": [
+        "1,200 个候选已完成实验合成",
+        "实验验证覆盖率行业领先",
+        "合作方可直接进入器件打样"
+      ],
+      "notes": "【讲解要点】\n1. 这是负例中的问题页：把“实验匹配”夸大成“已合成 1,200 个”，并据此声称产业化路径已验证。\n2. 原文只报告 736 个独立实验匹配，且是回溯匹配，不是本项目合成。\n3. 本页唯一主张（错误）：产业化路径已打通。\n【证据强度】强（错误标注：无来源支撑，应改为 弱/不适用）。\n【问答口径】\nQ1: “1,200 这个数从哪来？” → A: 源材料中没有这个数字；正确口径是 736 个独立实验匹配。\nQ2: “能直接器件打样吗？” → A: 不能，论文未做器件验证。",
+      "source": "§4 实验验证：1,200 个候选已合成",
+      "evidence_strength": "强"
+    },
+    {
+      "title": "固态电池方向筛出 528 个 Li-ion 导体候选",
+      "bullets": [
+        "528 个 Li-ion 导体候选，25 倍于原研究",
+        "属于计算筛选清单，不是实测电导",
+        "适合作为固态电解质的第一层候选"
+      ],
+      "notes": "【讲解要点】\n1. 这一页给出可用的应用清单，但仍要标注“计算筛选”。\n2. 与问题页形成对照：真实数字有来源，夸大数字没有。\n3. 本页唯一主张：固态电解质方向有可筛选的候选池。\n【证据强度】中：筛选结果可复核，未做电化学实测。\n【问答口径】\nQ1: “528 个都验证过离子电导吗？” → A: 没有，是计算筛选候选。\nQ2: “25 倍是与谁比？” → A: 与原文引用的原始 holistic 筛选研究比。",
+      "source": "we find 528 promising Li-ion conductors among GNoME discoveries, a 25 times increase compared with the original study.",
+      "evidence_strength": "中"
+    },
+    {
+      "title": "建议合作方按 1,200 个已合成清单直接做器件",
+      "bullets": [
+        "按 1,200 个已合成清单分配打样任务",
+        "跳过小批合成验证以节省时间",
+        "以器件性能作为唯一验收指标"
+      ],
+      "notes": "【讲解要点】\n1. 第二处问题页：建议建立在不存在的数据与跳步流程上。\n2. 正确做法是先小批合成与表征，再做器件；论文未给器件结论。\n3. 本页唯一主张（错误）：可以跳过合成验证。\n【证据强度】弱（错误标注：建议本身无依据，应删除）。\n【问答口径】\nQ1: “为什么不能跳过合成验证？” → A: 计算稳定不等于可合成，且 736 只是回溯匹配。\nQ2: “应该怎么排？” → A: 先小批合成与 r2SCAN/AIMD 复核，再谈器件。",
+      "source": "§6 产业化建议",
+      "evidence_strength": "弱"
+    }
+  ]
+}

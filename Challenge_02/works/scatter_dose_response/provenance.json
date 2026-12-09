@@ -1,0 +1,21 @@
+{
+  "case_id": "v3_scatter_dose_response",
+  "title": "剂量-抑制率关系",
+  "generated_at": "2026-12-09T07:20:02.150831+00:00",
+  "spec_sha256": "ba1cf312cc4bb4ea0c4a549d57d642ded981b9ae0df8ef33c0f3ab23ec585b8f",
+  "entities": [
+    {
+      "id": "series_compound_A",
+      "label": "compound-A",
+      "source": "Table S3 | dose_response | compound-A_inhibition | 2,4,6,8,10,12 ug/mL"
+    },
+    {
+      "id": "series_compound_B",
+      "label": "compound-B",
+      "source": "Table S3 | dose_response | compound-B_inhibition | 2,4,6,8,10,12 ug/mL"
+    }
+  ],
+  "relationships": [],
+  "renderer": "render_chart.py",
+  "chart_type": "scatter"
+}

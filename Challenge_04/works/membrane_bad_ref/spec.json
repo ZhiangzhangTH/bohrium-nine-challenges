@@ -1,0 +1,18 @@
+{
+  "case_id": "membrane_bad_ref",
+  "title": "负例：关系引用被漏抽的压力表（render 应报 unknown entity id）",
+  "source_text": "实验装置：膜分离池(1)、循环泵(2)、压力表(3)与渗透液瓶(4)。膜分离池(1)出口接循环泵(2)；循环泵(2)出口接压力表(3)；膜分离池(1)渗透侧接渗透液瓶(4)。",
+  "n_entities": 3,
+  "n_relationships": 2,
+  "entities": [
+    {"id": "membrane_pool", "kind": "component", "label": "膜分离池", "source": "膜分离池(1)"},
+    {"id": "pump", "kind": "component", "label": "循环泵", "source": "循环泵(2)"},
+    {"id": "permeate", "kind": "component", "label": "渗透液瓶", "source": "渗透液瓶(4)"}
+  ],
+  "relationships": [
+    {"from": "membrane_pool", "to": "pump", "type": "flows_to", "source": "膜分离池(1)出口接循环泵(2)"},
+    {"from": "pump", "to": "gauge", "type": "flows_to", "source": "循环泵(2)出口接压力表(3)"}
+  ],
+  "legend": {"flows_to": "物料/接口流向"},
+  "export": {"width_in": 7.0, "height_in": 4.0, "dpi": 300}
+}

@@ -1,0 +1,30 @@
+{
+  "case_id": "case_review_board",
+  "renderer": "office-renderer",
+  "renderer_available": false,
+  "pdf": null,
+  "png": null,
+  "structural_check": {
+    "pptx_opens": true,
+    "n_slides": 5,
+    "n_slides_with_notes": 4,
+    "pptx_bytes": 43406
+  },
+  "font_probe": {
+    "service": "font-discovery",
+    "service_available": false,
+    "local_cjk_fonts": [
+      "FZXiaoBiaoSong-B05S",
+      "FangSong",
+      "FangSong_GB2312",
+      "Microsoft JhengHei",
+      "Microsoft YaHei",
+      "Noto Sans SC",
+      "STSong",
+      "SimHei"
+    ],
+    "note": "build_pptx uses the python-pptx default theme font; East Asian glyphs rely on the renderer's font fallback. No Office renderer is installed locally, so glyph coverage is NOT verified."
+  },
+  "checked_at": "2026-12-09T07:44:50.480165+00:00",
+  "note": "本地无 office-renderer / LibreOffice，未生成 PDF/PNG 预览；本记录只证明 OOXML 可被 python-pptx 打开。运行期应在平台用 office-renderer 渲染后再判定字体/配色/母版合规。"
+}

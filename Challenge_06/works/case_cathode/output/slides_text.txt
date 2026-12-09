@@ -1,0 +1,25 @@
+[slide 1] Surface reconstruction governs capacity fade in Ni-rich NCM811 cathodes
+[slide 2] 高电压下 NCM811 的容量衰减是产业化必须跨过的门槛
+[slide 2] • NCM811 比容量约 200 mAh/g
+• 4.3 V 以上容量衰减快
+• 表层氧流失是主要嫌疑
+[slide 3] 氧流失驱动的层状—尖晶石重构发生在颗粒表层
+[slide 3] • 晶格氧流失触发层状→尖晶石转变
+• 重构从颗粒表面向体相推进
+• 示意路径见 Fig. 1B，不是实测图像
+[slide 4] 软包电池在 3.0–4.5 V、C/3、25 C 下循环 500 圈
+[slide 4] • 3.0–4.5 V，C/3，25 C
+• XPS + STEM-EELS 表征表面化学
+• 循环协议见 Fig. 2A
+[slide 5] 4.5 V 截止 500 圈后容量保持率为 71%
+[slide 5] • 500 圈容量保持 71%
+• 平均库仑效率 99.82%
+• 4.3 V 与 4.5 V 对比见 Fig. 3C
+[slide 6] 阻抗增长与 4 nm 岩盐相表层同步出现
+[slide 6] • 电荷转移阻抗 38→146 ohm
+• 表面形成约 4 nm NiO 型岩盐层
+• 阻抗分解见 Table 2
+[slide 7] ALD Al2O3 包覆把保持率提升到 84%，但只验证了一批材料
+[slide 7] • 2 nm ALD Al2O3 包覆后保持率 84%
+• 降解机理总结见 Fig. 5D
+• 限制：单一批次、缺全电池热数据

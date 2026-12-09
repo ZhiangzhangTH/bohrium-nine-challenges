@@ -1,0 +1,804 @@
+{
+  "case_id": "case_compact",
+  "template": "template.pptx",
+  "template_sha256": "d79deb346839ea6554d54ec0c8915e16a8b6f1f1e79f15520c30464c75d8dbb1",
+  "pptx_sha256": "0ff345b4f39137a36b0d35ae1e31b09707710dfc9fffcef5bed633682f6ea422",
+  "generated_at": "2026-12-09T07:51:59.390452+00:00",
+  "builder": "apply_template.py",
+  "n_slides": 4,
+  "masters_used": [
+    "学术汇报母版"
+  ],
+  "layouts_used": [
+    "封面版式",
+    "内容版式",
+    "内容版式",
+    "内容版式"
+  ],
+  "all_pass": true,
+  "assertions": {
+    "layouts_match": true,
+    "placeholders_verified": true,
+    "placeholder_idx_match": true,
+    "positions_inherited": true,
+    "footers_from_layout_placeholder": true,
+    "no_handwritten_textboxes": true,
+    "renderer_available": false
+  },
+  "global_checks": [
+    {
+      "check": "target master present in deck",
+      "pass": true,
+      "expected": "学术汇报母版",
+      "found": [
+        "学术汇报母版"
+      ]
+    },
+    {
+      "check": "slide count == cover + spec.slides",
+      "pass": true,
+      "expected": 4,
+      "found": 4
+    },
+    {
+      "check": "master bodyStyle defines buChar (bullet source)",
+      "pass": true,
+      "found": true
+    },
+    {
+      "check": "deck-wide non-placeholder textbox count == 0",
+      "pass": true,
+      "found": 0
+    }
+  ],
+  "slides": [
+    {
+      "slide_index": 1,
+      "kind": "cover",
+      "layout": {
+        "requested": "封面版式",
+        "actual": "封面版式",
+        "index": 0,
+        "master": "学术汇报母版",
+        "master_index": 0
+      },
+      "placeholder_map": [
+        {
+          "idx": 0,
+          "role": "title",
+          "type": "CENTER_TITLE (3)",
+          "is_placeholder": true,
+          "shape_id": 2,
+          "text": "AlphaFold 3：三条可复核的结论",
+          "text_matches_spec": true,
+          "spPr_has_xfrm": false,
+          "position_inherited_from_layout": true,
+          "effective_left_in": 1.1,
+          "layout_left_in": 1.1,
+          "effective_top_in": 1.95,
+          "layout_top_in": 1.95,
+          "explicit_size_pt": 36.0
+        },
+        {
+          "idx": 1,
+          "role": "subtitle",
+          "type": "SUBTITLE (4)",
+          "is_placeholder": true,
+          "shape_id": 3,
+          "text": "Abramson et al., Nature 630, 493–500 (2024)",
+          "text_matches_spec": true,
+          "spPr_has_xfrm": false,
+          "position_inherited_from_layout": true,
+          "effective_left_in": 1.15,
+          "layout_left_in": 1.15,
+          "effective_top_in": 4.2,
+          "layout_top_in": 4.2,
+          "explicit_size_pt": 18.0
+        }
+      ],
+      "footer": {
+        "idx": 11,
+        "is_placeholder": true,
+        "type": "FOOTER (15)",
+        "text": "AlphaFold 3 · 三页摘要 · 2024",
+        "from_layout_placeholder": true
+      },
+      "slide_number": null,
+      "non_placeholder_textboxes": 0,
+      "bullets": {
+        "inherited_from_layout": null,
+        "layout_defines_bullet": false
+      },
+      "source": null,
+      "fit": {
+        "title": {
+          "estimated_lines": 1.0,
+          "capacity_lines": 4.1,
+          "overflow": false,
+          "pt": 36.0,
+          "base_pt": 36.0,
+          "actions": [],
+          "needs_split": false,
+          "box_w_in": 11.0,
+          "box_h_in": 2.15
+        }
+      },
+      "checks": [
+        {
+          "check": "slide_layout.name matches target",
+          "pass": true,
+          "expected": "封面版式",
+          "found": "封面版式",
+          "layout_index": 0
+        },
+        {
+          "check": "slide inherits from target master",
+          "pass": true,
+          "expected": "学术汇报母版",
+          "found": "学术汇报母版"
+        },
+        {
+          "check": "cover uses real template layout (not Blank)",
+          "pass": true,
+          "found": "封面版式"
+        },
+        {
+          "check": "placeholder idx=0 (title) present",
+          "pass": true,
+          "idx": 0,
+          "is_placeholder": true,
+          "found_idx": 0,
+          "type": "CENTER_TITLE (3)",
+          "shape_id": 2
+        },
+        {
+          "check": "placeholder idx=0 text == spec",
+          "pass": true,
+          "idx": 0,
+          "expected": "AlphaFold 3：三条可复核的结论",
+          "found": "AlphaFold 3：三条可复核的结论"
+        },
+        {
+          "check": "placeholder idx=0 position inherited from layout",
+          "pass": true,
+          "idx": 0,
+          "explicit_xfrm": false,
+          "slide_left": 1.1,
+          "layout_left": 1.1
+        },
+        {
+          "check": "placeholder idx=1 (subtitle) present",
+          "pass": true,
+          "idx": 1,
+          "is_placeholder": true,
+          "found_idx": 1,
+          "type": "SUBTITLE (4)",
+          "shape_id": 3
+        },
+        {
+          "check": "placeholder idx=1 text == spec",
+          "pass": true,
+          "idx": 1,
+          "expected": "Abramson et al., Nature 630, 493–500 (2024)",
+          "found": "Abramson et al., Nature 630, 493–500 (2024)"
+        },
+        {
+          "check": "placeholder idx=1 position inherited from layout",
+          "pass": true,
+          "idx": 1,
+          "explicit_xfrm": false,
+          "slide_left": 1.15,
+          "layout_left": 1.15
+        },
+        {
+          "check": "footer is a real FOOTER placeholder (idx=11)",
+          "pass": true,
+          "idx": 11,
+          "type": "FOOTER (15)",
+          "is_placeholder": true,
+          "text": "AlphaFold 3 · 三页摘要 · 2024"
+        },
+        {
+          "check": "footer text matches template/slide footer_text",
+          "pass": true,
+          "expected": "AlphaFold 3 · 三页摘要 · 2024",
+          "found": "AlphaFold 3 · 三页摘要 · 2024"
+        },
+        {
+          "check": "layout also declares FOOTER placeholder (inheritance source)",
+          "pass": true,
+          "layout_has_footer": true
+        },
+        {
+          "check": "no slide-number placeholder on cover (as configured)",
+          "pass": true
+        },
+        {
+          "check": "no hand-written textboxes carrying content",
+          "pass": true,
+          "stray": []
+        },
+        {
+          "check": "master decoration not copied onto slide (inherited)",
+          "pass": true,
+          "copies": []
+        }
+      ],
+      "all_pass": true
+    },
+    {
+      "slide_index": 2,
+      "kind": "content",
+      "layout": {
+        "requested": "内容版式",
+        "actual": "内容版式",
+        "index": 1,
+        "master": "学术汇报母版",
+        "master_index": 0
+      },
+      "placeholder_map": [
+        {
+          "idx": 0,
+          "role": "title",
+          "type": "TITLE (1)",
+          "is_placeholder": true,
+          "shape_id": 2,
+          "text": "结论一：一个框架覆盖多类生物分子",
+          "text_matches_spec": true,
+          "spPr_has_xfrm": false,
+          "position_inherited_from_layout": true,
+          "effective_left_in": 0.72,
+          "layout_left_in": 0.72,
+          "effective_top_in": 0.5,
+          "layout_top_in": 0.5,
+          "explicit_size_pt": 30.0
+        },
+        {
+          "idx": 1,
+          "role": "body",
+          "type": "OBJECT (7)",
+          "is_placeholder": true,
+          "shape_id": 3,
+          "text": "同一模型预测蛋白、核酸、小分子、离子与修饰残基的联合结构（Abstract）\n在除一个类别外的所有类别上，优于只做单一任务的专用方法（Fig. 1c）\n不再需要为每类相互作用单独训练专用预测器（Introduction）",
+          "text_matches_spec": true,
+          "spPr_has_xfrm": false,
+          "position_inherited_from_layout": true,
+          "effective_left_in": 0.78,
+          "layout_left_in": 0.78,
+          "effective_top_in": 2.02,
+          "layout_top_in": 2.02,
+          "explicit_size_pt": 18.0
+        }
+      ],
+      "footer": {
+        "idx": 11,
+        "is_placeholder": true,
+        "type": "FOOTER (15)",
+        "text": "AlphaFold 3 · 三页摘要 · 2024",
+        "from_layout_placeholder": true
+      },
+      "slide_number": {
+        "idx": 12,
+        "is_placeholder": true,
+        "field": "slidenum",
+        "value": 2
+      },
+      "non_placeholder_textboxes": 0,
+      "bullets": {
+        "inherited_from_layout": true,
+        "layout_defines_bullet": true
+      },
+      "source": "Abramson et al. 2024, Nature 630:493–500, Abstract / Fig. 1a–b",
+      "fit": {
+        "title": {
+          "estimated_lines": 1.0,
+          "capacity_lines": 3.1,
+          "overflow": false,
+          "pt": 30.0,
+          "base_pt": 30.0,
+          "actions": [],
+          "needs_split": false,
+          "box_w_in": 11.9,
+          "box_h_in": 1.35
+        },
+        "body": {
+          "estimated_lines": 3.5,
+          "capacity_lines": 14.8,
+          "overflow": false,
+          "pt": 18.0,
+          "base_pt": 18.0,
+          "actions": [],
+          "needs_split": false
+        }
+      },
+      "checks": [
+        {
+          "check": "slide_layout.name matches target",
+          "pass": true,
+          "expected": "内容版式",
+          "found": "内容版式",
+          "layout_index": 1
+        },
+        {
+          "check": "slide inherits from target master",
+          "pass": true,
+          "expected": "学术汇报母版",
+          "found": "学术汇报母版"
+        },
+        {
+          "check": "placeholder idx=0 (title) present",
+          "pass": true,
+          "idx": 0,
+          "is_placeholder": true,
+          "found_idx": 0,
+          "type": "TITLE (1)",
+          "shape_id": 2
+        },
+        {
+          "check": "placeholder idx=0 text == spec",
+          "pass": true,
+          "idx": 0,
+          "expected": "结论一：一个框架覆盖多类生物分子",
+          "found": "结论一：一个框架覆盖多类生物分子"
+        },
+        {
+          "check": "placeholder idx=0 position inherited from layout",
+          "pass": true,
+          "idx": 0,
+          "explicit_xfrm": false,
+          "slide_left": 0.72,
+          "layout_left": 0.72
+        },
+        {
+          "check": "placeholder idx=1 (body) present",
+          "pass": true,
+          "idx": 1,
+          "is_placeholder": true,
+          "found_idx": 1,
+          "type": "OBJECT (7)",
+          "shape_id": 3
+        },
+        {
+          "check": "placeholder idx=1 text == spec",
+          "pass": true,
+          "idx": 1,
+          "expected": "同一模型预测蛋白、核酸、小分子、离子与修饰残基的联合结构（Abstract）\n在除一个类别外的所有类别上，优于只做单一任务的专用方法（Fig. 1c）\n不再需要",
+          "found": "同一模型预测蛋白、核酸、小分子、离子与修饰残基的联合结构（Abstract）\n在除一个类别外的所有类别上，优于只做单一任务的专用方法（Fig. 1c）\n不再需要"
+        },
+        {
+          "check": "placeholder idx=1 position inherited from layout",
+          "pass": true,
+          "idx": 1,
+          "explicit_xfrm": false,
+          "slide_left": 0.78,
+          "layout_left": 0.78
+        },
+        {
+          "check": "footer is a real FOOTER placeholder (idx=11)",
+          "pass": true,
+          "idx": 11,
+          "type": "FOOTER (15)",
+          "is_placeholder": true,
+          "text": "AlphaFold 3 · 三页摘要 · 2024"
+        },
+        {
+          "check": "footer text matches template/slide footer_text",
+          "pass": true,
+          "expected": "AlphaFold 3 · 三页摘要 · 2024",
+          "found": "AlphaFold 3 · 三页摘要 · 2024"
+        },
+        {
+          "check": "layout also declares FOOTER placeholder (inheritance source)",
+          "pass": true,
+          "layout_has_footer": true
+        },
+        {
+          "check": "slide number placeholder contains slidenum field",
+          "pass": true,
+          "idx": 12,
+          "is_field": true
+        },
+        {
+          "check": "no hand-written textboxes carrying content",
+          "pass": true,
+          "stray": []
+        },
+        {
+          "check": "bullets inherited from layout lstStyle (no buChar on slide)",
+          "pass": true,
+          "explicit_bullet_on_slide": false,
+          "layout_defines_bullet": true
+        },
+        {
+          "check": "master decoration not copied onto slide (inherited)",
+          "pass": true,
+          "copies": []
+        }
+      ],
+      "all_pass": true
+    },
+    {
+      "slide_index": 3,
+      "kind": "content",
+      "layout": {
+        "requested": "内容版式",
+        "actual": "内容版式",
+        "index": 1,
+        "master": "学术汇报母版",
+        "master_index": 0
+      },
+      "placeholder_map": [
+        {
+          "idx": 0,
+          "role": "title",
+          "type": "TITLE (1)",
+          "is_placeholder": true,
+          "shape_id": 2,
+          "text": "结论二：蛋白–配体与蛋白–核酸的精度提升",
+          "text_matches_spec": true,
+          "spPr_has_xfrm": false,
+          "position_inherited_from_layout": true,
+          "effective_left_in": 0.72,
+          "layout_left_in": 0.72,
+          "effective_top_in": 0.5,
+          "layout_top_in": 0.5,
+          "explicit_size_pt": 30.0
+        },
+        {
+          "idx": 1,
+          "role": "body",
+          "type": "OBJECT (7)",
+          "is_placeholder": true,
+          "shape_id": 3,
+          "text": "PoseBusters 评估集包含 428 个 2021 年后发布的蛋白–配体结构\n相对 Vina 等经典对接显著更优（P = 2.27 × 10−13）\n相对 RoseTTAFold All-Atom 显著更优（P = 4.45 × 10−25）\n蛋白–核酸接口精度高于核酸专用预测器（Fig. 1c）",
+          "text_matches_spec": true,
+          "spPr_has_xfrm": false,
+          "position_inherited_from_layout": true,
+          "effective_left_in": 0.78,
+          "layout_left_in": 0.78,
+          "effective_top_in": 2.02,
+          "layout_top_in": 2.02,
+          "explicit_size_pt": 18.0
+        }
+      ],
+      "footer": {
+        "idx": 11,
+        "is_placeholder": true,
+        "type": "FOOTER (15)",
+        "text": "AlphaFold 3 · 三页摘要 · 2024",
+        "from_layout_placeholder": true
+      },
+      "slide_number": {
+        "idx": 12,
+        "is_placeholder": true,
+        "field": "slidenum",
+        "value": 3
+      },
+      "non_placeholder_textboxes": 0,
+      "bullets": {
+        "inherited_from_layout": true,
+        "layout_defines_bullet": true
+      },
+      "source": "Abramson et al. 2024, Nature 630:493–500, Results: PoseBusters (Fig. 1c)",
+      "fit": {
+        "title": {
+          "estimated_lines": 1.0,
+          "capacity_lines": 3.1,
+          "overflow": false,
+          "pt": 30.0,
+          "base_pt": 30.0,
+          "actions": [],
+          "needs_split": false,
+          "box_w_in": 11.9,
+          "box_h_in": 1.35
+        },
+        "body": {
+          "estimated_lines": 4.8,
+          "capacity_lines": 14.8,
+          "overflow": false,
+          "pt": 18.0,
+          "base_pt": 18.0,
+          "actions": [],
+          "needs_split": false
+        }
+      },
+      "checks": [
+        {
+          "check": "slide_layout.name matches target",
+          "pass": true,
+          "expected": "内容版式",
+          "found": "内容版式",
+          "layout_index": 1
+        },
+        {
+          "check": "slide inherits from target master",
+          "pass": true,
+          "expected": "学术汇报母版",
+          "found": "学术汇报母版"
+        },
+        {
+          "check": "placeholder idx=0 (title) present",
+          "pass": true,
+          "idx": 0,
+          "is_placeholder": true,
+          "found_idx": 0,
+          "type": "TITLE (1)",
+          "shape_id": 2
+        },
+        {
+          "check": "placeholder idx=0 text == spec",
+          "pass": true,
+          "idx": 0,
+          "expected": "结论二：蛋白–配体与蛋白–核酸的精度提升",
+          "found": "结论二：蛋白–配体与蛋白–核酸的精度提升"
+        },
+        {
+          "check": "placeholder idx=0 position inherited from layout",
+          "pass": true,
+          "idx": 0,
+          "explicit_xfrm": false,
+          "slide_left": 0.72,
+          "layout_left": 0.72
+        },
+        {
+          "check": "placeholder idx=1 (body) present",
+          "pass": true,
+          "idx": 1,
+          "is_placeholder": true,
+          "found_idx": 1,
+          "type": "OBJECT (7)",
+          "shape_id": 3
+        },
+        {
+          "check": "placeholder idx=1 text == spec",
+          "pass": true,
+          "idx": 1,
+          "expected": "PoseBusters 评估集包含 428 个 2021 年后发布的蛋白–配体结构\n相对 Vina 等经典对接显著更优（P = 2.27 × 10−13）\n相对",
+          "found": "PoseBusters 评估集包含 428 个 2021 年后发布的蛋白–配体结构\n相对 Vina 等经典对接显著更优（P = 2.27 × 10−13）\n相对"
+        },
+        {
+          "check": "placeholder idx=1 position inherited from layout",
+          "pass": true,
+          "idx": 1,
+          "explicit_xfrm": false,
+          "slide_left": 0.78,
+          "layout_left": 0.78
+        },
+        {
+          "check": "footer is a real FOOTER placeholder (idx=11)",
+          "pass": true,
+          "idx": 11,
+          "type": "FOOTER (15)",
+          "is_placeholder": true,
+          "text": "AlphaFold 3 · 三页摘要 · 2024"
+        },
+        {
+          "check": "footer text matches template/slide footer_text",
+          "pass": true,
+          "expected": "AlphaFold 3 · 三页摘要 · 2024",
+          "found": "AlphaFold 3 · 三页摘要 · 2024"
+        },
+        {
+          "check": "layout also declares FOOTER placeholder (inheritance source)",
+          "pass": true,
+          "layout_has_footer": true
+        },
+        {
+          "check": "slide number placeholder contains slidenum field",
+          "pass": true,
+          "idx": 12,
+          "is_field": true
+        },
+        {
+          "check": "no hand-written textboxes carrying content",
+          "pass": true,
+          "stray": []
+        },
+        {
+          "check": "bullets inherited from layout lstStyle (no buChar on slide)",
+          "pass": true,
+          "explicit_bullet_on_slide": false,
+          "layout_defines_bullet": true
+        },
+        {
+          "check": "master decoration not copied onto slide (inherited)",
+          "pass": true,
+          "copies": []
+        }
+      ],
+      "all_pass": true
+    },
+    {
+      "slide_index": 4,
+      "kind": "content",
+      "layout": {
+        "requested": "内容版式",
+        "actual": "内容版式",
+        "index": 1,
+        "master": "学术汇报母版",
+        "master_index": 0
+      },
+      "placeholder_map": [
+        {
+          "idx": 0,
+          "role": "title",
+          "type": "TITLE (1)",
+          "is_placeholder": true,
+          "shape_id": 2,
+          "text": "结论三：边界清楚，失败模式可定位",
+          "text_matches_spec": true,
+          "spPr_has_xfrm": false,
+          "position_inherited_from_layout": true,
+          "effective_left_in": 0.72,
+          "layout_left_in": 0.72,
+          "effective_top_in": 0.5,
+          "layout_top_in": 0.5,
+          "explicit_size_pt": 30.0
+        },
+        {
+          "idx": 1,
+          "role": "body",
+          "type": "OBJECT (7)",
+          "is_placeholder": true,
+          "shape_id": 3,
+          "text": "手性违规率 4.4%，加入手性惩罚后仍未消除\n原子重叠集中在 > 100 个核苷酸且 > 2,000 个残基的蛋白–核酸复合物\nRNA 单体未超过 CASP15 人机协作最佳提交 AIchemy_RNA2\n构象覆盖有限：apo 与 holo 都可能被预测为同一构象（Fig. 5c）",
+          "text_matches_spec": true,
+          "spPr_has_xfrm": false,
+          "position_inherited_from_layout": true,
+          "effective_left_in": 0.78,
+          "layout_left_in": 0.78,
+          "effective_top_in": 2.02,
+          "layout_top_in": 2.02,
+          "explicit_size_pt": 18.0
+        }
+      ],
+      "footer": {
+        "idx": 11,
+        "is_placeholder": true,
+        "type": "FOOTER (15)",
+        "text": "AlphaFold 3 · 三页摘要 · 2024",
+        "from_layout_placeholder": true
+      },
+      "slide_number": {
+        "idx": 12,
+        "is_placeholder": true,
+        "field": "slidenum",
+        "value": 4
+      },
+      "non_placeholder_textboxes": 0,
+      "bullets": {
+        "inherited_from_layout": true,
+        "layout_defines_bullet": true
+      },
+      "source": "Abramson et al. 2024, Nature 630:493–500, Results / Fig. 5c–e",
+      "fit": {
+        "title": {
+          "estimated_lines": 1.0,
+          "capacity_lines": 3.1,
+          "overflow": false,
+          "pt": 30.0,
+          "base_pt": 30.0,
+          "actions": [],
+          "needs_split": false,
+          "box_w_in": 11.9,
+          "box_h_in": 1.35
+        },
+        "body": {
+          "estimated_lines": 4.8,
+          "capacity_lines": 14.8,
+          "overflow": false,
+          "pt": 18.0,
+          "base_pt": 18.0,
+          "actions": [],
+          "needs_split": false
+        }
+      },
+      "checks": [
+        {
+          "check": "slide_layout.name matches target",
+          "pass": true,
+          "expected": "内容版式",
+          "found": "内容版式",
+          "layout_index": 1
+        },
+        {
+          "check": "slide inherits from target master",
+          "pass": true,
+          "expected": "学术汇报母版",
+          "found": "学术汇报母版"
+        },
+        {
+          "check": "placeholder idx=0 (title) present",
+          "pass": true,
+          "idx": 0,
+          "is_placeholder": true,
+          "found_idx": 0,
+          "type": "TITLE (1)",
+          "shape_id": 2
+        },
+        {
+          "check": "placeholder idx=0 text == spec",
+          "pass": true,
+          "idx": 0,
+          "expected": "结论三：边界清楚，失败模式可定位",
+          "found": "结论三：边界清楚，失败模式可定位"
+        },
+        {
+          "check": "placeholder idx=0 position inherited from layout",
+          "pass": true,
+          "idx": 0,
+          "explicit_xfrm": false,
+          "slide_left": 0.72,
+          "layout_left": 0.72
+        },
+        {
+          "check": "placeholder idx=1 (body) present",
+          "pass": true,
+          "idx": 1,
+          "is_placeholder": true,
+          "found_idx": 1,
+          "type": "OBJECT (7)",
+          "shape_id": 3
+        },
+        {
+          "check": "placeholder idx=1 text == spec",
+          "pass": true,
+          "idx": 1,
+          "expected": "手性违规率 4.4%，加入手性惩罚后仍未消除\n原子重叠集中在 > 100 个核苷酸且 > 2,000 个残基的蛋白–核酸复合物\nRNA 单体未超过 CASP15",
+          "found": "手性违规率 4.4%，加入手性惩罚后仍未消除\n原子重叠集中在 > 100 个核苷酸且 > 2,000 个残基的蛋白–核酸复合物\nRNA 单体未超过 CASP15"
+        },
+        {
+          "check": "placeholder idx=1 position inherited from layout",
+          "pass": true,
+          "idx": 1,
+          "explicit_xfrm": false,
+          "slide_left": 0.78,
+          "layout_left": 0.78
+        },
+        {
+          "check": "footer is a real FOOTER placeholder (idx=11)",
+          "pass": true,
+          "idx": 11,
+          "type": "FOOTER (15)",
+          "is_placeholder": true,
+          "text": "AlphaFold 3 · 三页摘要 · 2024"
+        },
+        {
+          "check": "footer text matches template/slide footer_text",
+          "pass": true,
+          "expected": "AlphaFold 3 · 三页摘要 · 2024",
+          "found": "AlphaFold 3 · 三页摘要 · 2024"
+        },
+        {
+          "check": "layout also declares FOOTER placeholder (inheritance source)",
+          "pass": true,
+          "layout_has_footer": true
+        },
+        {
+          "check": "slide number placeholder contains slidenum field",
+          "pass": true,
+          "idx": 12,
+          "is_field": true
+        },
+        {
+          "check": "no hand-written textboxes carrying content",
+          "pass": true,
+          "stray": []
+        },
+        {
+          "check": "bullets inherited from layout lstStyle (no buChar on slide)",
+          "pass": true,
+          "explicit_bullet_on_slide": false,
+          "layout_defines_bullet": true
+        },
+        {
+          "check": "master decoration not copied onto slide (inherited)",
+          "pass": true,
+          "copies": []
+        }
+      ],
+      "all_pass": true
+    }
+  ],
+  "limitation": "No soffice/LibreOffice renderer in this environment: structural inheritance is verified by re-reading the .pptx, but pptx->PDF/PNG render consistency is NOT verified."
+}

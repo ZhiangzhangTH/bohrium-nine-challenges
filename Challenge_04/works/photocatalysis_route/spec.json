@@ -1,0 +1,37 @@
+{
+  "case_id": "photocatalysis_route",
+  "title": "光催化薄膜技术路线：六步流程与两个里程碑",
+  "source_text": "技术路线：①配制前驱体溶胶；②旋涂成膜并干燥；③500℃煅烧；④光催化降解测试；⑤循环稳定性测试；⑥表征与归档。里程碑：M1薄膜样品完成（步骤③后）；M2催化性能确认（步骤④后）。",
+  "n_entities": 8,
+  "n_relationships": 7,
+  "entities": [
+    {"id": "step_1", "kind": "step", "label": "①配制前驱体溶胶", "source": "①配制前驱体溶胶"},
+    {"id": "step_2", "kind": "step", "label": "②旋涂成膜并干燥", "source": "②旋涂成膜并干燥"},
+    {"id": "step_3", "kind": "step", "label": "③500℃煅烧", "source": "③500℃煅烧"},
+    {"id": "step_4", "kind": "step", "label": "④光催化降解测试", "source": "④光催化降解测试"},
+    {"id": "step_5", "kind": "step", "label": "⑤循环稳定性测试", "source": "⑤循环稳定性测试"},
+    {"id": "step_6", "kind": "step", "label": "⑥表征与归档", "source": "⑥表征与归档"},
+    {"id": "ms_1", "kind": "milestone", "label": "M1薄膜样品完成", "source": "M1薄膜样品完成（步骤③后）"},
+    {"id": "ms_2", "kind": "milestone", "label": "M2催化性能确认", "source": "M2催化性能确认（步骤④后）"}
+  ],
+  "relationships": [
+    {"from": "step_1", "to": "step_2", "type": "leads_to", "source": "①配制前驱体溶胶；②旋涂成膜并干燥"},
+    {"from": "step_2", "to": "step_3", "type": "leads_to", "source": "②旋涂成膜并干燥；③500℃煅烧"},
+    {"from": "step_3", "to": "step_4", "type": "leads_to", "source": "③500℃煅烧；④光催化降解测试"},
+    {"from": "step_4", "to": "step_5", "type": "leads_to", "source": "④光催化降解测试；⑤循环稳定性测试"},
+    {"from": "step_5", "to": "step_6", "type": "leads_to", "source": "⑤循环稳定性测试；⑥表征与归档"},
+    {"from": "step_3", "to": "ms_1", "type": "leads_to", "source": "M1薄膜样品完成（步骤③后）"},
+    {"from": "step_4", "to": "ms_2", "type": "leads_to", "source": "M2催化性能确认（步骤④后）"}
+  ],
+  "legend": {"leads_to": "先后顺序/达成里程碑"},
+  "export": {"width_in": 10.0, "height_in": 5.0, "dpi": 300},
+  "output_contract": {
+    "editable_source": "figure.svg",
+    "exports": ["figure.pdf", "figure.png"],
+    "provenance": "provenance.json",
+    "mechanical_validation": "preflight.json",
+    "source_anchoring": "source_check.json",
+    "case_id": "photocatalysis_route",
+    "uncertainty_policy": "步骤编号沿用原文①–⑥，不重排、不合并；里程碑只连接正文注明的步骤"
+  }
+}

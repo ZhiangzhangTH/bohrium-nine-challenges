@@ -1,0 +1,99 @@
+{
+  "case_id": "resnet",
+  "title": "ResNet：残差学习让 152 层网络可训练（CVPR 2016）",
+  "n_slides": 8,
+  "audience": "计算机视觉方向组会（研究生与工程师）",
+  "duration_min": 10,
+  "version": {"spec": "v1", "edited_slide": null, "change_reason": null},
+  "slides": [
+    {
+      "role": "问题",
+      "title": "问题｜加深网络为何反而变差？",
+      "bullets": [
+        "加深网络本应提升表示能力",
+        "朴素堆叠出现退化：34 层训练误差高于 18 层",
+        "退化不是过拟合：训练误差也升高",
+        "需要一种让极深网络更易优化的结构"
+      ],
+      "notes": "开场先破除直觉：加深不一定更好。关键是区分退化与过拟合——退化时训练误差也升高，说明是优化问题而不是容量问题。这一页为残差学习立靶子。",
+      "source": "He et al. 2016, CVPR, arXiv:1512.03385, §1 Introduction"
+    },
+    {
+      "role": "方法",
+      "title": "方法｜残差学习：只学增量 F(x)",
+      "bullets": [
+        "把目标映射改写为残差 F(x)=H(x)−x",
+        "shortcut 做恒等映射：y=F(x)+x",
+        "恒等 shortcut 不增加参数与计算量",
+        "优化残差比从头学恒等映射更容易"
+      ],
+      "notes": "核心一页：不让层直接拟合 H(x)，而是拟合它与输入的差。若恒等映射已最优，只需把残差压到零。shortcut 是恒等映射，所以不增加参数，也不增加计算量。",
+      "source": "He et al. 2016, CVPR, arXiv:1512.03385, §3.1 Residual Learning"
+    },
+    {
+      "role": "方法",
+      "title": "方法｜瓶颈块与 18–152 层网络",
+      "bullets": [
+        "瓶颈块：1×1 降维、3×3 卷积、1×1 升维",
+        "ImageNet 上评估 18/34/50/101/152 层",
+        "152 层比 VGG 深 8 倍，复杂度更低",
+        "全部结构端到端训练，不依赖额外技巧"
+      ],
+      "notes": "这一页讲工程实现：深层用瓶颈块控制计算量，深度从 18 扫到 152。强调 152 层比 VGG 深 8 倍但复杂度更低——深度不是靠堆算力硬换来的。",
+      "source": "He et al. 2016, CVPR, arXiv:1512.03385, §3.3 Network Architectures"
+    },
+    {
+      "role": "结果",
+      "title": "结果｜ImageNet 集成错误 3.57%",
+      "bullets": [
+        "ImageNet 集成 top-5 错误率 3.57%",
+        "ILSVRC 2015 分类任务第一",
+        "18–152 层范围内越深越好",
+        "同等深度下残差网络优于 plain 网络"
+      ],
+      "notes": "主结果：集成 top-5 错误 3.57%，拿下 ILSVRC 2015 分类第一。更有说服力的是消融：同深度下残差网络全面优于 plain 网络，说明增益来自结构而不是调参。",
+      "source": "He et al. 2016, CVPR, arXiv:1512.03385, §4.1 ImageNet Classification"
+    },
+    {
+      "role": "结果",
+      "title": "结果｜迁移到检测与分割",
+      "bullets": [
+        "CIFAR-10 上 100 层与 1000 层均可训练",
+        "COCO 检测相对提升 28%",
+        "ILSVRC 检测/定位与 COCO 检测/分割均第一",
+        "残差块可直接移植到检测与分割"
+      ],
+      "notes": "第二页结果讲泛化：CIFAR-10 上能训到 1000 层，COCO 检测相对提升 28%，同一年在检测、定位、分割都拿第一。说明残差块不是 ImageNet 专用技巧。",
+      "source": "He et al. 2016, CVPR, arXiv:1512.03385, §4.2 CIFAR-10 and Analysis"
+    },
+    {
+      "role": "限制",
+      "title": "限制｜理论解释与规模边界",
+      "bullets": [
+        "未给出残差为何更易优化的理论证明",
+        "超过 1000 层收益递减",
+        "结论限于 ImageNet/CIFAR/COCO 等视觉任务",
+        "极深模型训练成本高"
+      ],
+      "notes": "这一页讲边界：解释主要是优化层面的经验分析，没有理论证明；层数继续加并不保证更好，1000 层以上收益递减；结论也只在视觉任务上验证过。",
+      "source": "He et al. 2016, CVPR, arXiv:1512.03385, §4.2 / Abstract"
+    },
+    {
+      "role": "结论",
+      "title": "结论｜深度成为可扩展维度",
+      "bullets": [
+        "残差学习使 152 层网络可训练",
+        "ImageNet 集成 top-5 错误 3.57%",
+        "深度成为可扩展的设计维度",
+        "成为后续视觉骨干网络的基础"
+      ],
+      "notes": "收尾：残差学习把「深度」从障碍变成可扩展的设计维度。3.57% 是当年的标志性数字，但真正的影响是 shortcut 成了后续骨干网络的标准组件。",
+      "source": "He et al. 2016, CVPR, arXiv:1512.03385, Abstract"
+    }
+  ],
+  "output_contract": {
+    "editable": "presentation.pptx",
+    "preview": ["presentation.pdf", "preview/slide-01.png"],
+    "evidence": "evidence.json"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "case_id": "membrane_bad_ref",
+  "status": "partial",
+  "all_pass": false,
+  "all_anchored": true,
+  "files": {
+    "preflight.json": "preflight.json",
+    "source_check.json": "source_check.json"
+  },
+  "counts": {
+    "n_entities": 3,
+    "n_relationships": 2
+  },
+  "roles": [],
+  "layout": {},
+  "truncated_panels": [],
+  "verification": [
+    {
+      "name": "figure.svg exists",
+      "pass": false,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "figure.png exists",
+      "pass": false,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "figure.pdf exists",
+      "pass": false,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "provenance.json exists",
+      "pass": false,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "SVG has editable <text> for every label",
+      "pass": false,
+      "required": ">= 5",
+      "measured": -1
+    },
+    {
+      "name": "PNG DPI >= requested",
+      "pass": false,
+      "required": 300,
+      "measured": "unreadable"
+    },
+    {
+      "name": "PNG structurally complete (IEND)",
+      "pass": false,
+      "required": true,
+      "measured": "missing"
+    },
+    {
+      "name": "PDF structurally complete (%%EOF)",
+      "pass": false,
+      "required": true,
+      "measured": "missing"
+    },
+    {
+      "name": "provenance covers all entities & relationships",
+      "pass": false,
+      "required": null,
+      "measured": null
+    },
+    {
+      "name": "no UNSPECIFIED entity source",
+      "pass": false,
+      "required": null,
+      "measured": null
+    }
+  ],
+  "source_anchoring": {
+    "case_id": "membrane_bad_ref",
+    "n_checked": 5,
+    "n_problems": 0,
+    "all_anchored": true,
+    "problems": [],
+    "n_numbers": 0,
+    "numbers_all_anchored": true,
+    "numbers_unanchored": [],
+    "strict_numbers": false,
+    "note": "mechanical anchoring check only; not scientific certification. all_anchored covers source strings; numbers_all_anchored covers numeric tokens in panel points."
+  },
+  "limits": "status is partial: all_pass=False, all_anchored=True"
+}

@@ -1,0 +1,23 @@
+[slide 1] AlphaFold 3：三条可复核的结论
+[slide 1] Abramson et al., Nature 630, 493–500 (2024)
+[slide 1] AlphaFold 3 · 三页摘要 · 2024
+[slide 2] 结论一：一个框架覆盖多类生物分子
+[slide 2] 同一模型预测蛋白、核酸、小分子、离子与修饰残基的联合结构（Abstract）
+在除一个类别外的所有类别上，优于只做单一任务的专用方法（Fig. 1c）
+不再需要为每类相互作用单独训练专用预测器（Introduction）
+[slide 2] AlphaFold 3 · 三页摘要 · 2024
+[slide 2] 2
+[slide 3] 结论二：蛋白–配体与蛋白–核酸的精度提升
+[slide 3] PoseBusters 评估集包含 428 个 2021 年后发布的蛋白–配体结构
+相对 Vina 等经典对接显著更优（P = 2.27 × 10−13）
+相对 RoseTTAFold All-Atom 显著更优（P = 4.45 × 10−25）
+蛋白–核酸接口精度高于核酸专用预测器（Fig. 1c）
+[slide 3] AlphaFold 3 · 三页摘要 · 2024
+[slide 3] 3
+[slide 4] 结论三：边界清楚，失败模式可定位
+[slide 4] 手性违规率 4.4%，加入手性惩罚后仍未消除
+原子重叠集中在 > 100 个核苷酸且 > 2,000 个残基的蛋白–核酸复合物
+RNA 单体未超过 CASP15 人机协作最佳提交 AIchemy_RNA2
+构象覆盖有限：apo 与 holo 都可能被预测为同一构象（Fig. 5c）
+[slide 4] AlphaFold 3 · 三页摘要 · 2024
+[slide 4] 4

@@ -1,0 +1,85 @@
+{
+  "case_id": "case_negative_unsourced",
+  "title": "GNoME 产业化简报（负例：含未锚定断言与夸大数字）",
+  "generated_at": "2026-12-09T07:44:57.240990+00:00",
+  "audience": "项目管理 / 产业合作方，关注可落地清单与时间表",
+  "goal": "演示失败路径：当页面出现源材料中不存在的断言与数字时，来源锚定必须拦截，结果只能标 partial",
+  "duration_minutes": 15,
+  "pages_content": 4,
+  "pages_total_including_title": 5,
+  "page_budget_rule": "2 <= pages_content <= ceil(duration_minutes / 3)",
+  "evidence_strength_by_slide": [
+    "强",
+    "强",
+    "中",
+    "弱"
+  ],
+  "sources": [
+    "Given that discovered materials compete for stability, the updated convex hull consists of 381,000 new entries for a total of 421,000 stable crystals, representing an-order-of-magnitude expansion from all previous discoveries.",
+    "§4 实验验证：1,200 个候选已合成",
+    "we find 528 promising Li-ion conductors among GNoME discoveries, a 25 times increase compared with the original study.",
+    "§6 产业化建议"
+  ],
+  "pipeline_rc": {
+    "verify": 1,
+    "build": 0,
+    "validate": 0,
+    "assemble": 0
+  },
+  "renderer": {
+    "name": "office-renderer",
+    "available": false,
+    "pdf": null,
+    "png": null
+  },
+  "files": {
+    "evidence.json": {
+      "bytes": 1450,
+      "sha256": "5b4221ff584745d5a3b5664724fa80fd1278766ada99c404f9ee695a31268a27"
+    },
+    "failure.json": {
+      "bytes": 848,
+      "sha256": "59f326fce65e5fe6f1dac8eb815c2d1f6cec5a19f9479ef89bab5e4826d25c0c"
+    },
+    "page_map.json": {
+      "bytes": 1602,
+      "sha256": "c9bbb78d3b0477e9617cc5d8f6bca4587251fc89acecffdef87fb19d32a91f17"
+    },
+    "preflight.json": {
+      "bytes": 761,
+      "sha256": "e007ffc6f2efe419e4c003635f976e116660bfb802e1b162b39996ee2eb998d6"
+    },
+    "presentation.pptx": {
+      "bytes": 42559,
+      "sha256": "ccf4c7f9e86b7bc0f06318c8161991cf9861815258727bcbd2ad0bbc3c4c0ac8"
+    },
+    "render.json": {
+      "bytes": 1063,
+      "sha256": "97e4806769255d9536dcb13c42b743c3821e1a3e6db6f4ebb84d6e4ec711adfd"
+    },
+    "result.json": {
+      "bytes": 2920,
+      "sha256": "264e885eb51b8e21afeea870fc5092ab742499684652ede22e5dfed1d647b781"
+    },
+    "slides_text.txt": {
+      "bytes": 982,
+      "sha256": "2643547f47187b80952369f65bb16ecb30e362e88241dc2ea6d55a317c0b5691"
+    },
+    "source_check.json": {
+      "bytes": 856,
+      "sha256": "0fdd4606fc8b0bd08dfe6e4dde88231dbd918d82e570a16e6ed9af0150ac0563"
+    },
+    "source_material.txt": {
+      "bytes": 7319,
+      "sha256": "2f632f47b76ed9b3f323699c458c157ba86cb5e265dc8f47a99aff468b6d1df0"
+    },
+    "speaker_notes.md": {
+      "bytes": 3936,
+      "sha256": "e813bb6682623017a42ecead8e508139abe79db0dda8781807fa46639e12be27"
+    },
+    "spec.json": {
+      "bytes": 5425,
+      "sha256": "353b0b87f2a9804bff9d49ced8f0586f803ee303b6b6ebcbaead525dba2f116f"
+    }
+  }
+}

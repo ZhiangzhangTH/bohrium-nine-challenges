@@ -1,0 +1,41 @@
+{
+  "note": "编辑只改变 spec（实体/关系），由同一渲染器重绘；来源字符串均可在 material.txt 回溯。",
+  "spec_sha256_before": "fbc32bd53460ecba0060d63ab3f184ed5b6c3acb6b317b1c4484f0dd3942ab36",
+  "spec_sha256_after": "fcb66114f3f2d7f5da9b68f67009bb75da3ffb486a6c9f92a27fe997a8076620",
+  "spec_changed": true,
+  "entities_added": [
+    "nucleus",
+    "per_cry"
+  ],
+  "entities_removed": [],
+  "relationships_added": [
+    "cry1->per_cry:binds",
+    "per2->per_cry:binds",
+    "per_cry->clock:inhibits",
+    "per_cry->nucleus:translocates"
+  ],
+  "relationships_removed": [
+    "per2->clock:inhibits"
+  ],
+  "reason": "材料说明抑制活性由 PER2–CRY1 复合物执行；编辑前直接画成 PER2 抑制 CLOCK/BMAL1，编辑后插入复合物与核转位节点，方向与原文一致。",
+  "before": {
+    "exits": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "status": "complete",
+    "check_pass": true
+  },
+  "after": {
+    "exits": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "status": "complete",
+    "check_pass": true
+  }
+}

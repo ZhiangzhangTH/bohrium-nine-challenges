@@ -1,0 +1,804 @@
+{
+  "case_id": "case_bad_source",
+  "template": "template.pptx",
+  "template_sha256": "d79deb346839ea6554d54ec0c8915e16a8b6f1f1e79f15520c30464c75d8dbb1",
+  "pptx_sha256": "a169ae1ae963b94d02bcc6f20f0ef18118162bf1a2b77cec081b26f24b7582b9",
+  "generated_at": "2026-12-09T07:52:08.388578+00:00",
+  "builder": "apply_template.py",
+  "n_slides": 4,
+  "masters_used": [
+    "学术汇报母版"
+  ],
+  "layouts_used": [
+    "封面版式",
+    "内容版式",
+    "内容版式",
+    "内容版式"
+  ],
+  "all_pass": true,
+  "assertions": {
+    "layouts_match": true,
+    "placeholders_verified": true,
+    "placeholder_idx_match": true,
+    "positions_inherited": true,
+    "footers_from_layout_placeholder": true,
+    "no_handwritten_textboxes": true,
+    "renderer_available": false
+  },
+  "global_checks": [
+    {
+      "check": "target master present in deck",
+      "pass": true,
+      "expected": "学术汇报母版",
+      "found": [
+        "学术汇报母版"
+      ]
+    },
+    {
+      "check": "slide count == cover + spec.slides",
+      "pass": true,
+      "expected": 4,
+      "found": 4
+    },
+    {
+      "check": "master bodyStyle defines buChar (bullet source)",
+      "pass": true,
+      "found": true
+    },
+    {
+      "check": "deck-wide non-placeholder textbox count == 0",
+      "pass": true,
+      "found": 0
+    }
+  ],
+  "slides": [
+    {
+      "slide_index": 1,
+      "kind": "cover",
+      "layout": {
+        "requested": "封面版式",
+        "actual": "封面版式",
+        "index": 0,
+        "master": "学术汇报母版",
+        "master_index": 0
+      },
+      "placeholder_map": [
+        {
+          "idx": 0,
+          "role": "title",
+          "type": "CENTER_TITLE (3)",
+          "is_placeholder": true,
+          "shape_id": 2,
+          "text": "AlphaFold 3：证据缺口负例（第 3 页来源缺失）",
+          "text_matches_spec": true,
+          "spPr_has_xfrm": false,
+          "position_inherited_from_layout": true,
+          "effective_left_in": 1.1,
+          "layout_left_in": 1.1,
+          "effective_top_in": 1.95,
+          "layout_top_in": 1.95,
+          "explicit_size_pt": 36.0
+        },
+        {
+          "idx": 1,
+          "role": "subtitle",
+          "type": "SUBTITLE (4)",
+          "is_placeholder": true,
+          "shape_id": 3,
+          "text": "负例：一页 source 为 UNSPECIFIED，管线必须如实降级为 partial",
+          "text_matches_spec": true,
+          "spPr_has_xfrm": false,
+          "position_inherited_from_layout": true,
+          "effective_left_in": 1.15,
+          "layout_left_in": 1.15,
+          "effective_top_in": 4.2,
+          "layout_top_in": 4.2,
+          "explicit_size_pt": 18.0
+        }
+      ],
+      "footer": {
+        "idx": 11,
+        "is_placeholder": true,
+        "type": "FOOTER (15)",
+        "text": "AlphaFold 3 · 负例 · 2024",
+        "from_layout_placeholder": true
+      },
+      "slide_number": null,
+      "non_placeholder_textboxes": 0,
+      "bullets": {
+        "inherited_from_layout": null,
+        "layout_defines_bullet": false
+      },
+      "source": null,
+      "fit": {
+        "title": {
+          "estimated_lines": 2.0,
+          "capacity_lines": 4.1,
+          "overflow": false,
+          "pt": 36.0,
+          "base_pt": 36.0,
+          "actions": [],
+          "needs_split": false,
+          "box_w_in": 11.0,
+          "box_h_in": 2.15
+        }
+      },
+      "checks": [
+        {
+          "check": "slide_layout.name matches target",
+          "pass": true,
+          "expected": "封面版式",
+          "found": "封面版式",
+          "layout_index": 0
+        },
+        {
+          "check": "slide inherits from target master",
+          "pass": true,
+          "expected": "学术汇报母版",
+          "found": "学术汇报母版"
+        },
+        {
+          "check": "cover uses real template layout (not Blank)",
+          "pass": true,
+          "found": "封面版式"
+        },
+        {
+          "check": "placeholder idx=0 (title) present",
+          "pass": true,
+          "idx": 0,
+          "is_placeholder": true,
+          "found_idx": 0,
+          "type": "CENTER_TITLE (3)",
+          "shape_id": 2
+        },
+        {
+          "check": "placeholder idx=0 text == spec",
+          "pass": true,
+          "idx": 0,
+          "expected": "AlphaFold 3：证据缺口负例（第 3 页来源缺失）",
+          "found": "AlphaFold 3：证据缺口负例（第 3 页来源缺失）"
+        },
+        {
+          "check": "placeholder idx=0 position inherited from layout",
+          "pass": true,
+          "idx": 0,
+          "explicit_xfrm": false,
+          "slide_left": 1.1,
+          "layout_left": 1.1
+        },
+        {
+          "check": "placeholder idx=1 (subtitle) present",
+          "pass": true,
+          "idx": 1,
+          "is_placeholder": true,
+          "found_idx": 1,
+          "type": "SUBTITLE (4)",
+          "shape_id": 3
+        },
+        {
+          "check": "placeholder idx=1 text == spec",
+          "pass": true,
+          "idx": 1,
+          "expected": "负例：一页 source 为 UNSPECIFIED，管线必须如实降级为 partial",
+          "found": "负例：一页 source 为 UNSPECIFIED，管线必须如实降级为 partial"
+        },
+        {
+          "check": "placeholder idx=1 position inherited from layout",
+          "pass": true,
+          "idx": 1,
+          "explicit_xfrm": false,
+          "slide_left": 1.15,
+          "layout_left": 1.15
+        },
+        {
+          "check": "footer is a real FOOTER placeholder (idx=11)",
+          "pass": true,
+          "idx": 11,
+          "type": "FOOTER (15)",
+          "is_placeholder": true,
+          "text": "AlphaFold 3 · 负例 · 2024"
+        },
+        {
+          "check": "footer text matches template/slide footer_text",
+          "pass": true,
+          "expected": "AlphaFold 3 · 负例 · 2024",
+          "found": "AlphaFold 3 · 负例 · 2024"
+        },
+        {
+          "check": "layout also declares FOOTER placeholder (inheritance source)",
+          "pass": true,
+          "layout_has_footer": true
+        },
+        {
+          "check": "no slide-number placeholder on cover (as configured)",
+          "pass": true
+        },
+        {
+          "check": "no hand-written textboxes carrying content",
+          "pass": true,
+          "stray": []
+        },
+        {
+          "check": "master decoration not copied onto slide (inherited)",
+          "pass": true,
+          "copies": []
+        }
+      ],
+      "all_pass": true
+    },
+    {
+      "slide_index": 2,
+      "kind": "content",
+      "layout": {
+        "requested": "内容版式",
+        "actual": "内容版式",
+        "index": 1,
+        "master": "学术汇报母版",
+        "master_index": 0
+      },
+      "placeholder_map": [
+        {
+          "idx": 0,
+          "role": "title",
+          "type": "TITLE (1)",
+          "is_placeholder": true,
+          "shape_id": 2,
+          "text": "可锚定的一页",
+          "text_matches_spec": true,
+          "spPr_has_xfrm": false,
+          "position_inherited_from_layout": true,
+          "effective_left_in": 0.72,
+          "layout_left_in": 0.72,
+          "effective_top_in": 0.5,
+          "layout_top_in": 0.5,
+          "explicit_size_pt": 30.0
+        },
+        {
+          "idx": 1,
+          "role": "body",
+          "type": "OBJECT (7)",
+          "is_placeholder": true,
+          "shape_id": 3,
+          "text": "PoseBusters 评估集包含 428 个蛋白–配体结构\n判定标准为口袋对齐后配体 r.m.s.d. < 2 Å",
+          "text_matches_spec": true,
+          "spPr_has_xfrm": false,
+          "position_inherited_from_layout": true,
+          "effective_left_in": 0.78,
+          "layout_left_in": 0.78,
+          "effective_top_in": 2.02,
+          "layout_top_in": 2.02,
+          "explicit_size_pt": 18.0
+        }
+      ],
+      "footer": {
+        "idx": 11,
+        "is_placeholder": true,
+        "type": "FOOTER (15)",
+        "text": "AlphaFold 3 · 负例 · 2024",
+        "from_layout_placeholder": true
+      },
+      "slide_number": {
+        "idx": 12,
+        "is_placeholder": true,
+        "field": "slidenum",
+        "value": 2
+      },
+      "non_placeholder_textboxes": 0,
+      "bullets": {
+        "inherited_from_layout": true,
+        "layout_defines_bullet": true
+      },
+      "source": "Abramson et al. 2024, Nature 630:493–500, Results: PoseBusters (Fig. 1c)",
+      "fit": {
+        "title": {
+          "estimated_lines": 1.0,
+          "capacity_lines": 3.1,
+          "overflow": false,
+          "pt": 30.0,
+          "base_pt": 30.0,
+          "actions": [],
+          "needs_split": false,
+          "box_w_in": 11.9,
+          "box_h_in": 1.35
+        },
+        "body": {
+          "estimated_lines": 2.2,
+          "capacity_lines": 14.8,
+          "overflow": false,
+          "pt": 18.0,
+          "base_pt": 18.0,
+          "actions": [],
+          "needs_split": false
+        }
+      },
+      "checks": [
+        {
+          "check": "slide_layout.name matches target",
+          "pass": true,
+          "expected": "内容版式",
+          "found": "内容版式",
+          "layout_index": 1
+        },
+        {
+          "check": "slide inherits from target master",
+          "pass": true,
+          "expected": "学术汇报母版",
+          "found": "学术汇报母版"
+        },
+        {
+          "check": "placeholder idx=0 (title) present",
+          "pass": true,
+          "idx": 0,
+          "is_placeholder": true,
+          "found_idx": 0,
+          "type": "TITLE (1)",
+          "shape_id": 2
+        },
+        {
+          "check": "placeholder idx=0 text == spec",
+          "pass": true,
+          "idx": 0,
+          "expected": "可锚定的一页",
+          "found": "可锚定的一页"
+        },
+        {
+          "check": "placeholder idx=0 position inherited from layout",
+          "pass": true,
+          "idx": 0,
+          "explicit_xfrm": false,
+          "slide_left": 0.72,
+          "layout_left": 0.72
+        },
+        {
+          "check": "placeholder idx=1 (body) present",
+          "pass": true,
+          "idx": 1,
+          "is_placeholder": true,
+          "found_idx": 1,
+          "type": "OBJECT (7)",
+          "shape_id": 3
+        },
+        {
+          "check": "placeholder idx=1 text == spec",
+          "pass": true,
+          "idx": 1,
+          "expected": "PoseBusters 评估集包含 428 个蛋白–配体结构\n判定标准为口袋对齐后配体 r.m.s.d. < 2 Å",
+          "found": "PoseBusters 评估集包含 428 个蛋白–配体结构\n判定标准为口袋对齐后配体 r.m.s.d. < 2 Å"
+        },
+        {
+          "check": "placeholder idx=1 position inherited from layout",
+          "pass": true,
+          "idx": 1,
+          "explicit_xfrm": false,
+          "slide_left": 0.78,
+          "layout_left": 0.78
+        },
+        {
+          "check": "footer is a real FOOTER placeholder (idx=11)",
+          "pass": true,
+          "idx": 11,
+          "type": "FOOTER (15)",
+          "is_placeholder": true,
+          "text": "AlphaFold 3 · 负例 · 2024"
+        },
+        {
+          "check": "footer text matches template/slide footer_text",
+          "pass": true,
+          "expected": "AlphaFold 3 · 负例 · 2024",
+          "found": "AlphaFold 3 · 负例 · 2024"
+        },
+        {
+          "check": "layout also declares FOOTER placeholder (inheritance source)",
+          "pass": true,
+          "layout_has_footer": true
+        },
+        {
+          "check": "slide number placeholder contains slidenum field",
+          "pass": true,
+          "idx": 12,
+          "is_field": true
+        },
+        {
+          "check": "no hand-written textboxes carrying content",
+          "pass": true,
+          "stray": []
+        },
+        {
+          "check": "bullets inherited from layout lstStyle (no buChar on slide)",
+          "pass": true,
+          "explicit_bullet_on_slide": false,
+          "layout_defines_bullet": true
+        },
+        {
+          "check": "master decoration not copied onto slide (inherited)",
+          "pass": true,
+          "copies": []
+        }
+      ],
+      "all_pass": true
+    },
+    {
+      "slide_index": 3,
+      "kind": "content",
+      "layout": {
+        "requested": "内容版式",
+        "actual": "内容版式",
+        "index": 1,
+        "master": "学术汇报母版",
+        "master_index": 0
+      },
+      "placeholder_map": [
+        {
+          "idx": 0,
+          "role": "title",
+          "type": "TITLE (1)",
+          "is_placeholder": true,
+          "shape_id": 2,
+          "text": "也可锚定的一页",
+          "text_matches_spec": true,
+          "spPr_has_xfrm": false,
+          "position_inherited_from_layout": true,
+          "effective_left_in": 0.72,
+          "layout_left_in": 0.72,
+          "effective_top_in": 0.5,
+          "layout_top_in": 0.5,
+          "explicit_size_pt": 30.0
+        },
+        {
+          "idx": 1,
+          "role": "body",
+          "type": "OBJECT (7)",
+          "is_placeholder": true,
+          "shape_id": 3,
+          "text": "手性违规率 4.4%\n原子重叠集中在大于 100 个核苷酸的蛋白–核酸复合物",
+          "text_matches_spec": true,
+          "spPr_has_xfrm": false,
+          "position_inherited_from_layout": true,
+          "effective_left_in": 0.78,
+          "layout_left_in": 0.78,
+          "effective_top_in": 2.02,
+          "layout_top_in": 2.02,
+          "explicit_size_pt": 18.0
+        }
+      ],
+      "footer": {
+        "idx": 11,
+        "is_placeholder": true,
+        "type": "FOOTER (15)",
+        "text": "AlphaFold 3 · 负例 · 2024",
+        "from_layout_placeholder": true
+      },
+      "slide_number": {
+        "idx": 12,
+        "is_placeholder": true,
+        "field": "slidenum",
+        "value": 3
+      },
+      "non_placeholder_textboxes": 0,
+      "bullets": {
+        "inherited_from_layout": true,
+        "layout_defines_bullet": true
+      },
+      "source": "Abramson et al. 2024, Nature 630:493–500, Results / Fig. 5c–e",
+      "fit": {
+        "title": {
+          "estimated_lines": 1.0,
+          "capacity_lines": 3.1,
+          "overflow": false,
+          "pt": 30.0,
+          "base_pt": 30.0,
+          "actions": [],
+          "needs_split": false,
+          "box_w_in": 11.9,
+          "box_h_in": 1.35
+        },
+        "body": {
+          "estimated_lines": 2.2,
+          "capacity_lines": 14.8,
+          "overflow": false,
+          "pt": 18.0,
+          "base_pt": 18.0,
+          "actions": [],
+          "needs_split": false
+        }
+      },
+      "checks": [
+        {
+          "check": "slide_layout.name matches target",
+          "pass": true,
+          "expected": "内容版式",
+          "found": "内容版式",
+          "layout_index": 1
+        },
+        {
+          "check": "slide inherits from target master",
+          "pass": true,
+          "expected": "学术汇报母版",
+          "found": "学术汇报母版"
+        },
+        {
+          "check": "placeholder idx=0 (title) present",
+          "pass": true,
+          "idx": 0,
+          "is_placeholder": true,
+          "found_idx": 0,
+          "type": "TITLE (1)",
+          "shape_id": 2
+        },
+        {
+          "check": "placeholder idx=0 text == spec",
+          "pass": true,
+          "idx": 0,
+          "expected": "也可锚定的一页",
+          "found": "也可锚定的一页"
+        },
+        {
+          "check": "placeholder idx=0 position inherited from layout",
+          "pass": true,
+          "idx": 0,
+          "explicit_xfrm": false,
+          "slide_left": 0.72,
+          "layout_left": 0.72
+        },
+        {
+          "check": "placeholder idx=1 (body) present",
+          "pass": true,
+          "idx": 1,
+          "is_placeholder": true,
+          "found_idx": 1,
+          "type": "OBJECT (7)",
+          "shape_id": 3
+        },
+        {
+          "check": "placeholder idx=1 text == spec",
+          "pass": true,
+          "idx": 1,
+          "expected": "手性违规率 4.4%\n原子重叠集中在大于 100 个核苷酸的蛋白–核酸复合物",
+          "found": "手性违规率 4.4%\n原子重叠集中在大于 100 个核苷酸的蛋白–核酸复合物"
+        },
+        {
+          "check": "placeholder idx=1 position inherited from layout",
+          "pass": true,
+          "idx": 1,
+          "explicit_xfrm": false,
+          "slide_left": 0.78,
+          "layout_left": 0.78
+        },
+        {
+          "check": "footer is a real FOOTER placeholder (idx=11)",
+          "pass": true,
+          "idx": 11,
+          "type": "FOOTER (15)",
+          "is_placeholder": true,
+          "text": "AlphaFold 3 · 负例 · 2024"
+        },
+        {
+          "check": "footer text matches template/slide footer_text",
+          "pass": true,
+          "expected": "AlphaFold 3 · 负例 · 2024",
+          "found": "AlphaFold 3 · 负例 · 2024"
+        },
+        {
+          "check": "layout also declares FOOTER placeholder (inheritance source)",
+          "pass": true,
+          "layout_has_footer": true
+        },
+        {
+          "check": "slide number placeholder contains slidenum field",
+          "pass": true,
+          "idx": 12,
+          "is_field": true
+        },
+        {
+          "check": "no hand-written textboxes carrying content",
+          "pass": true,
+          "stray": []
+        },
+        {
+          "check": "bullets inherited from layout lstStyle (no buChar on slide)",
+          "pass": true,
+          "explicit_bullet_on_slide": false,
+          "layout_defines_bullet": true
+        },
+        {
+          "check": "master decoration not copied onto slide (inherited)",
+          "pass": true,
+          "copies": []
+        }
+      ],
+      "all_pass": true
+    },
+    {
+      "slide_index": 4,
+      "kind": "content",
+      "layout": {
+        "requested": "内容版式",
+        "actual": "内容版式",
+        "index": 1,
+        "master": "学术汇报母版",
+        "master_index": 0
+      },
+      "placeholder_map": [
+        {
+          "idx": 0,
+          "role": "title",
+          "type": "TITLE (1)",
+          "is_placeholder": true,
+          "shape_id": 2,
+          "text": "来源缺失的一页（应被拦截）",
+          "text_matches_spec": true,
+          "spPr_has_xfrm": false,
+          "position_inherited_from_layout": true,
+          "effective_left_in": 0.72,
+          "layout_left_in": 0.72,
+          "effective_top_in": 0.5,
+          "layout_top_in": 0.5,
+          "explicit_size_pt": 30.0
+        },
+        {
+          "idx": 1,
+          "role": "body",
+          "type": "OBJECT (7)",
+          "is_placeholder": true,
+          "shape_id": 3,
+          "text": "这一页故意把 source 写成 UNSPECIFIED\nverify_sources 必须 all_anchored=false，result.status 必须为 partial",
+          "text_matches_spec": true,
+          "spPr_has_xfrm": false,
+          "position_inherited_from_layout": true,
+          "effective_left_in": 0.78,
+          "layout_left_in": 0.78,
+          "effective_top_in": 2.02,
+          "layout_top_in": 2.02,
+          "explicit_size_pt": 18.0
+        }
+      ],
+      "footer": {
+        "idx": 11,
+        "is_placeholder": true,
+        "type": "FOOTER (15)",
+        "text": "AlphaFold 3 · 负例 · 2024",
+        "from_layout_placeholder": true
+      },
+      "slide_number": {
+        "idx": 12,
+        "is_placeholder": true,
+        "field": "slidenum",
+        "value": 4
+      },
+      "non_placeholder_textboxes": 0,
+      "bullets": {
+        "inherited_from_layout": true,
+        "layout_defines_bullet": true
+      },
+      "source": "UNSPECIFIED",
+      "fit": {
+        "title": {
+          "estimated_lines": 1.0,
+          "capacity_lines": 3.1,
+          "overflow": false,
+          "pt": 30.0,
+          "base_pt": 30.0,
+          "actions": [],
+          "needs_split": false,
+          "box_w_in": 11.9,
+          "box_h_in": 1.35
+        },
+        "body": {
+          "estimated_lines": 2.2,
+          "capacity_lines": 14.8,
+          "overflow": false,
+          "pt": 18.0,
+          "base_pt": 18.0,
+          "actions": [],
+          "needs_split": false
+        }
+      },
+      "checks": [
+        {
+          "check": "slide_layout.name matches target",
+          "pass": true,
+          "expected": "内容版式",
+          "found": "内容版式",
+          "layout_index": 1
+        },
+        {
+          "check": "slide inherits from target master",
+          "pass": true,
+          "expected": "学术汇报母版",
+          "found": "学术汇报母版"
+        },
+        {
+          "check": "placeholder idx=0 (title) present",
+          "pass": true,
+          "idx": 0,
+          "is_placeholder": true,
+          "found_idx": 0,
+          "type": "TITLE (1)",
+          "shape_id": 2
+        },
+        {
+          "check": "placeholder idx=0 text == spec",
+          "pass": true,
+          "idx": 0,
+          "expected": "来源缺失的一页（应被拦截）",
+          "found": "来源缺失的一页（应被拦截）"
+        },
+        {
+          "check": "placeholder idx=0 position inherited from layout",
+          "pass": true,
+          "idx": 0,
+          "explicit_xfrm": false,
+          "slide_left": 0.72,
+          "layout_left": 0.72
+        },
+        {
+          "check": "placeholder idx=1 (body) present",
+          "pass": true,
+          "idx": 1,
+          "is_placeholder": true,
+          "found_idx": 1,
+          "type": "OBJECT (7)",
+          "shape_id": 3
+        },
+        {
+          "check": "placeholder idx=1 text == spec",
+          "pass": true,
+          "idx": 1,
+          "expected": "这一页故意把 source 写成 UNSPECIFIED\nverify_sources 必须 all_anchored=false，result.status ",
+          "found": "这一页故意把 source 写成 UNSPECIFIED\nverify_sources 必须 all_anchored=false，result.status "
+        },
+        {
+          "check": "placeholder idx=1 position inherited from layout",
+          "pass": true,
+          "idx": 1,
+          "explicit_xfrm": false,
+          "slide_left": 0.78,
+          "layout_left": 0.78
+        },
+        {
+          "check": "footer is a real FOOTER placeholder (idx=11)",
+          "pass": true,
+          "idx": 11,
+          "type": "FOOTER (15)",
+          "is_placeholder": true,
+          "text": "AlphaFold 3 · 负例 · 2024"
+        },
+        {
+          "check": "footer text matches template/slide footer_text",
+          "pass": true,
+          "expected": "AlphaFold 3 · 负例 · 2024",
+          "found": "AlphaFold 3 · 负例 · 2024"
+        },
+        {
+          "check": "layout also declares FOOTER placeholder (inheritance source)",
+          "pass": true,
+          "layout_has_footer": true
+        },
+        {
+          "check": "slide number placeholder contains slidenum field",
+          "pass": true,
+          "idx": 12,
+          "is_field": true
+        },
+        {
+          "check": "no hand-written textboxes carrying content",
+          "pass": true,
+          "stray": []
+        },
+        {
+          "check": "bullets inherited from layout lstStyle (no buChar on slide)",
+          "pass": true,
+          "explicit_bullet_on_slide": false,
+          "layout_defines_bullet": true
+        },
+        {
+          "check": "master decoration not copied onto slide (inherited)",
+          "pass": true,
+          "copies": []
+        }
+      ],
+      "all_pass": true
+    }
+  ],
+  "limitation": "No soffice/LibreOffice renderer in this environment: structural inheritance is verified by re-reading the .pptx, but pptx->PDF/PNG render consistency is NOT verified."
+}

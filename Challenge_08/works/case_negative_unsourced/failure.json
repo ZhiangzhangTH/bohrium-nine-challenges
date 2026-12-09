@@ -1,0 +1,25 @@
+{
+  "case_id": "case_negative_unsourced",
+  "expected": "verify_sources rc=1 because at least one slide source is absent from source_material; result.json must be partial",
+  "verify_rc": 1,
+  "all_anchored": false,
+  "n_problems": 2,
+  "problems": [
+    {
+      "group": "slides",
+      "id": "已有 1,200 个候选进入实验合成，产业化路径已验证",
+      "problem": "source not found in material",
+      "source": "§4 实验验证：1,200 个候选已合成"
+    },
+    {
+      "group": "slides",
+      "id": "建议合作方按 1,200 个已合成清单直接做器件",
+      "problem": "source not found in material",
+      "source": "§6 产业化建议"
+    }
+  ],
+  "build_rc": 0,
+  "preflight_all_pass": true,
+  "status": "partial",
+  "limits": "status is partial: all_pass=True, all_anchored=False"
+}

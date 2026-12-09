@@ -1,0 +1,38 @@
+{
+  "case_id": "case_pvk_negative",
+  "title": "负例：来源锚点缺失的图形摘要（钙钛矿演示）",
+  "description": "4 panel，R1 的 source 写成材料中不存在的 [S9 结果]，用于验证 verify_sources 拦截与 result.json=partial。",
+  "note": "negative-fixture（synthetic-demo）：故意制造未锚定来源，不应作为科学结论。",
+  "export": {"width_in": 8.5, "height_in": 5.0, "dpi": 300},
+  "layout": {"cols": 4},
+  "panels": [
+    {
+      "id": "Q1",
+      "role": "问题",
+      "title": "湿热衰减机制不明",
+      "points": ["85 °C / 85% RH 加速衰减", "HTL 吸湿降解"],
+      "source": "[S1 问题]"
+    },
+    {
+      "id": "M1",
+      "role": "方法",
+      "title": "双添加剂 + 阻挡层",
+      "points": ["tBP/LiTFSI 双添加剂", "2 nm Al2O3 界面层"],
+      "source": "[S2 方法]"
+    },
+    {
+      "id": "R1",
+      "role": "结果",
+      "title": "效率与寿命",
+      "points": ["PCE 24.1%", "T80 1250 h"],
+      "source": "[S9 结果]"
+    },
+    {
+      "id": "C1",
+      "role": "结论",
+      "title": "协同钝化",
+      "points": ["T80 提升约 4 倍", "需户外验证"],
+      "source": "[S6 结论]"
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="648pt" height="302.4pt" viewBox="0 0 648 302.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-09T15:27:30.213934</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.8.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 302.4 
+L 648 302.4 
+L 648 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 143.154286 151.2 
+L 300.167619 151.2 
+" clip-path="url(#p5bf7998b93)" style="fill: none; stroke: #37474f; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 346.570436 158.852306 
+L 506.107659 212.94198 
+" clip-path="url(#p5bf7998b93)" style="fill: none; stroke: #37474f; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 346.570436 143.547694 
+L 506.107659 89.45802 
+" clip-path="url(#p5bf7998b93)" style="fill: none; stroke: #37474f; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 300.167619 151.2 
+L 293.158095 147.344762 
+L 293.158095 155.055238 
+L 300.167619 151.2 
+" clip-path="url(#p5bf7998b93)" style="fill: none; stroke: #37474f; stroke-width: 1.4; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 506.107659 212.94198 
+L 500.707168 207.040202 
+L 498.231422 214.342402 
+L 506.107659 212.94198 
+" clip-path="url(#p5bf7998b93)" style="fill: none; stroke: #37474f; stroke-width: 1.4; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 506.107659 89.45802 
+L 498.231422 88.057598 
+L 500.707168 95.359798 
+L 506.107659 89.45802 
+" clip-path="url(#p5bf7998b93)" style="fill: none; stroke: #37474f; stroke-width: 1.4; stroke-linecap: square"/>
+   </g>
+   <g id="patch_2">
+    <path d="M 86.026667 167.321905 
+L 152.617143 167.321905 
+Q 155.420952 167.321905 155.420952 164.518095 
+L 155.420952 137.881905 
+Q 155.420952 135.078095 152.617143 135.078095 
+L 86.026667 135.078095 
+Q 83.222857 135.078095 83.222857 137.881905 
+L 83.222857 164.518095 
+Q 83.222857 167.321905 86.026667 167.321905 
+z
+" clip-path="url(#p5bf7998b93)" style="fill: #e0f7fa; stroke: #006064; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 294.56 167.321905 
+L 353.44 167.321905 
+Q 356.24381 167.321905 356.24381 164.518095 
+L 356.24381 137.881905 
+Q 356.24381 135.078095 353.44 135.078095 
+L 294.56 135.078095 
+Q 291.75619 135.078095 291.75619 137.881905 
+L 291.75619 164.518095 
+Q 291.75619 167.321905 294.56 167.321905 
+z
+" clip-path="url(#p5bf7998b93)" style="fill: #e0f7fa; stroke: #006064; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 499.238095 236.71619 
+L 558.118095 236.71619 
+Q 560.921905 236.71619 560.921905 233.912381 
+L 560.921905 207.27619 
+Q 560.921905 204.472381 558.118095 204.472381 
+L 499.238095 204.472381 
+Q 496.434286 204.472381 496.434286 207.27619 
+L 496.434286 233.912381 
+Q 496.434286 236.71619 499.238095 236.71619 
+z
+" clip-path="url(#p5bf7998b93)" style="fill: #e0f7fa; stroke: #006064; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 499.238095 97.927619 
+L 558.118095 97.927619 
+Q 560.921905 97.927619 560.921905 95.12381 
+L 560.921905 68.487619 
+Q 560.921905 65.68381 558.118095 65.68381 
+L 499.238095 65.68381 
+Q 496.434286 65.68381 496.434286 68.487619 
+L 496.434286 95.12381 
+Q 496.434286 97.927619 499.238095 97.927619 
+z
+" clip-path="url(#p5bf7998b93)" style="fill: #e0f7fa; stroke: #006064; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #111111; font: 9px 'Microsoft YaHei', 'SimHei', 'Noto Sans CJK SC', 'Noto Sans SC', 'Source Han Sans SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: middle" x="119.321905" y="153.678516" transform="rotate(-0 119.321905 153.678516)">布氏漏斗</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #111111; font: 9px 'Microsoft YaHei', 'SimHei', 'Noto Sans CJK SC', 'Noto Sans SC', 'Source Han Sans SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: middle" x="324" y="153.678516" transform="rotate(-0 324 153.678516)">抽滤瓶</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #111111; font: 9px 'Microsoft YaHei', 'SimHei', 'Noto Sans CJK SC', 'Noto Sans SC', 'Source Han Sans SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: middle" x="528.678095" y="223.072801" transform="rotate(-0 528.678095 223.072801)">真空泵</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #111111; font: 9px 'Microsoft YaHei', 'SimHei', 'Noto Sans CJK SC', 'Noto Sans SC', 'Source Han Sans SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: middle" x="528.678095" y="84.28423" transform="rotate(-0 528.678095 84.28423)">滤液瓶</text>
+   </g>
+   <g id="text_5">
+    <text style="font: 700 11px 'Microsoft YaHei', 'SimHei', 'Noto Sans CJK SC', 'Noto Sans SC', 'Source Han Sans SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: middle" x="324" y="19.64644" transform="rotate(-0 324 19.64644)">减压过滤装置：漏斗—抽滤瓶—真空泵/滤液瓶（负例：PDF 截断）</text>
+   </g>
+   <g id="line2d_7">
+    <path d="M 311.382857 289.988571 
+L 336.617143 289.988571 
+" clip-path="url(#p5bf7998b93)" style="fill: none; stroke: #37474f; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 336.617143 289.988571 
+" clip-path="url(#p5bf7998b93)" style="fill: none; stroke: #37474f; stroke-width: 1.5; stroke-linecap: square"/>
+    <defs>
+     <path id="m85ad7da695" d="M 3 0 
+L -3 -3 
+L -3 3 
+z
+" style="stroke: #37474f; stroke-linejoin: miter"/>
+    </defs>
+    <g clip-path="url(#p5bf7998b93)">
+     <use xlink:href="#m85ad7da695" x="336.617143" y="289.988571" style="fill: #37474f; stroke: #37474f; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="text_6">
+    <text style="font: 8px 'Microsoft YaHei', 'SimHei', 'Noto Sans CJK SC', 'Noto Sans SC', 'Source Han Sans SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: start" x="342.224762" y="292.191696" transform="rotate(-0 342.224762 292.191696)">物料/接口流向</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p5bf7998b93">
+   <rect x="8.571429" y="4" width="630.857143" height="294.4"/>
+  </clipPath>
+ </defs>
+</svg>

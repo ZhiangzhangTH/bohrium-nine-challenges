@@ -1,0 +1,74 @@
+==============================================================================
+Challenge 06 works/run_works.py — V3 regeneration
+time   : 2026-12-09T07:44:42.414533+00:00
+root   : C:\Users\86198\.bohrium\desktop\prod\sessions\41eaea3f-c726-45f2-971e-cd604f2d5922\bohrium\Bohrium_Final_Submission\Challenge_06\works
+python : 3.11.9
+==============================================================================
+
+### case_photocat
+  synthetic PDF      : C:\Users\86198\.bohrium\desktop\prod\sessions\41eaea3f-c726-45f2-971e-cd604f2d5922\bohrium\Bohrium_Final_Submission\Challenge_06\works\case_photocat\input\paper.pdf (5 pages, 6563 B)
+  spec               : 5 content slides, case_id=ch06_case_photocat_v3
+  extract_pdf rc     : 0 (expect 0)  stderr=C:\Users\86198\AppData\Local\Programs\Python\Python311\Lib\site-packages\fitz\__init__.py:17: Future
+  paper.json         : n_pages=5, source_material lines=22
+  locator            : slide 2->p2OK, slide 3->p3OK, slide 4->p4OK, slide 5->p5OK, slide 6->p5OK
+  verify_sources rc  : 0 (expect 0)
+  build_pptx rc      : 0 (expect 0)
+  validate rc        : 0 (expect 0)
+  assemble rc        : 0 (expect 0)  status=complete
+  preflight failing  : []
+  source problems    : []
+  evidence slides    : [2, 3, 4, 5, 6]
+  => case_photocat: PASS
+
+### case_cathode
+  synthetic PDF      : C:\Users\86198\.bohrium\desktop\prod\sessions\41eaea3f-c726-45f2-971e-cd604f2d5922\bohrium\Bohrium_Final_Submission\Challenge_06\works\case_cathode\input\paper.pdf (6 pages, 7018 B)
+  spec               : 6 content slides, case_id=ch06_case_cathode_v3
+  extract_pdf rc     : 0 (expect 0)  stderr=C:\Users\86198\AppData\Local\Programs\Python\Python311\Lib\site-packages\fitz\__init__.py:17: Future
+  paper.json         : n_pages=6, source_material lines=24
+  locator            : slide 2->p2OK, slide 3->p2OK, slide 4->p3OK, slide 5->p4OK, slide 6->p5OK, slide 7->p6OK
+  verify_sources rc  : 0 (expect 0)
+  build_pptx rc      : 0 (expect 0)
+  validate rc        : 0 (expect 0)
+  assemble rc        : 0 (expect 0)  status=complete
+  preflight failing  : []
+  source problems    : []
+  evidence slides    : [2, 3, 4, 5, 6, 7]
+  => case_cathode: PASS
+
+### case_mycorrhiza
+  synthetic PDF      : C:\Users\86198\.bohrium\desktop\prod\sessions\41eaea3f-c726-45f2-971e-cd604f2d5922\bohrium\Bohrium_Final_Submission\Challenge_06\works\case_mycorrhiza\input\paper.pdf (5 pages, 6178 B)
+  spec               : 5 content slides, case_id=ch06_case_mycorrhiza_v3
+  extract_pdf rc     : 0 (expect 0)  stderr=C:\Users\86198\AppData\Local\Programs\Python\Python311\Lib\site-packages\fitz\__init__.py:17: Future
+  paper.json         : n_pages=5, source_material lines=21
+  locator            : slide 2->p1OK, slide 3->p2OK, slide 4->p3OK, slide 5->p4OK, slide 6->p5OK
+  verify_sources rc  : 0 (expect 0)
+  build_pptx rc      : 0 (expect 0)
+  validate rc        : 0 (expect 0)
+  assemble rc        : 0 (expect 0)  status=complete
+  preflight failing  : []
+  source problems    : []
+  evidence slides    : [2, 3, 4, 5, 6]
+  => case_mycorrhiza: PASS
+
+### case_negative
+  synthetic PDF      : C:\Users\86198\.bohrium\desktop\prod\sessions\41eaea3f-c726-45f2-971e-cd604f2d5922\bohrium\Bohrium_Final_Submission\Challenge_06\works\case_negative\input\paper.pdf (5 pages, 6563 B)
+  spec               : 4 content slides, case_id=ch06_case_negative_v3
+  extract_pdf rc     : 0 (expect 0)  stderr=C:\Users\86198\AppData\Local\Programs\Python\Python311\Lib\site-packages\fitz\__init__.py:17: Future
+  paper.json         : n_pages=5, source_material lines=22
+  locator            : slide 2->p2OK, slide 3->p4OK, slide 4->pNoneMISMATCH, slide 5->p5MISMATCH
+  verify_sources rc  : 1 (expect 1)
+  build_pptx rc      : 0 (expect 0)
+  validate rc        : 1 (expect 1)
+  assemble rc        : 0 (expect 0)  status=partial
+  preflight failing  : ['no UNSPECIFIED slide source']
+  source problems    : ['missing/UNSPECIFIED source', 'source not found in material']
+  evidence slides    : [2, 3, 4, 5]
+  => case_negative: PASS
+
+==============================================================================
+SUMMARY 4/4 cases pass
+  case_photocat    PASS  exits=[0, 0, 0, 0] status=complete
+  case_cathode     PASS  exits=[0, 0, 0, 0] status=complete
+  case_mycorrhiza  PASS  exits=[0, 0, 0, 0] status=complete
+  case_negative    PASS  exits=[1, 0, 1, 0] status=partial
+==============================================================================

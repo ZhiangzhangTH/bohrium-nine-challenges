@@ -1,0 +1,61 @@
+{
+  "case_id": "ch06_case_photocat_v3",
+  "title": "Z-scheme BiVO4/WO3 photoanode enables bias-free solar water oxidation",
+  "n_slides": 5,
+  "output_contract": {
+    "kind": "pptx",
+    "files": ["presentation.pptx", "evidence.json", "slides_text.txt", "preflight.json", "source_check.json"]
+  },
+  "slides": [
+    {
+      "title": "BiVO4 的光生电荷复合是太阳能水氧化的效率瓶颈",
+      "bullets": [
+        "BiVO4 电子传输差、表面复合快",
+        "WO3 导带位置合适，但带隙 2.7 eV",
+        "无电子介质的 Z-scheme 能否形成仍不清楚"
+      ],
+      "notes": "开场先给瓶颈，再指出论文要验证的空白：不靠电子介质的直接 Z-scheme。被问到带隙时补 WO3 的 2.7 eV。",
+      "source": "[Page 2] Fig. 1A shows that BiVO4 suffers from poor electron transport and surface recombination."
+    },
+    {
+      "title": "水热 WO3 纳米棒与旋涂 BiVO4 形成紧密的核壳异质结",
+      "bullets": [
+        "WO3 纳米棒：水热 180 C、6 h",
+        "BiVO4 旋涂后 450 C 退火 2 h",
+        "PEC 测试：0.5 M Na2SO4、AM 1.5G、100 mW/cm2"
+      ],
+      "notes": "讲方法只讲影响结果解读的三件事：形貌、退火、测试条件；细节参数留给提问。",
+      "source": "[Page 3] Fig. 2B shows the cross-sectional morphology of the heterojunction."
+    },
+    {
+      "title": "异质结光电流达 3.6 mA/cm2，是纯 BiVO4 的 2.1 倍",
+      "bullets": [
+        "1.23 V vs RHE 下 3.6 mA/cm2",
+        "纯 BiVO4 为 1.7 mA/cm2，提升 2.1 倍",
+        "斩光 J-V 曲线见 Fig. 3A"
+      ],
+      "notes": "这是主结果页：先报绝对值和倍数，再说明是斩光条件下的稳态电流。预判提问是 onset potential，指向 Table 1。",
+      "source": "[Page 4] Fig. 3A: the heterojunction reached 3.6 mA/cm2 at 1.23 V versus RHE."
+    },
+    {
+      "title": "机理是 WO3 向 BiVO4 的直接 Z-scheme 电荷转移",
+      "bullets": [
+        "瞬态吸收证实 WO3→BiVO4 电子转移",
+        "无需电子介质",
+        "示意机理见 Fig. 4C，不是实验数据"
+      ],
+      "notes": "强调这是机理示意与谱学证据的组合，不要把示意图当成直接观测。被问到介质时说明体系中没有 redox mediator。",
+      "source": "[Page 5] Fig. 4C shows the proposed direct Z-scheme charge-transfer pathway."
+    },
+    {
+      "title": "稳定性可用，但 O2 法拉第效率仅 78% 是边界",
+      "bullets": [
+        "10 h 后电流保持 92%",
+        "O2 法拉第效率 78%",
+        "限制：仅一批薄膜，O2 为间接检测"
+      ],
+      "notes": "收束时把限制讲在前面：效率数字不能外推到器件尺度；10 h 也不等于长期稳定性。",
+      "source": "[Page 5] Table 2 reports 92% current retention after 10 h and 78% O2 faradaic efficiency."
+    }
+  ]
+}

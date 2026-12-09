@@ -1,0 +1,11 @@
+{
+  "case_id": "case_autophagy_v3",
+  "task": "editable_relationship_schematic",
+  "materials": {"type": "text", "path": "material.txt"},
+  "output_contract": {
+    "kind": "figure",
+    "files": ["figure.svg", "figure.png", "figure.pdf", "provenance.json", "preflight.json", "source_check.json", "result.json"],
+    "editable_svg": true
+  },
+  "note": "自编教学样例；本地演示输入，非平台正式案例；output_contract 为本地假设（官方契约未公开）"
+}
