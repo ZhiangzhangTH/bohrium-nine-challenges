@@ -1,5 +1,5 @@
 ---
-name: 实验装置与技术路线图
+name: experimental-apparatus-route-figure
 description: 把实验装置清单/方法段落/技术路线转成可编辑矢量图：抽取实体（component/step/milestone，label 用原文拼写）与关系（flows_to/leads_to），逐条用原文子串锚定来源（verify_sources），渲染 SVG/PNG/PDF（render_schematic），过机械 preflight（validate_outputs），再由 assemble_result 生成 result.json。适用于 challenge-9034312d 的装置图、工艺流程图、物料流向图与技术路线图。
 ---
 
