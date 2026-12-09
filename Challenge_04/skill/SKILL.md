@@ -44,7 +44,7 @@ Windows 的 `out\` 形式——沙箱里 `out\` 会被当成文件名里带反�
 中文字体：用 Skill 自带脚本生成 rc 到工作目录，并用 `MPLCONFIGDIR` 指向它：
 
 ```bash
-python /skills/weekly-skill/tools/write_matplotlibrc.py --out /app/work/mplrc
+python /skills/weekly-skill/scripts/write_matplotlibrc.py --out /app/work/mplrc
 export MPLCONFIGDIR=/app/work/mplrc
 ```
 
@@ -323,7 +323,7 @@ command -v soffice || echo "soffice: absent"
 
 ```text
 SKILL.md                          本入口（用途/调用/异常/预算）
-tools/write_matplotlibrc.py        生成中文字体回退 rc（经 MPLCONFIGDIR 注入）
+scripts/write_matplotlibrc.py        生成中文字体回退 rc（经 MPLCONFIGDIR 注入）
 references/relationship_grammar.md 实体/关系/方向/分流合流回流规则
 references/export_and_fonts.md     导出参数、字体、官方工具本地实测
 scripts/                          10 个共享脚本（逐字节复制，不修改）

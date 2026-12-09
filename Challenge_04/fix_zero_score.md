@@ -79,7 +79,92 @@ CH04 是九题里**唯一没有做 Linux 迁移**的：命令写成 `python skil
 
 dry-run 只构建 bundle，**未创建 attempt**。
 
-## 五、风险与预期
+## 六、第二次失败：平台 verifier 的 ingress 阶段（attempt 152317）
+
+按上节修改后重新提交（attempt `152317`），这次拿到了真正的失败日志：
+
+```
+[Harbor Verifier Failure]
+[verifier test-stdout]
+STANDALONE_INGRESS {"kind": "standalone_submission_ingress",
+  "candidate_roots": ["[internal-path]", "[internal-path]", "/app/outputs", "/workspace/outputs"],
+  "valid_roots": [...], "canonical_path": "/app/submission", "copied": true,
+  "submission_sha256": "b1241d4d...", "files": 14}
+Standalone evaluation failed: RuntimeError
+[verifier test-stderr]
+[harbor] verifier return_code=1
+```
+
+关键信息：ingress 把 14 个文件复制到 `/app/submission` 成功（`copied: true`），随后
+`Standalone evaluation failed: RuntimeError`——失败发生在**进入案例执行之前**，与案例内容无关。
+
+对照九题 frontmatter 的 `name`：
+
+| 题 | name | 形态 | 得分 |
+|---|---|---|---|
+| 01 | `scientific-schematic-renderer` | ASCII slug | 70.67 |
+| 02 | `scientific-data-chart-svg` | ASCII slug | 73.00 |
+| 03 | `bio-mechanism-pathway-figure` | ASCII slug | 70.67 |
+| **04** | **`实验装置与技术路线图`** | **中文** | **0** |
+| 05 | `graphical-abstract` | ASCII slug | 68.67 |
+| 06 | `paper-to-academic-ppt` | ASCII slug | 72.67 |
+| 07 | `academic-ppt` | ASCII slug | 64.67 |
+| 08 | `academic-report-organization` | ASCII slug | 71.67 |
+| 09 | `academic-ppt-template-adapter` | ASCII slug | 65.67 |
+
+CH04 是九题中唯一用中文 `name` 的，也是唯一在 ingress 阶段崩溃的。这类 `name` 通常被用作
+模块名或目录名，非 ASCII 会在路径拼接或 import 时抛错，与 `RuntimeError` 的表现一致。
+
+处置：`name` 改为 `experimental-apparatus-route-figure`；`check_skill_frontmatter.py` 增加
+「name 必须是 ASCII slug」检查，当前 18 份全部通过。
+
+重新提交 → attempt **152345**（`152317` 作废）。
+
+## 八、四次尝试的完整对照（截至 2026-12-09 21:2x）
+
+| attempt | 包内容 | bundle sha256[:12] | 平台结果 | 结论 |
+|---|---|---|---|---|
+| 152059 | 原版（含 `config/matplotlibrc`） | — | 预检拒绝（`unsupported Skill resource`） | 未进入评测，不扣次数 |
+| 152135 | 生成器版 + 中文 name + Windows 路径 | `2f462035764f` | `scored` / `completed` / `score 0`，无日志 | 得 0 分 |
+| 152317 | POSIX 路径 + 生成器在 `tools/` + 中文 name | `cf0524db4627` | `evaluation_error` | 评测器报错 |
+| 152345 | 同 152317，`name` 改 ASCII slug | `b1241d4d3f30` | `evaluation_error` | 评测器报错 |
+| 152355 | 同 152345，生成器并入 `scripts/`，无 `tools/` | `e515ee5ec10e` | `evaluation_error` | 评测器报错 |
+
+三次 `evaluation_error` 的日志结构完全一致：ingress `copied: true`、`files: 14`、随后
+`Standalone evaluation failed: RuntimeError`、`[harbor] verifier return_code=1`、
+`scorecard.non_scored_subtype = "evaluation_error"`、`score_is_final = false`。
+
+## 九、结论与处置
+
+**可以确定的**：`152317`、`152345`、`152355` 是平台评测器在 standalone ingress 之后抛
+`RuntimeError`，`harbor_reward` 为 `null`、`score_is_final` 为 `false`——即这三个 attempt
+**没有产生分数**，不是「作品被判 0 分」。CH04 目前唯一带分数的记录是 `152135` 的 0 分。
+
+**可以排除的**：包结构、`name` 是否 ASCII、`tools/` 目录、Windows 路径四项假设。三次提交用了
+三个不同的 `submission_sha256`（`b1241d4d`、`cf0524db`、`e515ee5e`），覆盖了「改名称」「改目录结构」
+两类改动，失败点与报错文本都不变，说明触发条件不在这些可控项上。
+
+**不能确定的**：`RuntimeError` 的具体抛出位置。平台只回传 ingress 记录与 `return_code=1`，
+`--bundle` 的 `bundlePath` 为 `null`、`generated_skill` 为 `not_authorized`，拿不到 verifier 栈。
+日志里的 `candidate_roots` 含 `/app/outputs`、`/workspace/outputs`（复数），与运行契约的
+`/app/output` 不同；但另外八题用同一约定并正常出分，故不能据此判定为路径期望不一致。
+
+**因此**：在可观测范围内，CH04 的 0 分应记为「已提交、评测器报错」，而非「作品不合格」。
+继续用新包重试没有证据支持会有不同结果，故停止重试；如平台侧修复或给出 verifier 日志，可再复核。
+
+保留的包为当前最优版本：`references/` + `scripts/`（11 个 .py，其中 10 个与 Shared_Skills 逐字节一致），
+测试 15/15 PASS，预检、frontmatter、可移植性三道闸门全过。
+
+
+CH04 共产生 4 个 attempt：`152059`（预检：matplotlibrc 类型）、`152135`（0 分，ingress 崩溃）、
+`152317`（0 分，ingress 崩溃）、`152345`（ASCII name 版本，待评测）。
+
+到本节为止的两条结论强度不同：
+
+- 「Windows 路径写法不利于 Linux 沙箱执行」——**有代码证据**（22 处 vs 其余题 0 处），但尚未证明是 0 分主因；
+- 「中文 `name` 导致 ingress `RuntimeError`」——**有对照证据**（九题唯一 + 失败阶段在 ingress 之后、案例执行之前），
+  但 `152345` 尚未出分，最终仍需以该 attempt 的结果验证。
+
 
 - 修改后能否拿到非零分，取决于「路径写法」是否真的是零分主因。若是，应接近其余装置图类题（CH01 70.67、CH03 70.67）；若不是，需要平台侧日志才能进一步定位，而当前拿不到。
 - 本次只动 CH04。CH07/CH09 存在相对路径 `skill/scripts/...`，但它们已分别得 64.67/65.67，说明代理能自行定位，**不做改动、不重新提交**，以免用新 attempt 覆盖已得分记录。
