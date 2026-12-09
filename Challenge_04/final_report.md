@@ -15,7 +15,7 @@
 | 项 | 结果 | 证据 |
 |---|---|---|
 | Skill 包 | 14 个 UTF-8 文本文件，合计 84,189 B（82.2 KB），最大 18,171 B，0 symlink | `tests/test_v3_output.txt` 的 `package_audit` 块 |
-| 脚本一致性 | `skill/scripts/` 恰好 10 个 `.py`，与 `Shared_Skills/` **逐字节一致** | sha256 对比 + stress `drift` 项 |
+| 脚本一致性 | `skill/scripts/` 共 8 个 `.py`：6 个共享模块与 `Shared_Skills/` **逐字节一致**，另含本题专用 `run_pipeline.py`、`write_matplotlibrc.py` | sha256 对比 + `package_audit` 的脚本集合断言 |
 | works 正向案例 | 3/3 `status=complete`，preflight 10/10，来源锚定 0 问题 | `works/*/result.json`、`preflight.json`、`source_check.json` |
 | works 负例 | 2/2 按设计失败：①render 阶段拦截（rc=2，status=partial，未伪造 figure）；②PDF 截断（7 文件齐全但 preflight 拦截 `%%EOF`，status=partial） | `works/membrane_bad_ref/failure.json`、`works/filtration_truncated/preflight.json` |
 | 自测 | 15/15 个检查块 PASS；215 条 PASS、0 FAIL、3 条 INFO（已知缺陷） | `tests/test_v3_output.txt` |
@@ -46,7 +46,7 @@ Challenge_04/
 │   ├── references/
 │   │   ├── relationship_grammar.md     # 实体/关系/方向/分流合流回流规则
 │   │   └── export_and_fonts.md         # 导出参数、字体、官方工具本地实测
-│   └── scripts/                        # 10 个共享 .py（逐字节复制，不修改）
+│   └── scripts/                        # 8 个 .py：6 个共享模块（逐字节复制）+ run_pipeline / write_matplotlibrc
 │       ├── verify_sources.py  render_schematic.py  validate_outputs.py  assemble_result.py
 │       ├── fig_common.py      build_pptx.py        extract_pdf.py       inspect_template.py
 │       └── render_abstract.py render_chart.py
@@ -136,7 +136,7 @@ verify_sources.py  →  render_schematic.py  →  validate_outputs.py  →  asse
 | 多任务连续 | 同进程渲染 3 个任务 + 顺序 CLI A→B | 每个 provenance 的 case_id 正确；A 的产物字节哈希在 B 运行后不变 | PASS |
 | 方向正确性 | 全部 7 个正向案例 | 金标准边集逐一相等 + 逐边「词序/回流词」校验 | PASS |
 | 步骤编号对照 | `case_route`（①–④）、`case_step_number`（1.–5.）、`step_number_v3`（步骤1–4） | 编号连续 1..N、label 逐字可查、正文出现顺序递增、step_i→step_{i+1} 链条完整 | PASS |
-| 包体审计 | `skill/` | 14 文件 / 84,189 B / 最大 18,171 B / 无 symlink / 全 UTF-8 / 无图形产物 / 10 个 .py 与共享一致 | PASS |
+| 包体审计 | `skill/` | 11 文件 / 77,419 B / 最大 21,667 B（SKILL.md）/ 无 symlink / 全 UTF-8 / 无图形产物 / 8 个 .py（6 个与共享一致） | PASS |
 
 ## 6. 压力测试（官方 `Final_Benchmark/stress_harness.py`）
 
@@ -159,7 +159,7 @@ python ...\Final_Benchmark\stress_harness.py --scripts ...\Challenge_04\skill\sc
 | incomplete missing_file | PASS | 缺文件 → rc=2 |
 | corrupted | PASS | 截断 SVG → validate rc=1、all_pass=false |
 | multi | PASS | 3 次顺序运行，provenance 各自归属 |
-| drift vs_shared | PASS | 10 个 .py **identical** |
+| drift vs_shared | PASS | 6 个共享 .py **identical**；4 个同族脚本已按重构移除（图管线不调用） |
 | sharedmod colour_patch | PASS | 改 `fig_common` 颜色常量后新颜色进入 SVG |
 
 ## 7. 包体与耗时实测

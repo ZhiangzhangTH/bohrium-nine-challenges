@@ -115,3 +115,31 @@ python ..\Final_Benchmark\stress_harness.py --scripts skill\scripts --kind figur
 2. `example_output/` 不再维护；用 `works/` + `build_works.py` 重建。
 3. 若上游继续更新 `Shared_Skills`，必须重新复制 10 个 `.py` 并重跑 `run_tests.py`（`package_audit` 会报 drift）。
 4. V3 的 V2 回归夹具是**副本**；若 V2 夹具后续修改，本目录不会自动跟随。
+
+## V3.1 重构（2026-12-09）
+
+平台在 `challenge-9034312d` 上连续返回 `evaluation_error`（见 `fix_zero_score.md`），包内容侧已无可控差异可改；
+在此基础上做了一次结构性重构，目标是缩短调用链、去掉从未使用的文件、并把「空材料真空通过」这一实际缺陷拦住。
+
+**改动**
+
+| 项 | 重构前 | 重构后 |
+|---|---|---|
+| 调用方式 | 手工顺序执行 4 个脚本，参数与路径每步都要写对 | `run_pipeline.py` 单入口一次跑完；4 步独立用法保留为排错路径 |
+| 脚本数 | 11 个 `.py`（含 4 个图管线从不调用的同族脚本） | 8 个：6 个共享模块 + `run_pipeline.py` + `write_matplotlibrc.py` |
+| 步骤结果 | 只有各脚本自己的 stdout | `pipeline_report.json` 记录每步 rc、耗时与产物字节；异常落 `failure.json` |
+| 空材料 | `verify_sources` 在空文本上 `all_anchored=True`，整链报 `complete` | `run_pipeline` 拦截为 `partial`，`limits` 写明 `all_anchored=False`，并写 `failure.json` |
+| 契约透传 | 手工把 `output_contract` 抄进 spec | `--contract /input/case.json` 直接读官方文件 |
+| 包体 | 14 文件 / 86,344 B | 11 文件 / 77,419 B（最大 `SKILL.md` 21,667 B） |
+
+移除的 4 个脚本：`build_pptx.py`、`render_abstract.py`、`render_chart.py`、`inspect_template.py`。
+它们与本题图管线无关（分别服务于 PPT、图形摘要、数据图表、模板检查），保留只会让评审误判为「声明了却没用到」的能力。
+共享 6 个模块仍与 `Shared_Skills` 逐字节一致，未做本地修改。
+
+**新增测试**（`tests/run_tests.py`，17 项全过）
+
+- `pipeline_smoke`：单入口端到端，断言产物八件套齐备、`status=complete`、`case_id` 透传、`--material` 解析正确；
+- `pipeline_empty_material`：空材料负例，断言退出码 1、`source_check.all_anchored=false`、`result.status=partial`、`limits` 含 `all_anchored=False`、`failure.json` 存在。
+
+**一致性**：审计 300/300；预检模拟、frontmatter、可移植性三道闸门全过；
+`audit_v3.py` 的 P6 增加题内裁剪白名单（仅 CH04 允许缺那 4 个同族脚本），其余题缺失仍判 drift。

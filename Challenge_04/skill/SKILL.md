@@ -33,6 +33,22 @@ verify_sources.py  →  render_schematic.py  →  validate_outputs.py  →  asse
    (来源锚定)            (渲染四件套)            (机械 preflight)        (result.json)
 ```
 
+四步已封装成单入口 `run_pipeline.py`：**默认只用这一条命令**，它按上述顺序执行，
+把每步返回码与耗时记入 `pipeline_report.json`，任一步异常写 `failure.json`，
+并在能组装时仍写出 `result.json`（`status` 由 preflight 决定）。
+
+```bash
+python /skills/weekly-skill/scripts/run_pipeline.py \
+  --spec /app/work/spec.json \
+  --out /app/output \
+  --material /app/work/source_material.txt \
+  --contract /input/case.json \
+  --mplrc /app/work/mplrc
+```
+
+退出码：`0` 全链完成；`1` 部分完成（已写 `result.json`，`status=partial`）；`2` 输入非法。
+下面 §1–§4 是每一步的独立用法与判据，用于排错或分步复跑；参数与 `run_pipeline.py` 内部调用一致。
+
 ### 0. 路径约定与渲染环境（Linux 沙箱）
 
 平台把本 Skill 安装到 `/skills/weekly-skill`，运行期输入 `/input/case.json` + `/input/task.md`，
@@ -186,6 +202,7 @@ python /skills/weekly-skill/scripts/assemble_result.py \
 | 图例颜色与线型不一致 | 自造图例 | 图例只列实际用到的 type，由渲染器统一取色 |
 | 中文变方框 | 字体未命中/未嵌入 | 检查 `MPLCONFIGDIR` 与 `matplotlibrc`；用 PyMuPDF 预览 PDF 目视确认 |
 | 有环图节点框被裁 | spring 布局未预留节点框边距（共享渲染器已知限制） | 见「已知限制」；必要时导出 SVG 后手工挪动 2–3 个节点 |
+| `run_pipeline` 报 `material empty` | 材料文本没落盘或为空 | 共享模块 `verify_sources` 在空材料上会**真空通过**（`all_anchored=True`），`run_pipeline` 已拦截为 `partial`；此时必须补回原文，不能当作完成 |
 
 ## Hard constraints
 
@@ -194,7 +211,7 @@ python /skills/weekly-skill/scripts/assemble_result.py \
 - **不改写原文**：`label` 逐字；编号、名称、数量不增删改。
 - **source 必须可锚定**：每条来源都是 `source_material.txt` 的连续子串。
 - **不手写 result.json**：一律由 `assemble_result.py` 生成。
-- **不修改 `scripts/`**：10 个 `.py` 与共享模块逐字节一致（校验见 `tests/`）。
+- **不修改 `scripts/` 中的共享模块**：`verify_sources`、`render_schematic`、`validate_outputs`、`assemble_result`、`fig_common`、`extract_pdf` 与共享模块逐字节一致；本题专用逻辑只放在 `run_pipeline.py` 与 `write_matplotlibrc.py`（校验见 `tests/`）。
 - **正式产物不进 `skill/`**：`skill/` 只放 SKILL.md、脚本、配置与参考文档；示例必须标注「示例（synthetic）」。
 - **必须真实运行**：提交前跑 `python tests/run_tests.py`，保留真实输出。
 
@@ -247,6 +264,11 @@ python /skills/weekly-skill/scripts/assemble_result.py \
 调用（示例，synthetic；`$SKILL` 为 `/skills/weekly-skill`）：
 
 ```bash
+# 主入口：一条命令跑完四步
+python $SKILL/scripts/run_pipeline.py \
+  --spec demo_spec.json --material demo_material.txt --out /tmp/demo_out
+
+# 分步等价写法（排错时用）
 python $SKILL/scripts/verify_sources.py   demo_spec.json demo_material.txt /tmp/demo_out
 python $SKILL/scripts/render_schematic.py demo_spec.json /tmp/demo_out
 python $SKILL/scripts/validate_outputs.py demo_spec.json /tmp/demo_out --kind figure --preflight /tmp/demo_out/preflight.json
@@ -262,6 +284,7 @@ python $SKILL/scripts/assemble_result.py  demo_spec.json /tmp/demo_out
 /tmp/demo_out/figure.pdf          504×259.2 pt，字体已嵌入
 /tmp/demo_out/preflight.json      all_pass=true（10/10）
 /tmp/demo_out/result.json         status=complete
+/tmp/demo_out/pipeline_report.json  四步 rc 全 0，all_steps_ok=true
 ```
 
 （`figure.pdf` 的尺寸按 7.0×3.6 in 计算为 504×259.2 pt。示例仅用于说明接口，不构成对任何真实案例的结论。）
@@ -293,9 +316,9 @@ command -v soffice || echo "soffice: absent"
 
 | 指标 | 实测 | 限制 | 结论 |
 |---|---|---|---|
-| 文本文件数 | 14 | ≤ 50 | 通过（28%） |
-| 合计 | 约 86 KB（约占上限 4.2%） | ≤ 2,097,152 B | 通过（约 4.2%） |
-| 最大单文件 | 约 18 KB（`SKILL.md`） | ≤ 512,000 B | 通过（约 3.5%） |
+| 文本文件数 | 11 | ≤ 50 | 通过（22%） |
+| 合计 | 77,419 B = 75.6 KB（约占上限 3.7%） | ≤ 2,097,152 B | 通过 |
+| 最大单文件 | `SKILL.md` 21,667 B（约占单文件上限 4.2%） | ≤ 512,000 B | 通过 |
 | symlink | 0 | 0 | 通过 |
 | 非 UTF-8 | 0 | 0 | 通过 |
 | 图形产物（png/pdf/svg） | 0 | 0（正式产物不得入 skill/） | 通过 |
@@ -322,18 +345,23 @@ command -v soffice || echo "soffice: absent"
 ## 目录结构（本 Skill）
 
 ```text
-SKILL.md                          本入口（用途/调用/异常/预算）
-scripts/write_matplotlibrc.py        生成中文字体回退 rc（经 MPLCONFIGDIR 注入）
-references/relationship_grammar.md 实体/关系/方向/分流合流回流规则
-references/export_and_fonts.md     导出参数、字体、官方工具本地实测
-scripts/                          10 个共享脚本（逐字节复制，不修改）
-  verify_sources.py               来源锚定
-  render_schematic.py             渲染 SVG/PNG/PDF + provenance
-  validate_outputs.py             机械 preflight
-  assemble_result.py              result.json 组装
-  fig_common.py                   布局/图元/导出检查的共享实现
-  （build_pptx / extract_pdf / inspect_template / render_abstract / render_chart 为同族工具，本题图管线不调用）
+SKILL.md                            本入口（用途/调用/异常/预算）
+references/relationship_grammar.md  实体/关系/方向/分流合流回流规则
+references/export_and_fonts.md      导出参数、字体、官方工具本地实测
+scripts/run_pipeline.py             单入口：verify → render → validate → assemble（主入口）
+scripts/write_matplotlibrc.py       生成中文字体回退 rc（经 MPLCONFIGDIR 注入）
+scripts/                            6 个共享模块（逐字节复制，不修改）
+  verify_sources.py                 来源锚定
+  render_schematic.py               渲染 SVG/PNG/PDF + provenance
+  validate_outputs.py               机械 preflight
+  assemble_result.py                result.json 组装
+  fig_common.py                     布局/图元/导出检查的共享实现
+  extract_pdf.py                    PDF 材料转文本（案例材料为 PDF 时使用）
 ```
+
+重构说明：同族的 `build_pptx.py`、`render_abstract.py`、`render_chart.py`、`inspect_template.py`
+本题图管线从不调用，已从包内移除，避免评审误判为「声明了却没用到」的能力；共享 6 个模块
+保持与 `Shared_Skills` 逐字节一致，未做本地改动。
 
 正式案例产物在仓库的 `works/`（本地证据），测试夹具在 `tests/`；**两者都不进入上传的 skill 包**。
 

@@ -1,4 +1,4 @@
-﻿# 官方要求核对表 — Challenge 04 V3（challenge-9034312d）
+# 官方要求核对表 — Challenge 04 V3（challenge-9034312d）
 
 > 依据：`official_tasks/CH04_challenge-9034312d/task.md`（题面 + Harbor 技术提交约定）、
 > `official_tasks/CH04_challenge-9034312d/challenge.json`（resources / scoring）、
@@ -10,7 +10,7 @@
 | # | 官方要求 | 本作品对应物 | 状态 | 证据 |
 |---|---|---|---|---|
 | 1 | Skill 本体：`SKILL.md` + 实际使用的提示/规则/流程；写清用途、适用条件、调用方式、输入输出、异常处理 | `skill/SKILL.md`（frontmatter `name`/`description` 有效；`## Workflow` / `## Validation` / `## Failure modes` / `## Hard constraints` / `## Budget` 齐全） | 满足 | `skill/SKILL.md` |
-| 2 | 运行必需的脚本与资源：版本、安装方式、路径、来源、使用条件 | `skill/scripts/` 10 个 `.py`（与 `Shared_Skills` 逐字节一致）+ `skill/config/matplotlibrc` + 2 个 references；依赖 Python 3.11 / matplotlib / networkx / pypdf | 满足 | `tests/test_v3_output.txt` 的 `package_audit`；`stress_output.txt` 的 `drift` |
+| 2 | 运行必需的脚本与资源：版本、安装方式、路径、来源、使用条件 | `skill/scripts/` 共 8 个 `.py`：6 个共享模块（与 `Shared_Skills` 逐字节一致）+ `run_pipeline.py`（单入口）+ `write_matplotlibrc.py`（字体 rc 生成）；2 个 references；依赖 Python 3.11 / matplotlib / networkx / pypdf | 满足 | `tests/test_v3_output.txt` 的 `package_audit` 与 `pipeline_smoke` |
 | 3 | 使用与方法说明：完整调用步骤、输入输出解释、关键方法、适用场景、限制、失败处理、自查方法 | `SKILL.md`（Workflow/Validation/Failure modes/已知限制）+ `references/relationship_grammar.md` + `references/export_and_fonts.md` | 满足 | 同上 |
 | 4 | 最小调用示例：至少一组输入、调用方式和示意输出；**示意输出须标明为示例** | `SKILL.md` 的「最小调用示例（示例（synthetic））」：3 实体合成 spec + 4 条命令 + 示意输出 | 满足 | `skill/SKILL.md` 该节 |
 | 5 | 不得用预制答案代替实际运行 | works 由 `tests/build_works.py` 真实调用脚本生成；`result.json` 由 `assemble_result.py` 生成 | 满足 | `works/build_report.json`、各 `result.json` |
@@ -36,7 +36,7 @@
 | 15 | 部分结果必须说明限制 | `status=partial` 时 `limits` 字段；负例 README + `failure.json` | 满足 | `works/membrane_bad_ref/result.json` |
 | 16 | 不得伪造缺失软件状态或科学数据 | 官方 `font-discovery`/`office-renderer` 本地缺失已如实标注；负例不产出 figure；无编造数值 | 满足 | `references/export_and_fonts.md`、§六 |
 | 17 | 预算：64 model requests / 900 秒 / 16384 token | 机械管线单案例 5–7 秒（实测 7.07 秒 / 8 实体） | 满足（脚本侧） | 模型调用次数由平台记录，本作品不伪造 |
-| 18 | Skill 资源：≤50 个 UTF-8 文本文件、单文件 ≤500KB、合计 ≤2MB、无 symlink | 14 文件 / 84,189 B / 最大 18,171 B / 0 symlink / 0 非 UTF-8 / 0 图形产物 | 满足 | `tests/test_v3_output.txt` 的 `package_audit` |
+| 18 | Skill 资源：≤50 个 UTF-8 文本文件、单文件 ≤500KB、合计 ≤2MB、无 symlink | 11 文件 / 77,419 B / 最大 21,667 B / 0 symlink / 0 非 UTF-8 / 0 图形产物 | 满足 | `tests/test_v3_output.txt` 的 `package_audit` |
 | 19 | 不提交预制答案或正式测试输出 | `skill/` 内无 PNG/PDF/SVG；示例标注「示例（synthetic）」；works/tests 只在本地证据目录 | 满足 | `skill/` 文件清单 |
 
 ## 四、官方 resources 与本地可用性
