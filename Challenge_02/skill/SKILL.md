@@ -14,7 +14,7 @@ description: >
   poster layout, or photo-realistic illustration.
 ---
 
-# Scientific data charts: deterministic, editable, source-traceable
+# Scientific data charts: deterministic, editable, source-traceable（V4）
 
 This Skill turns a real source table into a structured `spec.json` and renders it
 with a deterministic script. The model extracts values **verbatim** from the
@@ -40,9 +40,11 @@ For each case, produce:
 | `figure.png` | Raster preview at `export.dpi` (default 300) |
 | `figure.pdf` | Vector PDF for submission/inspection |
 | `provenance.json` | `case_id`, `spec_sha256`, entity/relationship sources |
-| `source_check.json` | `all_anchored`, `n_checked`, per-problem list |
+| `data_audit.json` / `data_mapping_resolved.json` | 逐行逐列源单元格绑定、单位/误差语义与 artist 回读结果 |
+| `render_manifest.json` | 从 Matplotlib artist 读取的数值、轴、刻度和图例，不从像素估读 |
+| `source_check.json` | 逐字原文与数值锚定，不只是来源标签存在 |
 | `preflight.json` | Required/measured/pass for every mechanical check |
-| `result.json` | Assembled by `assemble_result.py` only; status decided by checks |
+| `result.json` | V4 由 `result_contract.py` 组装；契约字段真实填写并镜像到根部，status 由检查决定 |
 
 ## Official resources
 
@@ -80,6 +82,17 @@ Other declared tools (`pdf-text-tool`, `pdf-render-tool`, `ocr-tool`,
 `scientific-python` maps to the installed `matplotlib`/`numpy` stack.
 
 ## Workflow
+
+V4 主路径是单入口 `run_pipeline_v4.py`：先做来源与逐单元格保真审计，再渲染，再回读 Matplotlib artist，最后按原始契约组装。任何审计失败都只能产出 `partial/blocked`，不能靠文件存在放行。
+
+```bash
+python /skills/weekly-skill/scripts/run_pipeline_v4.py /app/work/spec.json \
+    /app/work/source_material.txt /app/output --contract /input/case.json
+```
+
+必需的 V4 字段：`source_table` 声明 CSV/TSV 路径、列名、单位与行数；`data.category_field/source_rows/unit` 声明类别与公共单位；`data_mapping[]` 每项包含 `channel`（x/y/y_error/color）、`glyph`、`series`、`field`、一基数据行 `source_rows`、`unit`，误差另有 `error_type`（SD/SE/CI 等）。系列写 `value_field/error_field`，类别顺序与源行一一对应。纯 PNG/JPEG 输入不猜数；没有可核验表格就 `blocked`。
+
+`chart_audit.py` 的 source 阶段检查逐源单元格、单位和映射；full 阶段再读 `render_manifest.json` 中的真实 Matplotlib artist 数值、轴、刻度与图例。只有 PNG/JPEG 而没有数据表时不得视觉估读。`render_chart.py` 支持可选 `show_values=true`，把源值标在柱上；不会替代数据审计。
 
 Follow this order; do not skip a gate.
 
@@ -246,4 +259,10 @@ python scripts/assemble_result.py spec.json ./out
 Expected (示例（synthetic）, not a formal case): exit codes `0, 0, 0, 0`,
 `out/figure.svg|png|pdf`, `out/provenance.json`, `out/source_check.json` with
 `all_anchored=true`, `out/preflight.json` with `all_pass=true`, and
-`out/result.json` with `"status": "complete"`.
+`out/result.json` with `"status": "complete"`. 这是旧接口兼容示例；V4 正式运行必须补齐上述 `source_table/source_rows/channel/unit` 字段并走 `run_pipeline_v4.py`。
+
+## 本地 V4 验证
+
+- 原回归 8/8 通过。
+- V4 5/5 通过：公开论文质量表正例、六个源单元格与 artist 一致、单值漂移在渲染前拦截、漂移定位到具体绑定、纯图片输入阻止猜数。
+- `works_v4/gw150914_mass` 是从公开论文文字转录的真实值案例，不是原论文图数据或组织方正式案例，不代表平台得分。

@@ -3,7 +3,16 @@ name: academic-ppt
 description: 把论文/研究材料组织成可编辑、可追溯的原生 PPTX 学术汇报稿。固定管线 verify_sources（页级来源锚定）→ build_pptx（原生 pptx + evidence.json + slides_text.txt）→ validate_outputs（机械 preflight）→ assemble_result（result.json）；运行期用 office-renderer 生成真实 PDF/PNG 预览，本地无渲染器时 renderer_available=false 且不声称已渲染。适用于组会/开题/中期/答辩/项目评审的页级主张规划、演讲备注、证据映射与导出复核。
 ---
 
-# 学术 PPT 生成与编辑（ppt-6ad93034）
+# 学术 PPT 生成与编辑（ppt-6ad93034，V4）
+
+V4 对“已有 deck 的指定页改写”提供独立编辑管线，不再用新建 deck 冒充编辑：
+
+```bash
+python /skills/weekly-skill/scripts/run_edit_v4.py /app/work/editspec.json \
+    /app/work/source_material.txt /app/output --contract /input/case.json --strict-numbers
+```
+
+`editspec.input_deck` 指向真实输入稿，`slides[]` 每项包含 `slide_index/title/bullets/notes/source/change_reason`，只需写要修改的字段。编辑器保留 shape 几何与首段/首 run 格式，输出 `edit_trace.json` 和 `deck_fidelity.json`：未请求页面的 slide XML/rels 必须 canonical 哈希一致，theme/master/layout/media 必须保持，所有页面 shape 几何必须一致。任何未请求的页面变化都会失败。新建 deck 仍走原四步管线。
 
 把一份论文/研究材料变成**可打开、可编辑、可复核**的原生 `.pptx` 学术汇报稿：
 先写「页级叙事 + 证据」的结构化规格 `slidespec.json`，每个 slide 绑定材料定位；
@@ -335,7 +344,9 @@ scripts/                        10 个共享 .py（逐字节复制，不修改�
 
 ## 版本与维护
 
-- 版本：V3（2026-12-09）。相对 V2 的改动见 `../changelog_v2_v3.md`。
+- 版本：V4（2026-12-10）。相对 V2/V3 的改动见 `../changelog_v2_v3.md` 与 `../v4_report.md`。
+- 旧回归 **13/13 案例块、233/233 断言通过**；V4 编辑测试 **6/6 通过**。真实 GW150914 8 页 deck 仅改第 6、7 页，其他 6 页 canonical XML/rels 不变，WPS 已导出 8 页 PDF/PNG。
+- 包体现为 15 个脚本：旧 10 个 + V4 编辑 5 个；均与 `Shared_Skills/` 当前副本逐字节一致。上表是 2026-12-09 的 V3 快照，最新字节以 `tests/test_v3_output.txt` 为准。
 - 升级共享脚本后必须重跑 `tests/run_tests.py` 与 `tests/build_works.py`，
   并确认 `scripts/` 与 `Shared_Skills/` 逐字节一致。
 - 复跑入口：`python tests/run_tests.py`（自测）、`python tests/build_works.py`（重建 works）。

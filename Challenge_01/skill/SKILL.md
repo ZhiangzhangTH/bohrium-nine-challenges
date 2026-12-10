@@ -3,7 +3,17 @@ name: scientific-schematic-renderer
 description: 从科研材料（论文段落、实验记录、技术路线）抽取实体—关系结构，用确定性脚本生成可编辑 SVG 科研示意图并导出 PNG/PDF，附带来源锚定 source_check.json、机械预检 preflight.json 与脚本组装的 result.json。适用于机制图、通路图、流程图、技术路线图等要求可复跑、可溯源、可编辑的绘制任务；不适用于统计图数值计算、海报版式或艺术插画。
 ---
 
-# 科研示意图生成与编辑（Scientific Schematic Renderer）
+# 科研示意图生成与编辑（Scientific Schematic Renderer，V4）
+
+V4 主路径使用单入口 `run_schematic_v4.py`，新增 `source_inventory/used_source_ids` 覆盖检查、关系类型文字依据、图例词表一致性、节点框布局审计和箭头边界截断。语义检查失败不渲染，布局失败不 `complete`：
+
+```bash
+python /skills/weekly-skill/scripts/run_schematic_v4.py /app/work/spec.json \
+    /app/work/source_material.txt /app/output --contract /input/case.json \
+    --profile generic --strict-numbers
+```
+
+每个必需实体/关系先登记为 `source_inventory` 项，再用 `used_source_ids` 标明实际采用；`semantic_policy.type_cues="required"` 时，激活/抑制/结合/修饰等关系必须在 `source` 中找到对应措辞。`layout_audit.json` 记录初始与修复后的真实矩形坐标。旧四步接口保留用于回归，但正式 V4 运行不再使用它。
 
 本 Skill 把 `/input/case.json` + `task.md` 中的科研材料转成**可编辑的实体—关系示意图**：
 先抽取实体与有向关系并逐条绑定原文出处，再用确定性渲染器输出 SVG（真实可编辑
@@ -134,11 +144,8 @@ description: 从科研材料（论文段落、实验记录、技术路线）抽�
 
 已知限制（必须如实告知用户）：
 
-- 有环图的 spring 布局把极端节点放在画布内边距 0.12 in 处，节点框半宽可达 0.95 in，
-  因此**边缘节点可能被画布裁切**；图例位于 y=0.12 in，也可能与贴近底边的节点重叠。
-  这是当前共享渲染器的已知缺陷（V3 未修改共享脚本），不能宣称"布局完全合规"。
-- 关系线在距节点中心 0.34 in 处截断，箭头端点可能被节点框遮住；颜色/线型仍可区分
-  关系语义，但箭头方向需结合 `provenance.json` 核对。
+- 下列两项是**旧四步 V3 入口**的已知缺陷：有环图边缘节点可能裁切，固定 0.34 in 截断可能遮住箭头。V4 单入口已分别用 `layout_audit.json` 的节点框审计和射线—矩形截断处理；只有实际审计通过才能声明布局合规。
+- 极端高密度图若修复后仍重叠/越界，应扩大画布或拆子图，不能靠缩小到不可读来通过检查。
 - 字体：matplotlib 不做逐字回退。若环境没有任何 CJK 字体，SVG 仍是可编辑 Unicode
   文本，但 PNG/PDF 中的中文会显示为方框；此时用 `font-discovery` 查字体或安装
   Noto Sans CJK SC 后重跑。
@@ -236,3 +243,7 @@ python /skills/weekly-skill/scripts/assemble_result.py /app/work/spec.json /app/
 
 完整字段与失败路径见 `references/interface.md`；平台工具适配见
 `references/tool_adapters.md`。
+
+## 本地 V4 验证
+
+原回归 9/9 通过；V4 6/6 通过（自噬正例、13 个锚定项、关系类型/图例/覆盖负例、宽节点截断单测）。`works_v4/autophagy_v4` 是本地材料案例，不是组织方固定案例，不代表平台得分。

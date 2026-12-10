@@ -183,15 +183,17 @@ def positions(ents, rels, canvas_w, canvas_h):
     return pos
 
 
-def draw_edge(ax, x0, y0, x1, y1, style):
+def draw_edge(ax, x0, y0, x1, y1, style, trim_start=0.34, trim_end=0.34):
     dx, dy = x1 - x0, y1 - y0
     dist = (dx * dx + dy * dy) ** 0.5
     if dist < 1e-9:
         return
     ux, uy = dx / dist, dy / dist
-    trim = 0.34
-    sx, sy = x0 + ux * trim, y0 + uy * trim
-    ex, ey = x1 - ux * trim, y1 - uy * trim
+    # V4 callers pass ray/rectangle trims measured from the actual node boxes.
+    trim_start = min(trim_start, dist / 2)
+    trim_end = min(trim_end, dist / 2)
+    sx, sy = x0 + ux * trim_start, y0 + uy * trim_start
+    ex, ey = x1 - ux * trim_end, y1 - uy * trim_end
     ax.plot([sx, ex], [sy, ey], color=style["color"], linestyle=style["ls"],
             linewidth=1.8, solid_joinstyle="round", zorder=2)
     head = 0.10

@@ -3,7 +3,17 @@ name: paper-to-academic-ppt
 description: 把论文 PDF 重组为可演讲、可回溯的学术 PPT：先用平台 pdf-text-tool/ocr-tool（或本地 extract_pdf.py 回退）取得逐页文本，再按 SKILL.md 规则 + 模型抽取「问题→方法→结果→限制→结论」主线与页级主张（每页一个 claim，source 锚定到 [Page N] 与 Fig/Table 号），生成可编辑 pptx（含讲稿备注）、逐页证据映射 evidence.json、来源锚定 source_check.json、机械预检 preflight.json 与脚本组装的 result.json；平台上用 office-renderer 出真实 PDF/PNG 预览。适用于学术会议/组会汇报的论文转页级演示；不负责论文精读结论生成、统计图重绘或写作润色。
 ---
 
-# 论文转学术 PPT（Paper → Academic PPT）
+# 论文转学术 PPT（Paper → Academic PPT，V4）
+
+V4 主入口在旧四步管线之外新增真实视觉与页码硬检查：
+
+```bash
+python /skills/weekly-skill/scripts/run_deck_v4.py /app/work/slidespec.json \
+    /app/work/source_material.txt /app/output --contract /input/case.json \
+    --profile paper --strict-numbers
+```
+
+每个内容页必须是 `问题/方法/结果/限制/结论` 五类之一且五类齐全，`source` 含真实物理页码 `[Page N]`，标题为 `角色｜可检验主张`。可选 `visual={path,caption,source}` 使用原生两栏版式：左栏 idx2 放证据要点，右栏 idx4 嵌入图片；保存后重新读取嵌入 blob 的 SHA-256、区域边界与纵横比，写入 `visual_audit.json`。`source_inventory` 的每项也逐字回查。页码必须来自真实 PDF，不得按章节顺序猜。旧 `build_pptx.py` 仅用于兼容回归。
 
 赛题 ID：`ppt-c7b80f0d`（V3 / 0.3.0）
 
@@ -388,3 +398,7 @@ python /skills/weekly-skill/scripts/assemble_result.py /app/work/slidespec.json 
 完整的 CLI、退出码与字段说明见 `references/interface.md`；平台工具
 （`pdf-text-tool` / `ocr-tool` / `office-renderer` / `font-discovery`）的调用与
 缺失处置见 `references/tool_adapters.md`；依赖与版本见 `references/environment.md`。
+
+## 本地 V4 验证
+
+旧回归 11/11（107 断言）通过；V4 6/6 通过。AlphaFold 3 公开论文案例为 6 页（含封面），Fig. 1/Fig. 2 嵌入字节与纵横比均通过，WPS 导出 6 页 PDF/PNG；曾据此发现并修正两栏正文/标题重叠与双项目符号。公开材料不是组织方隐藏案例，不代表平台得分。

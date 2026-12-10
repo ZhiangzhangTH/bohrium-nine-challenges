@@ -3,9 +3,9 @@ name: bio-mechanism-pathway-figure
 description: >
   生物机制图与通路图（challenge-83d4f050）。从论文段落、数据库条目或通路注释中抽取
   实体（基因/蛋白/复合物/细胞类型/区室/代谢物）与关系（激活/抑制/结合/修饰/转运/转化），
-  按确定性规则归一命名，生成 spec.json 与 source_material.txt，依次经
-  verify_sources.py（来源锚定）→ render_schematic.py（可编辑 SVG/PNG/PDF）→
-  validate_outputs.py --kind figure（机械 preflight）→ assemble_result.py（result.json），
+  按确定性规则归一命名，生成 spec.json 与 source_material.txt，V4 由
+  run_schematic_v4.py 依次完成来源覆盖/关系语法审计、节点框布局修复、可编辑
+  SVG/PNG/PDF 渲染、机械 preflight 与契约 result.json 组装，
   交付来源可追溯、可编辑、可复核的机制图/通路图。适用于线性、分支、反馈环与多区室
   （扁平图 + 区室节点 + 转运边）四类通路。
 ---
@@ -40,47 +40,32 @@ description: >
 ### 输出（每个案例一个目录）
 | 文件 | 生成者 | 说明 |
 |---|---|---|
-| `figure.svg` | render_schematic.py | 可编辑源文件；文字为 `<text>`（`svg.fonttype=none`） |
-| `figure.png` | render_schematic.py | 300 DPI（spec 可改），含 pHYs |
-| `figure.pdf` | render_schematic.py | 矢量 PDF，`%PDF` 头 + `%%EOF` 尾 |
-| `provenance.json` | render_schematic.py | 实体/关系来源、spec 的 sha256、布局与渲染器 |
-| `source_check.json` | verify_sources.py | 逐元素来源锚定结果，`all_anchored` |
+| `figure.svg` | render_schematic_v4.py | 可编辑源文件；文字为 `<text>`（`svg.fonttype=none`） |
+| `figure.png` | render_schematic_v4.py | 300 DPI（spec 可改），含 pHYs |
+| `figure.pdf` | render_schematic_v4.py | 矢量 PDF，`%PDF` 头 + `%%EOF` 尾 |
+| `provenance.json` | render_schematic_v4.py | 实体/关系来源、spec 的 sha256、布局与渲染器 |
+| `layout_audit.json` | layout_audit.py | 节点边界、重叠修复和真实连线裁剪 |
+| `source_check.json` | science_ir.py + schematic_checks.py | 来源覆盖、关系语法、区室语义与图例审计 |
 | `preflight.json` | validate_outputs.py | 机械检查逐项 required/measured/pass + `all_pass` |
-| `result.json` | assemble_result.py | `status` 由 preflight 与 source_check 决定，不手填 |
+| `result.json` | result_contract.py | 镜像 output_contract；`status` 由全部证据决定 |
 
 ## Workflow
 
-严格按序执行，任一步失败即停下修复，不带病渲染。
-
-1. **落材料**：把输入材料保存为 `source_material.txt`（UTF-8）。只保留有来源依据的句子；
-   每条事实标注来源（KEGG/Reactome/GO/UniProt/HGNC/DOI 或材料行号）。
-2. **抽实体与关系**：按「实体抽取与命名规则」/「关系抽取与类型映射」的确定性规则生成 `spec.json`。实体 5–15 个、关系 5–20 条为宜；
-   同一实体只建一个 `id`，别名写进 `label`。写完后先按「Validation」的语义自检规则自查（`tests/run_tests.py`
-   的 `semantic_checks` 可直接复用）。
-3. **来源锚定**：`python scripts/verify_sources.py <spec.json> <source_material.txt> <outdir>`
-   → 产出 `source_check.json`。`all_anchored` 必须为 `true`，否则回到第 2 步修来源，**不渲染**。
-4. **渲染**：`python scripts/render_schematic.py <spec.json> <outdir>`
-   → `figure.svg` / `figure.png` / `figure.pdf` / `provenance.json`。
-   若拓扑含环（反馈环），改用同一目录树下的包装器
-   `python render_mechanism.py <spec.json> <outdir>`：它仍调用 `render_schematic.render`
-   的同一代码路径，只修正两处共享渲染器的布局缺陷（见「Failure modes」的「已知差异」），
-   并在 `provenance.json` 写入 `layout` 与 `edge_trim` 字段。DAG 可直接用 `render_schematic.py`。
-5. **机械校验**：`python scripts/validate_outputs.py <spec.json> <outdir> --kind figure --preflight <outdir>/preflight.json`
-   → `preflight.json`。`all_pass` 必须为 `true`；失败项按「Validation」修复后重跑第 4 步。
-6. **组装状态**：`python scripts/assemble_result.py <spec.json> <outdir> [--contract <case.json>]`
-   → `result.json`。`status` 只由 `all_pass` 与 `all_anchored` 决定；不得手写 `result.json`。
-7. **自查**：`python tests/run_tests.py` 跑 17 项回归（V2 夹具 + 新夹具 + 负例 + 损坏产物 +
-   多任务连续 + 语义区分 + 包体约束 + 可复现性 + 改标签重导），输出 `tests/test_v3_output.txt`。
-
-命令行（以下假定 cwd = 本 Skill 根目录；否则把 `scripts/...`、`render_mechanism.py`
-换成绝对路径）：
+V4 只有一个正式入口，来源/语义失败时不得先渲染，布局失败时不得标记 `complete`：
 
 ```bash
-python scripts/verify_sources.py  spec.json source_material.txt out/
-python render_mechanism.py        spec.json out/          # 有环；DAG 用 scripts/render_schematic.py
-python scripts/validate_outputs.py spec.json out/ --kind figure --preflight out/preflight.json
-python scripts/assemble_result.py spec.json out/
+python /skills/weekly-skill/scripts/run_schematic_v4.py /app/work/spec.json \
+    /app/work/source_material.txt /app/output --contract /input/case.json --strict-numbers
 ```
+
+1. **落材料与结构**：保存 `source_material.txt`；在 spec 中写实体、关系、图例、`source_inventory` 和 `used_source_ids`。同一实体只建一个 `id`，别名写入 `label`。
+2. **来源与语义审计**：`schematic_checks.audit` 逐字回查来源，拒绝空端点、模糊关系、未知关系类型、错误区室激活和图例缺项。失败时只写 `source_check.json` 与 partial result，不生成新图。
+3. **节点框布局**：DAG 分层或确定性有环布局后，按实际节点矩形修复越界/重叠，最多 6 轮；浮点边界容差为 $10^{-9}$。
+4. **渲染**：`render_schematic_v4.py` 使用修复后的坐标，并按射线与节点矩形交点裁剪边，保证箭头和抑制短杠位于框外。输出 SVG/PNG/PDF/provenance/layout_audit。
+5. **机械与契约检查**：验证可编辑 `<text>`、PNG IEND、PDF EOF、来源/布局/图例证据；`result_contract.py` 镜像 `output_contract`，缺真实 source audit 不得为 `complete`。
+6. **回归**：`tests/run_tests.py` 保留 17 项旧回归；`tests_v4/run_v4_tests.py` 验证 6 项 V4 正负例。
+
+旧 `verify_sources.py → render_schematic.py → validate_outputs.py → assemble_result.py` 仅用于 V3 兼容回归，不再是有环或跨区室案例的正式路径。
 
 ## 实体抽取与命名规则（规则即归一，无内置词典）
 
@@ -238,19 +223,14 @@ python scripts/assemble_result.py  example_spec.json /tmp/example_out
 |---|---|---|
 | 同名基因/蛋白画混 | 一个符号建了一个实体 | 按 `kind` 拆成两个实体，label 分别带「基因」「蛋白」 |
 | 箭头方向颠倒 | 先画线后想因果 | 先写 `from→to` 再选 `type`；抑制边核对 bar 在哪一端 |
-| 有环图节点被画布裁切 / 边穿过节点 | 共享 `fig_common.positions()` 的 spring 分支只留 0.12 in 边距；`draw_edge` 固定 trim 0.34 in 小于节点半宽 | 用 `render_mechanism.py`（本 Skill 自带包装器，见下）；仍拥挤时减少节点/缩短标签/换实体顺序 |
+| 有环图节点被画布裁切 / 边穿过节点 | 旧 V3 spring 边距和固定 trim 不考虑节点框 | V4 用 `layout_audit.py` 修复节点框，`edge_geometry.py` 按真实矩形裁剪；失败则保持 partial |
 | 来源凭空填写 | `source` 写了但材料没有 | `verify_sources.py` 在渲染前拦截（`all_anchored=false`），回到第 1 步补材料 |
 | `result.json` 缺字段 | 手写 JSON | 一律用 `assemble_result.py` 组装 |
 | 非法 JSON | 手改 spec 出错 | 入口脚本统一捕获，退出码 2，stderr 一行错误，无 traceback |
 | 输出被截断/拷贝不完整 | 传输或磁盘问题 | `validate_outputs.py` 检查 PNG IEND、PDF %%EOF、SVG `<text>` 数，退出码 1 |
 | 导出后中文变方框 | 运行环境无 CJK 字体 | 见「运行环境与依赖」：先用 font-discovery/`font_manager` 确认字体，再导出 |
 
-**已知差异（相对共享脚本，必须如实告知）**：`scripts/` 是 `Shared_Skills` 10 个脚本的
-逐字节副本（sha256 见 `references/package_manifest.md`）。共享 `fig_common.py` 的
-① 有环 spring 布局无节点感知边距、② `draw_edge` 固定 trim=0.34 in（宽节点会把箭头/短杠
-盖在框下）是 V2 已发现、但尚未合并进共享模块的两个缺陷。本 Skill 用同目录的
-`render_mechanism.py` 在调用时修正这两点，**不修改**共享脚本；DAG 与图例/配色/来源逻辑
-完全走共享代码。若平台后续修复了共享模块，可直接改用 `scripts/render_schematic.py`。
+**V3 历史差异（仅用于理解旧回归）**：旧共享 `fig_common.py` 的 spring 边距和固定 `trim=0.34 in` 曾导致有环图裁切/箭头遮挡。V4 不再依赖包装器补丁，而是在正式管线内测量节点框、确定性修复布局并计算射线—矩形交点；旧渲染器保持原样，以免破坏冻结回归。
 
 ## Hard constraints
 
@@ -270,8 +250,7 @@ python scripts/assemble_result.py  example_spec.json /tmp/example_out
 
 实测（2026-12-09，Python 3.11.9 / matplotlib 3.8.2，Windows）：
 
-- **渲染**：单次 `render_schematic.py`/`render_mechanism.py` 0.9–2.5 s（300 DPI，3–40 节点）；
-  单案例四步管线 2.5–3.5 s（含 4 个子进程）。
+- **渲染**：V4 单案例含来源/布局/导出/契约审计约 1–2 s；完整 V4 六例约 7 s。旧单渲染器 V3 实测为 0.9–2.5 s。
 - **回归**：`tests/run_tests.py` 17 项约 35 s（含 V2 夹具、损坏产物、多任务、两次重复渲染）。
 - **规模**：实体 5–15 个、关系 5–20 条为宜；DAG 层数 ≈ 最长链节点数，画布宽 ≈ 2.0 in × 层数；
   有环图节点 ≤6 个，超过后 spring 布局会拥挤。
@@ -279,8 +258,7 @@ python scripts/assemble_result.py  example_spec.json /tmp/example_out
   图例 type 与图面不一致）。
 - **平台预算**：900 s 执行预算对 3 个案例的“渲染 + 校验 + 组装”有充足余量（每案例 <5 s）；
   64 次模型请求/16384 tokens 由 Agent 侧消耗，本 Skill 自身不发起模型调用。
-- **文件预算**：≤50 个 UTF-8 文本文件、单文件 ≤500 KB、合计 ≤2 MB；本包 16 个文件，远低于
-  三项上限（精确字节数见 `references/package_manifest.md`）。产物（PNG/PDF）只写 outdir，不写回 `skill/`。
+- **文件预算**：≤50 个 UTF-8 文本文件、单文件 ≤500 KB、合计 ≤2 MB；V4 本包 23 个文件、128,656 B。产物（PNG/PDF）只写 outdir，不写回 `skill/`。
 
 ## 运行环境与依赖（官方工具 vs 本地缺失，如实标注）
 
@@ -297,10 +275,9 @@ python scripts/assemble_result.py  example_spec.json /tmp/example_out
 
 ## 版本与维护
 
-- 版本：V3（2026-12-09）。前置：V2（`Bohrium_Round2/Challenge_03`），差异见交付目录
-  `changelog_v2_v3.md`。
-- 共享脚本：`Shared_Skills` 快照（10 个 `.py`，逐字节复制；快照时间与 sha256 见
-  `references/package_manifest.md`）。
-- 本 Skill 的边界：命名归一靠规则（无词典）、区室是扁平图、布局是固定网格/spring、
+- 版本：V4（2026-12-10）。前置：V3/V2；V4 差异见 `v4_report.md` 与 `V4_Research/CH03.md`。
+- 共享脚本：旧 10 个模块保留；新增 `science_ir.py`、`result_contract.py`、`schematic_checks.py`、`layout_audit.py`、`edge_geometry.py`、`render_schematic_v4.py`、`run_schematic_v4.py`。同名共享模块逐字节一致。
+- 本地验收：旧回归 17/17，V4 6/6；JAK–STAT 反馈与 NRF2 跨区室案例均为 complete。未提交平台。
+- 本 Skill 的边界：命名归一靠规则（无词典）、区室是扁平图、V4 布局是 DAG/确定性有环布局加节点框修复，
   图例只覆盖关系类型；这些限制在「实体抽取与命名规则」/「视觉语法」/「Failure modes」/「Hard constraints」已写明，不夸大能力。
-- 维护入口：`tests/run_tests.py`（回归）、`tests/cases/`（夹具）、`works/`（运行产物）。
+- 维护入口：`tests/run_tests.py`（旧回归）、`tests_v4/run_v4_tests.py`（V4 正负例）、`works_v4/`（运行产物）。

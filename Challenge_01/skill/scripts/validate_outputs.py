@@ -151,8 +151,11 @@ def validate_pptx(spec, outdir):
     ev = os.path.join(outdir, "evidence.json")
     for name, p in [("presentation.pptx", pptx), ("evidence.json", ev)]:
         checks.append(check(f"{name} exists", exists(p)))
+    actual_slides = None
     if exists(pptx):
         try:
+            from pptx import Presentation
+            actual_slides = len(Presentation(pptx).slides)
             texts = fc.pptx_texts(pptx)
             checks.append(check("pptx opens and contains slide text", len(texts) > 0,
                                 measured=f"{len(texts)} text blocks"))
@@ -162,10 +165,13 @@ def validate_pptx(spec, outdir):
         checks.append(check("pptx opens and contains slide text", False))
     if exists(ev):
         e = json.load(open(ev, encoding="utf-8"))
-        expected = len(spec.get("slides", [])) + 1
+        expected = (len(spec.get("slides", [])) + 1 +
+                    int(e.get("existing_template_slides", 0) or 0))
         checks.append(check("evidence slide count matches spec",
-                            e.get("n_slides") == expected,
-                            required=expected, measured=e.get("n_slides")))
+                            e.get("n_slides") == expected and actual_slides == expected,
+                            required=expected,
+                            measured={"evidence": e.get("n_slides"),
+                                      "pptx": actual_slides}))
         missing = [s for s in e.get("slides", [])
                    if str(s.get("source", "")).strip().upper() == "UNSPECIFIED"]
         checks.append(check("no UNSPECIFIED slide source", len(missing) == 0,

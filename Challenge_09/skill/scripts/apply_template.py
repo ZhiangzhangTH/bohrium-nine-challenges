@@ -51,6 +51,9 @@ from pptx.enum.dml import MSO_THEME_COLOR
 from pptx.oxml.ns import qn
 from pptx.util import Emu, Inches, Pt
 
+from slide_visuals import insert_visual, inspect_visual, resolve_visual
+from template_fidelity import audit as audit_template_fidelity
+
 EMU_IN = 914400
 
 
@@ -378,10 +381,12 @@ def cover_layout(spec, catalog):
 # --------------------------------------------------------------------------- #
 # 构建
 # --------------------------------------------------------------------------- #
-def build(spec, outdir, template_path):
+def build(spec, outdir, template_path, base_dir=None):
     slides = spec.get("slides") or []
     if not slides:
         raise InputError("spec.slides is empty; nothing to build")
+    base_dir = base_dir or os.getcwd()
+    os.makedirs(outdir, exist_ok=True)
 
     prs = load_template(template_path)
     catalog = layout_catalog(prs)
@@ -447,6 +452,14 @@ def build(spec, outdir, template_path):
         lay, lay_name = layout_for_slide(sl, spec, catalog)
         master_name = lay.slide_master.name or ""
         kind = sl.get("kind", "content")
+        try:
+            visual = resolve_visual(sl, base_dir)
+        except (ValueError, FileNotFoundError) as exc:
+            raise InputError(f"slide {i}: {exc}") from exc
+        if visual is not None and kind == "section":
+            raise StructureError(f"slide {i}: section layout has no evidence-visual region")
+        visual_record = None
+        visual_target = None
         s = prs.slides.add_slide(lay)
         title_text = str(sl.get("title", ""))
         t_shape = None
@@ -481,6 +494,10 @@ def build(spec, outdir, template_path):
             cols = sl.get("columns") or {}
             left = as_items(cols.get("left"))
             right = as_items(cols.get("right"))
+            if visual is not None and right:
+                raise StructureError(
+                    f"slide {i}: visual and columns.right both occupy the right body region; "
+                    "move the text or choose another layout")
             l_shape = r_shape = None
             for ph in s.placeholders:
                 if ph.placeholder_format.idx == tg["body"]:
@@ -506,8 +523,13 @@ def build(spec, outdir, template_path):
                                 "text": "\n".join(x["text"] for x in right)})
             fit["body_left"] = fit_l
             fit["body_right"] = fit_r
+            visual_target = r_shape
         else:
             items = as_items(sl.get("bullets"))
+            if visual is not None and items:
+                raise StructureError(
+                    f"slide {i}: visual and bullets both occupy the body region; "
+                    "use two_column with an empty right column")
             b_shape = None
             for ph in s.placeholders:
                 if ph.placeholder_format.idx == tg["body"]:
@@ -524,6 +546,12 @@ def build(spec, outdir, template_path):
             content_map.append({"idx": tg["body"], "role": "body",
                                 "text": "\n".join(x["text"] for x in items)})
             fit["body"] = f
+            visual_target = b_shape
+
+        if visual is not None:
+            if visual_target is None:
+                raise StructureError(f"slide {i}: no usable body region for the visual")
+            visual_record = insert_visual(s, visual_target, visual, i, outdir)
 
         ftext = str(sl.get("footer", footer_default) or "")
         f_shape = materialise_latent(s, lay, tg["footer"], "Footer")
@@ -539,7 +567,7 @@ def build(spec, outdir, template_path):
             "layout_actual": lay_name, "master": master_name,
             "footer_text": ftext, "number": i,
             "content": content_map, "fit": fit,
-            "source": sl.get("source"),
+            "source": sl.get("source"), "visual": visual_record,
         })
 
     os.makedirs(outdir, exist_ok=True)
@@ -619,17 +647,30 @@ def inspect_deck(pptx_path, spec, plan, template_path):
     layouts_used, masters_used = [], []
     n_non_ph_textboxes = 0
     n_slides = len(prs.slides._sldIdLst)
-    checks_global.append(rec(n_slides == len(spec.get("slides", [])) + 1,
-                             "slide count == cover + spec.slides",
-                             expected=len(spec.get("slides", [])) + 1, found=n_slides))
+    existing_count = len(Presentation(template_path).slides)
+    checks_global.append(rec(n_slides == existing_count + len(spec.get("slides", [])) + 1,
+                             "slide count == existing + cover + spec.slides",
+                             expected=existing_count + len(spec.get("slides", [])) + 1,
+                             found=n_slides))
 
     for i, slide in enumerate(prs.slides, start=1):
-        p = plan[i - 1] if i - 1 < len(plan) else {}
+        p = plan[i - existing_count - 1] if i > existing_count else {}
         lay = slide.slide_layout
         master = lay.slide_master
         layouts_used.append(lay.name)
         masters_used.append(master.name or "")
         slide_checks = []
+        if i <= existing_count:
+            results.append({
+                "slide_index": i, "kind": "template_existing",
+                "layout": {"requested": None, "actual": lay.name,
+                           "master": master.name},
+                "placeholder_map": [], "source": None, "fit": {},
+                "checks": [{"check": "pre-existing template slide retained",
+                            "pass": True}],
+                "all_pass": True,
+            })
+            continue
 
         slide_checks.append(rec(lay.name == p.get("layout_actual"),
                                 "slide_layout.name matches target",
@@ -745,6 +786,13 @@ def inspect_deck(pptx_path, spec, plan, template_path):
                                 "no hand-written textboxes carrying content",
                                 stray=stray))
 
+        visual_result = None
+        if p.get("visual") is not None:
+            visual_result = inspect_visual(slide, p["visual"])
+            slide_checks.append(rec(visual_result["pass"],
+                                    "source visual embedded, aspect-fit and region-bound",
+                                    visual=visual_result))
+
         # 项目符号继承自版式 lstStyle（页面段落无 buChar）
         body_shape = shape_by_idx(slide, tg["body"])
         bullet_inherited = None
@@ -785,6 +833,7 @@ def inspect_deck(pptx_path, spec, plan, template_path):
             "bullets": {"inherited_from_layout": bullet_inherited,
                         "layout_defines_bullet": layout_bullet},
             "source": p.get("source"),
+            "visual": visual_result,
             "fit": p.get("fit", {}),
             "checks": slide_checks,
             "all_pass": all(c["pass"] for c in slide_checks),
@@ -802,6 +851,7 @@ def inspect_deck(pptx_path, spec, plan, template_path):
                              found=n_non_ph_textboxes))
 
     all_ok = all_ok and all(r["all_pass"] for r in results)
+    new_results = [r for r in results if r.get("kind") != "template_existing"]
     report = {
         "case_id": spec.get("case_id"),
         "template": os.path.basename(template_path),
@@ -810,12 +860,14 @@ def inspect_deck(pptx_path, spec, plan, template_path):
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "builder": "apply_template.py",
         "n_slides": n_slides,
+        "existing_template_slides": existing_count,
+        "new_slides": len(plan),
         "masters_used": sorted(set(masters_used)),
         "layouts_used": layouts_used,
         "all_pass": bool(all_ok),
         "assertions": {
             "layouts_match": all(r["layout"]["actual"] == r["layout"]["requested"]
-                                 for r in results),
+                                 for r in new_results),
             "placeholders_verified": all(
                 all(x["is_placeholder"] for x in r["placeholder_map"]) for r in results),
             "placeholder_idx_match": all(
@@ -824,8 +876,10 @@ def inspect_deck(pptx_path, spec, plan, template_path):
                 all(x["position_inherited_from_layout"] for x in r["placeholder_map"])
                 for r in results),
             "footers_from_layout_placeholder": all(
-                r["footer"]["from_layout_placeholder"] for r in results),
+                r["footer"]["from_layout_placeholder"] for r in new_results),
             "no_handwritten_textboxes": n_non_ph_textboxes == 0,
+            "source_visuals_verified": all(
+                r.get("visual") is None or r["visual"]["pass"] for r in results),
             "renderer_available": False,
         },
         "global_checks": checks_global,
@@ -843,10 +897,13 @@ def inspect_deck(pptx_path, spec, plan, template_path):
 def write_evidence(spec, outdir, template_path, report):
     slides = spec.get("slides") or []
     ev_slides = []
+    by_index = {record["slide_index"]: record for record in report["slides"]}
+    offset = report.get("existing_template_slides", 0)
     for i, sl in enumerate(slides, start=2):
-        rec = report["slides"][i - 1]
+        rec = by_index[i + offset]
+        visual = rec.get("visual")
         ev_slides.append({
-            "slide_index": i,
+            "slide_index": i + offset,
             "title": sl.get("title", ""),
             "layout": rec["layout"]["actual"],
             "placeholder_idx": [x["idx"] for x in rec["placeholder_map"]],
@@ -855,6 +912,7 @@ def write_evidence(spec, outdir, template_path, report):
                           if sl.get("bullets") is not None
                           else sum(len(v) for v in (sl.get("columns") or {}).values())),
             "has_notes": bool(sl.get("notes")),
+            "visual": visual,
         })
     ev = {
         "case_id": spec.get("case_id"),
@@ -862,7 +920,9 @@ def write_evidence(spec, outdir, template_path, report):
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "builder": "apply_template.py",
         "template": os.path.basename(template_path),
-        "n_slides": len(slides) + 1,
+        "n_slides": report["n_slides"],
+        "existing_template_slides": offset,
+        "new_slides": len(slides) + 1,
         "slides": ev_slides,
         "renderer_available": False,
         "template_inheritance": "template_inheritance.json",
@@ -892,11 +952,16 @@ def finalize(outdir):
         raise InputError(f"template_inheritance.json not found in {outdir}")
     result = load_json(rp)
     inh = load_json(ip)
-    result.setdefault("files", {})["template_inheritance.json"] = "template_inheritance.json"
+    result.setdefault("files", {})["template_inheritance.json"] = (
+        {"path": "template_inheritance.json",
+         "bytes": os.path.getsize(ip)} if "contract_coverage" in result
+        else "template_inheritance.json")
     # 登记磁盘上确实存在、但共享 assemble_result.py 固定清单未覆盖的产物
-    for name in ("slides_text.txt", "template_info.json"):
-        if os.path.isfile(os.path.join(outdir, name)):
-            result["files"][name] = name
+    for name in ("slides_text.txt", "template_info.json", "template_fidelity.json"):
+        path = os.path.join(outdir, name)
+        if os.path.isfile(path):
+            result["files"][name] = ({"path": name, "bytes": os.path.getsize(path)}
+                                     if "contract_coverage" in result else name)
     result.setdefault("counts", {})["n_slides"] = inh.get("n_slides")
     result["template_inheritance"] = {
         "all_pass": inh.get("all_pass"),
@@ -908,9 +973,13 @@ def finalize(outdir):
     }
     if result.get("status") == "complete" and not inh.get("all_pass"):
         result["status"] = "partial"
-        result.setdefault("limits", "")
-        result["limits"] = (result["limits"] + " | " if result["limits"] else "") + \
-            "template inheritance assertions failed (see template_inheritance.json)"
+        message = "template inheritance/fidelity assertions failed (see template_inheritance.json)"
+        limits = result.get("limits", [])
+        if isinstance(limits, list):
+            limits.append(message)
+            result["limits"] = limits
+        else:
+            result["limits"] = (limits + " | " if limits else "") + message
     result["files"] = dict(sorted(result["files"].items()))
     with open(rp, "w", encoding="utf-8") as fh:
         json.dump(result, fh, ensure_ascii=False, indent=2)
@@ -933,8 +1002,18 @@ def run(spec_path, outdir, template_override=None):
     if not spec.get("slides"):
         raise InputError("spec.slides is empty; nothing to build")
     template_path = resolve_template_path(spec, spec_path, template_override)
-    pptx_path, plan = build(spec, outdir, template_path)
+    pptx_path, plan = build(spec, outdir, template_path,
+                            base_dir=os.path.dirname(os.path.abspath(spec_path)))
     report = inspect_deck(pptx_path, spec, plan, template_path)
+    fidelity = audit_template_fidelity(template_path, pptx_path)
+    with open(os.path.join(outdir, "template_fidelity.json"), "w", encoding="utf-8") as fh:
+        json.dump(fidelity, fh, ensure_ascii=False, indent=2)
+    report["template_fidelity"] = {"all_pass": fidelity["all_pass"],
+                                   "report": "template_fidelity.json"}
+    report["assertions"]["template_fidelity"] = fidelity["all_pass"]
+    report["global_checks"].append({"check": "theme/master/layout/existing slides preserved",
+                                    "pass": fidelity["all_pass"]})
+    report["all_pass"] = bool(report["all_pass"] and fidelity["all_pass"])
     with open(os.path.join(outdir, "template_inheritance.json"), "w", encoding="utf-8") as fh:
         json.dump(report, fh, ensure_ascii=False, indent=2)
     write_evidence(spec, outdir, template_path, report)

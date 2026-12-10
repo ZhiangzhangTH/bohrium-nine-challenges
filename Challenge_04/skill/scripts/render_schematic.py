@@ -18,6 +18,7 @@ import sys
 import matplotlib.pyplot as plt
 
 import fig_common as fc
+import layout_audit
 
 
 def render(spec, outdir):
@@ -31,13 +32,18 @@ def render(spec, outdir):
     ch = float(exp.get("height_in", 4.5))
     dpi = int(exp.get("dpi", 300))
 
-    pos = fc.positions(ents, rels, cw, ch)
+    pos, layout_report = layout_audit.repair_positions(ents, rels, cw, ch)
     fig, ax = plt.subplots(figsize=(cw, ch), dpi=dpi)
     ax.set_xlim(0, cw); ax.set_ylim(0, ch)
     ax.axis("off"); ax.set_aspect("equal")
 
+    entity_by_id = {entity["id"]: entity for entity in ents}
     for r in rels:
-        fc.draw_edge(ax, *pos[r["from"]], *pos[r["to"]], fc.rel_style(r.get("type", "")))
+        trim_start, trim_end = layout_audit.edge_trims(
+            entity_by_id[r["from"]], entity_by_id[r["to"]],
+            pos[r["from"]], pos[r["to"]])
+        fc.draw_edge(ax, *pos[r["from"]], *pos[r["to"]], fc.rel_style(r.get("type", "")),
+                     trim_start=trim_start, trim_end=trim_end)
     fc.draw_nodes(ax, ents, pos)
 
     title = spec.get("title", "")
@@ -58,9 +64,12 @@ def render(spec, outdir):
     prov = fc.build_provenance(spec, extra={"renderer": "render_schematic.py"})
     with open(os.path.join(outdir, "provenance.json"), "w", encoding="utf-8") as fh:
         json.dump(prov, fh, ensure_ascii=False, indent=2)
+    layout_report["case_id"] = spec.get("case_id")
+    layout_audit.write_report(layout_report, outdir)
 
-    return {"svg": svg, "png": png, "pdf": pdf,
-            "n_entities": len(ents), "n_relationships": len(rels)}
+    return {"svg": svg, "png": png, "pdf": pdf, "layout_audit": "layout_audit.json",
+            "n_entities": len(ents), "n_relationships": len(rels),
+            "layout_all_pass": layout_report["all_pass"]}
 
 
 def main(argv):

@@ -3,7 +3,16 @@ name: graphical-abstract
 description: 把研究材料压缩成单页图形摘要（问题→方法→结果→结论）：从材料抽取 panel spec，逐 panel 做来源锚定与数字锚定回查，用确定性版式渲染可编辑 SVG 与 PNG/PDF，并由预检与装配脚本产出 preflight.json / provenance.json / result.json。结构化版式，非 AI 生图。
 ---
 
-# Graphical Abstract（图形摘要）
+# Graphical Abstract（图形摘要，V4）
+
+V4 主路径使用 `run_abstract_v4.py`，先检查四要素、阅读顺序、覆盖清单与数字，再渲染并用 Matplotlib 真实字体边界框检查每个文本块；溢出时按 0.5 pt 步长缩小，低于 6 pt 仍溢出则失败。`points>4` 不再允许“截断但完成”，必须精简或拆图。
+
+```bash
+python /skills/weekly-skill/scripts/run_abstract_v4.py /app/work/spec.json \
+    /app/work/source_material.txt /app/output --contract /input/case.json --strict-numbers
+```
+
+新增交付 `text_fit.json`，记录每个角色、标题、要点的初始/最终字号、文本边界、panel 边界和溢出量。`source_inventory` 每项必须是材料中的连续原文，`used_source_ids` 覆盖全部必需项。旧四步接口仅用于兼容回归。
 
 赛题：`graphical-abstract-7030fff2`（CH05）。本 Skill 在**单页**内组织「研究问题 → 方法 → 核心结果 → 结论」，保证：
 
@@ -170,4 +179,4 @@ python "$SKILL_DIR/scripts/assemble_result.py" spec.json out
 
 - `scripts/`：与共享模块 `Shared_Skills/` **逐字节一致**（V3 已把 V2 的 `layout.cols` 与跨行 elbow 增强合并回共享 `render_abstract.py`，并新增 PNG/PDF 完整性、四要素、截断登记、数字锚定检查）。
 - 未使用脚本（`build_pptx.py` / `render_chart.py` / `render_schematic.py` / `inspect_template.py` / `extract_pdf.py`）为共享模块，随包保留以保持字节一致，本 Skill 不调用。
-- 版本：V3（2026-12-09）。本地验收通过；官方隐藏案例与正式评分未公开，未提交。
+- 版本：V4（2026-12-10）。旧回归 74/74 通过；V4 6/6 通过（四 panel 正例、20 个文本块实测、缺结论、五点截断、假数字、长标题溢出）。本地案例为明确标注的 synthetic 夹具，不代表官方得分，未提交。

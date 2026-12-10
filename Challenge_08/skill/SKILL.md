@@ -3,7 +3,17 @@ name: academic-report-organization
 description: 学术汇报内容组织（V3）——把已有论文/研究材料组织成可讲、可答、可追溯、可编辑的汇报 deck。先读材料并锁定汇报目标/听众/时长/页数，再按听众选择叙事顺序；每页写唯一可检验主张、证据强度与问答口径到 speaker notes，产出 slidespec.json + source_material.txt，经 verify_sources → build_pptx → validate_outputs → assemble_result 生成 PPTX、逐页证据映射与 result.json；运行期用 office-renderer 出 PDF/PNG 预览，缺失时如实标注未渲染。
 ---
 
-# 学术汇报内容组织（Academic Report Organization）— V3
+# 学术汇报内容组织（Academic Report Organization）— V4
+
+V4 把原先主要靠提示词约束的页数、证据强度和问答准备变成脚本硬闸门：
+
+```bash
+python /skills/weekly-skill/scripts/run_deck_v4.py /app/work/slidespec.json \
+    /app/work/source_material.txt /app/output --contract /input/case.json \
+    --profile report --strict-numbers
+```
+
+`brief` 必须含 `goal/audience/duration_minutes/pages`，并满足 `pages == len(slides)` 与 `2 ≤ pages ≤ ceil(duration_minutes/3)`；每页必须有 `evidence_strength` 和含“问答”的备注。`visual` 可嵌入真实图，保存后校验 blob SHA-256、区域和纵横比。额外生成 `page_map.json`、`speaker_notes.md`、`render.json`、`manifest.json`；未调用渲染器时 `renderer_available=false`。旧四步入口仅用于兼容回归。
 
 赛题：`challenge-20870c35`（CH08，学术汇报：组织页面，也保留证据映射）。
 
@@ -14,7 +24,7 @@ V3 的边界（如实声明）：
 - 本 Skill 负责「从已有内容材料到可讲页面」的组织、取舍、证据映射与交付检查；**不负责**论文精读、学术写作成稿、科研绘图素材生产（由相邻课题承担）。
 - 叙事顺序、听众定位、每页主张与问答口径由 **SKILL.md 规则 + 模型**完成；脚本只做结构化生成、来源锚定、机械预检与结果装配，**不理解语义**。
 - `build_pptx.py` 使用 python-pptx 空白版式生成原生可编辑 PPTX；若官方 case 指定母版/模板，当前脚本**不会自动套用**，需二次套用或如实标为 `template_not_applied`（见 Failure modes）。
-- 本地环境无 LibreOffice / office-renderer，**未做 pptx→PDF/PNG 渲染验证**；运行期必须在平台用 office-renderer 渲染后再判定字体/配色/母版合规。
+- 运行期仍必须在平台用 office-renderer 渲染后再判定字体/配色/母版合规。V4 本地案例可用 WPS 做独立视觉复核，但 WPS 不属于 Skill 运行依赖，未调用时仍写 `renderer_available=false`。
 
 ## 适用与不适用
 
@@ -323,6 +333,6 @@ python "$SKILL_DIR/scripts/assemble_result.py" slidespec.json out --contract sli
 
 ## 文件与版本
 
-- `scripts/`：10 个 `.py` 与共享模块 `Shared_Skills/` **逐字节一致**；本 Skill 主用 `verify_sources.py`、`build_pptx.py`、`validate_outputs.py`、`assemble_result.py`，其余（`extract_pdf.py`、`inspect_template.py`、`fig_common.py`、`render_*.py`）随包保留以保持字节一致与复用。
-- 版本：V3（2026-12-09）。本地验收通过（`tests/run_tests.py`）；官方 3 个隐藏案例未公开，正式评分未验证；**未提交**，未生成 `GITHUB_URL.txt`。
+- `scripts/`：16 个 `.py`（旧 10 个 + V4 新增 6 个）与共享模块 `Shared_Skills/` **逐字节一致**；V4 主用 `run_deck_v4.py`，旧四步入口保留回归。
+- 版本：V4（2026-12-10）。旧回归 **108/108** 通过，V4 **7/7** 通过；GW150914 12 分钟 4 内容页案例含 1 个核验图像，WPS 导出 5 页 PDF/PNG。官方案例未公开，正式评分未验证；**未提交**，未生成 `GITHUB_URL.txt`。
 - 与 V2 的差异：页预算/听众矩阵/逐页证据强度与问答模板写入 SKILL；新增页内数字回查（补 verify_sources 盲区）、`render.json`/`manifest.json` 诚实记录、以及损坏 pptx/页预算/听众差异/数字漂移测试。

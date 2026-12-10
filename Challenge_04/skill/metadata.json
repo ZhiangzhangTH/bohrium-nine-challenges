@@ -1,0 +1,32 @@
+{
+  "name": "experimental-apparatus-route-figure",
+  "version": "1.0.0",
+  "description": "把实验装置清单、方法段落或技术路线文本转成可编辑矢量图（SVG/PNG/PDF），来源逐字锚定，状态由自检决定。",
+  "challenge_id": "challenge-9034312d",
+  "language": "zh-CN",
+  "entry": "SKILL.md",
+  "pipeline": "scripts/run_pipeline_v4.py",
+  "inputs": {
+    "case": "/input/case.json",
+    "task": "/input/task.md",
+    "material": "case.json 中的材料字段，正文或 PDF"
+  },
+  "outputs": {
+    "figure": "SVG（可编辑 <text>）+ PNG（≥300 dpi）+ PDF（字体嵌入）",
+    "result": "result.json，含 case_id、output_contract 全部字段、verification、provenance、limits"
+  },
+  "runtime": {
+    "python": "3.11",
+    "packages": ["matplotlib", "pypdf", "Pillow"],
+    "budget": {"seconds": 900, "requests": 64, "max_tokens_per_response": 16384}
+  },
+  "self_check": {
+    "checks": 8,
+    "rule": "status=complete 仅当全部检查通过；否则 partial 或 blocked，并写 limits"
+  },
+  "files": ["SKILL.md", "metadata.json", "scripts/run_pipeline_v4.py", "scripts/ch04_checks.py",
+            "scripts/layout_audit.py", "scripts/render_schematic.py", "scripts/science_ir.py",
+            "scripts/result_contract.py", "scripts/validate_outputs.py", "scripts/fig_common.py",
+            "scripts/extract_pdf.py", "scripts/write_matplotlibrc.py"],
+  "notes": "仅含文本文件；图形产物在运行期生成到 /app/output，不随包提交。"
+}
